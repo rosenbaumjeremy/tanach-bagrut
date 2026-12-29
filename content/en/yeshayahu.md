@@ -1,0 +1,395 @@
+# Yeshayahu (1, 2, 5, 11, 54, 58)
+
+**[5]** = required only for 5 units. **(Enrichment)** = extension or optional, study it last. Words in quotation marks are the original Hebrew of the text or the commentator, with the meaning in brackets.
+
+## Chapter 1: The city of justice that became Sedom
+
+**The idea:** serving Hashem in the Temple is not accepted when society is full of injustice. Yerushalayim will again be the city of justice, through repentance or through punishment.
+
+**Structure:** ingratitude and the wounded land (1-9), rebuke over the korbanot and a call to repent (10-20), a lament over Yerushalayim and a promise of repair (21-31).
+
+### Who is the prophet? (1)
+
+Yeshayahu ben Amotz. He prophesied about Yehuda and Yerushalayim, not about the kingdom of Israel, in the days of Uziyahu, Yotam, Achaz and Chizkiyahu.
+
+**"חזון" (Vision)** (Enrichment, Rashi): the harshest of the ten terms for prophecy, because these are harsh rebukes.
+
+### Ingratitude (2-4)
+
+- "בנים גדלתי ורוממתי והם פשעו בי" (I raised children and brought them up, and they rebelled against Me). The term "בנים" (children) sharpens the disappointment.
+- **Contrast with animals:** "ידע שור קנהו וחמור אבוס בעליו" (An ox knows its owner and a donkey its master's trough), but "ישראל לא ידע" (Israel does not know).
+- **[5] The progression in verse 4:** the names grow closer to Hashem, and the sins grow worse. So the disappointment is greater.
+
+| The name | The sin |
+| --- | --- |
+| Nation (גוי) | Sinful |
+| People (עם) | Heavy with sin |
+| Offspring (זרע) | Evildoers |
+| Children (בנים) | Corrupt, left Hashem, scorned Him |
+
+- **Are sinners still called children?** R. Yehuda (Sifrei): only if they behave like children. R. Meir: "בין כך ובין כך בנים אתם" (Either way, you are children).
+- **Why heaven and earth?** (Enrichment, Radak): they are the witnesses Moshe called against Israel, and they last forever. Or: they will carry out the punishment, the heavens without dew and the earth without produce.
+
+### The wounded land (5-9)
+
+| The image | The meaning |
+| --- | --- |
+| A sick man: "מכף רגל ועד ראש אין בו מתם" (from the sole of the foot to the head, nothing is sound) | The whole land is beaten |
+| "כסכה בכרם" (Like a hut in a vineyard) | Yerushalayim was left alone |
+
+- **The background (Radak, and most commentators):** Sancheriv's campaign in the days of Chizkiyahu. The fortified cities of Yehuda were captured, and only Yerushalayim was saved.
+- **A double meaning:** a miracle and rescue, but also a survivor in the midst of destruction, and a warning to its people.
+- **Punctuating "כמעט" (almost) in verse 9** (Enrichment): Rashi reads "כמעט כסדום היינו" (we were almost like Sedom), all of us destroyed. Malbim reads "שריד כמעט" (a small remnant), a little was left, following the cantillation marks.
+
+### Rebuke over the service of Hashem (10-15)
+
+The people bring sacrifices, make pilgrimages, keep Shabbat and festivals and pray. Hashem does not accept it: "ידיכם דמים מלאו" (Your hands are full of blood).
+
+**Is the prophet against korbanot?** No, they are a mitzva. He is against korbanot without justice: mitzvot between man and Hashem do not stand alone, without mitzvot between man and his fellow.
+
+**[5] The comparison to Sedom:** verse 9 compares **the punishment** (and still a remnant was left, unlike in Sedom). Verse 10 compares **the sin**: "קציני סדם" (leaders of Sedom), "עם עמרה" (people of Amora). The sin explains how severe the punishment is.
+
+### The call to repent and the two ways (16-20)
+
+- A series of verbs: "רחצו הזכו" (wash, purify yourselves), "חדלו הרע" (stop doing evil), "למדו היטב" (learn to do good), "דרשו משפט" (seek justice). They show how many sins there were, and also that repair is possible.
+- **The terms of repentance** (Enrichment): nine terms, for the days between Rosh Hashana and Yom Kippur. Rashi counts ten, for the Ten Days of Repentance.
+- **The two ways:** "אם תאבו ושמעתם טוב הארץ תאכלו" (If you agree and listen, you will eat the good of the land), "ואם תמאנו ומריתם חרב תאכלו" (and if you refuse and rebel, you will be eaten by the sword). A play on words: to eat, or to be eaten by the sword.
+
+### The lament over Yerushalayim (21-23)
+
+- The accused: ministers and judges who take bribes and do not judge the orphan and the widow, and also the merchants.
+- **[5] Da'at Mikra:** "כספך היה לסיגים" (Your silver has become dross), merchants sell mixed metal as pure silver. "סבאך מהול במים" (Your wine is diluted with water), they sell wine mixed with water as pure wine.
+
+### The return of justice (24-31)
+
+| The way | The verse | Rashi |
+| --- | --- | --- |
+| Punishment | "ואשיבה ידי עליך" (I will turn My hand against you) (25) | Blow after blow, until the sinners are gone |
+| Repentance | "ציון במשפט תפדה ושביה בצדקה" (Zion will be redeemed by justice, and those who return to her by righteousness) (27) | Thanks to those who do justice and those who repent |
+
+**[5] The contrasting parallelism:**
+
+| In the past | In the present | In the future |
+| --- | --- | --- |
+| A faithful city | Unfaithful | A faithful city |
+| Justice dwelt in her | Murderers | The city of justice |
+
+The structure stresses how great the reversal is.
+
+**The ending (28-31):** the wicked will perish like a withering tree, a garden without water, and flax fiber that burns.
+
+## Chapter 2: The End of Days, arrogance and the Day of Hashem
+
+**The idea:** the vision is the ideal state, arrogance is the actual state, and the Day of Hashem is the hard road between them.
+
+For 3 units only verses 1-4 are required. **[5]** The whole chapter.
+
+### The vision of the End of Days (2-4)
+
+- The Temple Mount will be the most important place in the world, "בראש ההרים" (at the top of the mountains).
+- The nations will go up to learn: "כי מציון תצא תורה ודבר ה' מירושלם" (For Torah will go out from Zion, and the word of Hashem from Yerushalayim).
+- Peace is built on just judgment: "ושפט בין הגוים" (He will judge between the nations).
+
+**When?** Radak: wherever it says "אחרית הימים" (the End of Days) it means the days of the Mashiach. Da'at Mikra: it can also mean the near future. According to Chazal, Hashem wanted to make Chizkiyahu the Mashiach, and it was postponed.
+
+**"ונהרו" (They will stream):**
+
+- Rashi: they will gather and be drawn to it like rivers.
+- Malbim: a river flows to a low place. Here the nations are drawn upward, out of great desire.
+
+**"ושפט בין הגוים" (He will judge between the nations)** (Radak): the King Mashiach will judge between the peoples, so they will need neither war nor weapons.
+
+**"וכתתו חרבותם לאתים" (They will beat their swords into plowshares):** weapons of war become working tools. Iron was precious, so this proves real peace. In Yoel (4) it is the reverse: "כתו אתיכם לחרבות" (Beat your plowshares into swords).
+
+|  | Chapter 1 | Chapter 2 |
+| --- | --- | --- |
+| The Temple | Korbanot without morality | A spiritual center and a focus of world justice |
+| The nations | Go up **against** Yerushalayim for war | Go up **to** Yerushalayim to learn |
+
+**Comparison with Devarim 16-17** (Enrichment): there only Israel goes up for judgment to the place Hashem will choose. Here all the nations go up.
+
+### [5] Rebuke over arrogance (5-8)
+
+- **The contrast:** in the future the nations will learn from Israel. In the present Israel learns from the nations.
+- **Malbim:** the prophet saw the nations walking in Hashem's name, and called on Israel to learn from them. Then he was alarmed by his own generation's state.
+
+**"כי נטשתה עמך" (For you have abandoned your people), two explanations in Rashi:**
+
+1. The prophet speaks to Hashem: You left Your people because of their sins.
+2. The prophet speaks to the people: you left the good deeds thanks to which you became a people.
+
+**The sins:** sorcery and ties with foreigners (Rashi), wealth, horses and idols. The root is arrogance of the heart: "למעשה ידיו ישתחוו" (they bow to the work of their hands).
+
+**Radak:** first the land was filled with silver, gold and horses, and then with idols, as in "וישמן ישורון ויבעט" (Yeshurun grew fat and kicked). So it was in Shlomo's days.
+
+**A hint to the laws of the king (Devarim 17):** a king must not have too many horses, wives, silver and gold, so that his heart does not become proud. The hint is aimed at Shlomo and at Uziyahu, who in his arrogance went in to burn incense and was struck with tzaraat.
+
+### [5] The Day of Hashem (9-22)
+
+- **A repeated sentence:** "ונשגב ה' לבדו ביום ההוא" (Hashem alone will be exalted on that day).
+- The list goes down from high to low: cedars and mountains, towers and walls, ships, and finally caves and rock crevices. Everything that gives man security will be brought low.
+- **"ועל כל נשא ושפל" (And on all that is lofty, ושפל)** (Radak and R. Yosef Kara): "שפל" is a verb, "וישפל" (and it will be brought low). Everything lofty will be brought low.
+- **What is the Day of Hashem?** A day of closeness to Hashem and of open reward and punishment. In Yeshayahu its purpose is to end arrogance and to recognize Hashem.
+- **"חדלו לכם מן האדם" (Stop relying on man)** (22): a call to choose. Whoever recognizes Hashem willingly does not need to learn it through suffering.
+
+**The Tower of Bavel** (Enrichment): both have height, a tower and arrogance. There they unite for an unholy goal, and here the nations unite to go up to the house of Hashem.
+
+**Guiding words:** words of height and lowness connect all parts of the chapter.
+
+## Chapter 5: The parable of the vineyard (1-7)
+
+**The idea:** Hashem invested in Israel and expected justice, and received injustice.
+
+The chapter also contains the "הוי" (Woe) prophecies and a prophecy about the coming enemy. Only the parable of the vineyard is studied.
+
+### A juridical parable (משל על דרך המשפט)
+
+- The listeners are asked to judge: "שפטו נא ביני ובין כרמי" (Judge between me and my vineyard). They think it is a story about others, and find out that it is about them. So too in the parable of the poor man's lamb.
+- **When do they understand?** A hint in verse 6: only Hashem can command the clouds. The full revelation is in verse 7.
+- **Why a trial?** It ends in a verdict. This is sharper than ordinary rebuke, after which repentance is expected.
+- The request to judge is rhetorical, so the people do not answer.
+
+### The parable and its meaning
+
+For 3 units the general idea is enough. **[5]** You also need the details of the meaning.
+
+| In the parable | Explanation | [5] The meaning |
+| --- | --- | --- |
+| "בקרן בן שמן" (On a fertile hill) | An excellent place | The Land of Israel, high, flowing with milk and honey (Radak) |
+| "ויעזקהו" | Dug it, or fenced it around | The Clouds of Glory in the desert (Rashi) |
+| "ויסקלהו" | Cleared away stones | Removing the seven nations (Radak) |
+| "ויטעהו שרק" | A choice vine | The offspring of Avraham, Yitzchak and Yaakov (Radak) |
+| "ויבן מגדל" (He built a tower) | A watchtower | The Mishkan and the Mikdash (Rashi) |
+
+**"ויעש באשים" (It produced באושים):** bad, unfit fruit. **Noga Hareuveni** (Enrichment): grapes stuck between unripe and ripe, like a people that wavers between two opinions.
+
+### The punishment (5-6)
+
+Measure for measure: what the vineyard was given is taken away.
+
+- The hedge and the fence will be removed, and animals will trample it.
+- No pruning and no hoeing, and "שמיר ושית" (thorns and thistles) will grow.
+- No rain, so there is no chance of recovery.
+
+### The disappointment (7)
+
+- **Wordplay:** "ויקו למשפט והנה משפח לצדקה והנה צעקה" (He hoped for justice and here is bloodshed, for righteousness and here is a cry). One letter changes and good turns to evil.
+- "והנה" (And here is) twice expresses surprise and disappointment.
+- **Connection to chapter 1:** "בנים גדלתי ורוממתי והם פשעו בי" (I raised children and brought them up, and they rebelled against Me) with "קויתי לעשות ענבים ויעש באשים" (I hoped it would produce grapes and it produced bad fruit). Both have investment, expectation and disappointment.
+- **Connection to Sedom** (Enrichment): Avraham was chosen "לעשות צדקה ומשפט" (to do righteousness and justice). Israel abandoned the calling and adopted the way of Sedom. There too there is a cry.
+
+## Chapter 11: The King Mashiach
+
+**The idea:** arrogant Ashur will fall like a forest cut down, and from the stump of Yishai a king will grow who will judge with justice and bring peace.
+
+Verses 1-10 are required for everyone. Verses 11-16 are optional.
+
+### The shoot and the branch (1)
+
+- **חוטר:** a branch that grows from the trunk. **נצר:** a soft stem that grows from the root.
+- **The image:** the felled tree is the people, after the exile of the north and Sancheriv's destruction of the cities of Yehuda. The branch is a new king from the house of David.
+- **Shadal:** the king of Ashur is compared to a great forest that fell, and the house of David to a small shoot that grows.
+
+### The king's qualities (2-5)
+
+- **"ונחה עליו רוח ה'" (The spirit of Hashem will rest on him):** special power and talent from Hashem, as with David. The spirit: wisdom and understanding, counsel and strength, knowledge and fear of Hashem.
+- **"והריחו ביראת ה'" (והריחו (he will sense) in fear of Hashem)** (Metzudat David): smell is a light sensation. With little reflection he will tell the good from the bad, thanks to his fear of Hashem.
+- **"ושפט בצדק דלים" (He will judge the poor with justice)** (Radak): he will not favor the rich, and will rebuke the strong so that they do not exploit the humble.
+- His power is in speech: "בשבט פיו" (the rod of his mouth), "וברוח שפתיו" (the breath of his lips).
+
+**"ולא למראה עיניו ישפוט" (He will not judge by what his eyes see)** (Enrichment):
+
+| Most commentators | Da'at Mikra |
+| --- | --- |
+| Inner knowledge, with no need to investigate | The opposite: he will investigate deeply and not be satisfied with appearances and witnesses |
+
+**Bar Koziba** (Enrichment, Sanhedrin 93): the Sages tested whether he could "מריח ודן" (smell and judge), and when he could not, they rejected him as the Mashiach.
+
+**[5] Connection to chapter 1:** there the sin is the perversion of justice, and the repair is "ואשיבה שפטיך כבראשנה" (I will restore your judges as at first). Here the king carries out the repair.
+
+### "וגר זאב עם כבש" (The wolf will live with the lamb) (6-10)
+
+**The reason for the peace:** "כי מלאה הארץ דעה את ה'" (For the earth will be full of the knowledge of Hashem). As in chapter 2: the nations learn Hashem's way and stop fighting.
+
+|  | Rambam | Ramban |
+| --- | --- | --- |
+| Reading | A parable | Literal |
+| Meaning | Israel will live safely with wicked nations, who are compared to a wolf and a leopard | The animals will return to their nature before Adam's sin and will not prey |
+| The redemption | "עולם כמנהגו נוהג" (The world follows its usual course) | Nature will change |
+
+You need to know Ramban's principle, not his wording.
+
+**Radak** (Enrichment): a third opinion. The nature of the animals will not change, but they will do no harm in the Land of Israel.
+
+### [5] For the days of Chizkiyahu or for the End of Days?
+
+Both options are correct, because the prophecy is for its time and for all generations:
+
+1. **Near future:** after the fall of Ashur. Hashem wanted to make Chizkiyahu the Mashiach, and they did not merit it.
+2. **Distant future:** the complete redemption.
+
+**Malbim** (Enrichment): "זכו אחישנה, לא זכו בעתה" (If they merit it, I will hasten it; if not, in its time). Since the days of Chizkiyahu redemption has been possible through merit, and if not, it will come at its set time.
+
+### The ingathering and unity (11-16, optional)
+
+- Hashem will gather the remnant of His people "שנית" (a second time), as in the Exodus. The banner (נס) will signal the exiles to assemble (Da'at Mikra).
+- **Efraim and Yehuda** (Malbim): Efraim envied Yehuda's kingship, and Yehuda was angry about the rebellion against the house of David. In the future they will recognize that the kingship belongs to the house of David.
+- **The splitting of the river:** Metzudat David takes it literally, the river will split into seven streams. Da'at Mikra: Hashem will ease the way for those returning.
+
+## [5] Chapter 54:1-10: "רני עקרה" (Sing, barren one)
+
+**The idea:** exile is a moment, and the covenant between Hashem and Israel is eternal.
+
+The whole chapter is only for 5 units. This is one of the seven haftarot of consolation after Tisha B'Av.
+
+### Zion as a woman (1-8)
+
+| Before the redemption | After the redemption |
+| --- | --- |
+| Barren | Many children |
+| Desolate | Married |
+| Ashamed and a widow | The shame is forgotten |
+| Abandoned and sad in spirit | Receives kindness and mercy |
+
+### What is Zion asked to do? (1-4)
+
+| The action | The reason ("כי", for) |
+| --- | --- |
+| Rejoice: "רני" (sing), "פצחי רנה וצהלי" (break into song and shout) | "כי רבים בני שוממה מבני בעולה" (For the children of the desolate will be more than those of the married) |
+| Enlarge the tent: "הרחיבי מקום אהלך" (widen the place of your tent) | "כי ימין ושמאול תפרצי" (For you will spread out right and left) |
+| Do not be afraid: "אל תיראי" (do not fear) | "כי בשת עלומיך תשכחי" (For you will forget the shame of your youth) |
+
+**Malbim:** verse 2 is a parable for the growth of the people, and verse 3 is its meaning: the people will spread and settle cities.
+
+### Who is the redeemer? (5)
+
+- **Radak:** "ה' צבאות" (Hashem of Hosts), the ability is in His hands, because He is Lord of above and below.
+- **Abarbanel:** "אלהי כל הארץ יקרא" (He will be called God of all the earth), in the redemption all the peoples will recognize Him, so they will no longer harm Israel.
+
+### Exile against redemption (6-8)
+
+| Exile | Redemption |
+| --- | --- |
+| "ברגע קטן עזבתיך" (For a small moment I left you) | "וברחמים גדלים אקבצך" (And with great mercy I will gather you) |
+| "בשצף קצף הסתרתי פני רגע" (In a burst of anger I hid My face for a moment) | "ובחסד עולם רחמתיך" (And with eternal kindness I have had mercy on you) |
+
+- Small against great, a moment against eternity, leaving against gathering, anger against kindness.
+- **Is the suffering really "רגע קטן" (a small moment)?** Malbim: it will be considered a moment compared with the greatness of the salvation.
+
+### The oath (9-10)
+
+"כי מי נח זאת לי" (For this is to Me like the waters of Noach). **Rav Jacobson** compares the two oaths:
+
+|  | To Noach | To Israel |
+| --- | --- | --- |
+| Similar | A new world after the Flood | Faithfulness strengthened by the suffering of exile |
+| To whom | All humanity | The people of Israel |
+| The content | There will be no total destruction | Also kindness, peace and mercy forever |
+
+**Eternity:** the mountains will move, "וחסדי מאתך לא ימוש וברית שלומי לא תמוט" (but My kindness will not leave you, and My covenant of peace will not fall).
+
+### Rav Moshe Lichtenstein (Enrichment)
+
+- Barrenness is a lack of hope for the future. Preparing for the future is a comfort already now, like a couple whose doctor tells them to buy furniture for a children's room.
+- **"רני עקרה" (Sing, barren one)** is redemption out of love, with no conditions. **"עניה סערה" (Afflicted, storm-tossed)** (later in the chapter) is redemption out of pity for one who suffers, and depends on deeds.
+
+## Chapter 58: The desired fast and Shabbat
+
+**The idea:** a fast without kindness does not bring a person closer to Hashem. Closeness comes from deeds toward the weak, and also from the delight of Shabbat.
+
+### The actual fast (1-5)
+
+- The prophet must rebuke aloud: "כשופר הרם קולך" (Raise your voice like a shofar).
+- **The difficulty in verse 2:** it seems that the people want Hashem. **Metzudat David:** they only present themselves as if they were careful with the mitzvot.
+- **The people's complaint:** "למה צמנו ולא ראית" (Why did we fast and You did not see).
+- **The answer:** "הן ביום צמכם תמצאו חפץ" (On your fast day you pursue your own business). **Radak:** on the fast day the people gather, and a man finds the one who owes him money, pressures him and even hits him. The fast is for your own needs and not for Hashem.
+- **The word "חפץ" (desire, business):** in verse 2 they supposedly desire closeness to Hashem. In verse 3 the real desire is revealed: money. This is the gap between declarations and deeds.
+
+**"וכל עצביכם תנגשו"** (Enrichment): Rashi, debtors who are saddened because of you. Radak, your money, which was earned with sorrow and toil.
+
+### The desired fast: two stages (6-12)
+
+|  | First stage (6-9) | Second stage (9-12) |
+| --- | --- | --- |
+| The deed | "הלוא פרס לרעב לחמך" (Share your bread with the hungry) | "ותפק לרעב נפשך" (Offer your soul to the hungry) |
+| The level | A duty, strict justice | Beyond the letter of the law, from love of Hashem and love of good |
+| The light | "אז יבקע כשחר אורך" (Then your light will break out like dawn): natural, gradual | "וזרח בחשך אורך" (Your light will shine in the darkness): sudden, in the midst of the dark |
+| The bond with Hashem | "אז תקרא וה' יענה" (Then you will call and Hashem will answer) | "ונחך ה' תמיד" (Hashem will guide you always), with no need to call |
+
+- The distinction is **Malbim's**. In the second stage one also gives heart, joy and words of comfort.
+- Both stages have "סור מרע" (turn from evil) and "עשה טוב" (do good).
+- **Measure for measure:** the greater the deed, the greater the bond with Hashem. "וה' יענה" (Hashem will answer) replies to the complaint "למה צמנו ולא ראית" (Why did we fast and You did not see).
+- **Bava Batra 9** (Enrichment): one who gives a poor man a coin receives six blessings. One who comforts him with words receives eleven.
+
+### The actual fast against the desired one
+
+| Outward sign | The deed it should inspire |
+| --- | --- |
+| Affliction and hunger | Feeding the hungry |
+| Bowing the head | Freeing the oppressed |
+| Sackcloth and ashes | Clothing the naked |
+
+**Is the prophet against fasting?** No. The fast is a means that awakens repentance and kindness, not a ceremony.
+
+### Shabbat (13-14)
+
+- **Turn from evil:** "אם תשיב משבת רגלך" (If you hold back your foot because of Shabbat). **Do good:** "וקראת לשבת ענג" (and call Shabbat a delight).
+- **Rambam:** things that are forbidden although they are not melacha: walking to inspect fields, or talking about trade and building. "ודבר דבר" (Speaking of matters), speech is forbidden and thought is permitted.
+- **Radak:** it is a positive mitzva to delight the body with good food, and so to remember Creation and praise Hashem.
+- **Measure for measure:** whoever calls Shabbat a delight, "אז תתענג על ה'" (then you will delight in Hashem). Radak (Enrichment): this is the soul's delight.
+
+### How is Shabbat connected to the fast?
+
+1. **Da'at Mikra:** one can come close to Hashem through delight and honor too, and not only through affliction. The fast symbolizes fear, and Shabbat love.
+2. **"חפץ":** on the fast day they pursued their own business. On Shabbat one gives up "ממצוא חפצך" (pursuing your business), and so gains the closeness to Hashem they asked for at the start of the chapter.
+
+## Links between the chapters
+
+| The idea | Where |
+| --- | --- |
+| No service of Hashem without justice for the weak | 1 (korbanot), 58 (fast) |
+| Hashem's investment and disappointment | 1 (children), 5 (vineyard) |
+| Righteousness and justice, and the opposite: Sedom | 1, 5 |
+| Repair will come, by choice or by suffering | 1 (repentance or punishment), 2 (recognition or the Day of Hashem) |
+| Justice and peace in the future | 2 (the nations), 11 (the king) |
+| From the days of Chizkiyahu to the End of Days | 2, 11 |
+
+## Test yourself
+
+Answer in writing, and only then check the answers.
+
+### Questions
+
+1. Why does Hashem reject the korbanot in chapter 1, although they are a mitzva?
+2. [5] Explain the progression in verse 4 of chapter 1.
+3. [5] Sedom is mentioned in chapter 1 in verses 9 and 10. What is the difference?
+4. What are the two ways to repair Yerushalayim? Bring a verse for each.
+5. What does Malbim add to Rashi on "ונהרו" (they will stream)?
+6. [5] Give Rashi's two explanations of "כי נטשתה עמך" (for you have abandoned your people).
+7. [5] What is the purpose of the Day of Hashem in chapter 2?
+8. Why did the prophet choose a juridical parable?
+9. [5] What do "ויסקלהו" and "ויבן מגדל" (he built a tower) symbolize?
+10. Explain the wordplay at the end of the parable of the vineyard.
+11. What do Rambam and Ramban disagree about in "וגר זאב עם כבש" (the wolf will live with the lamb)?
+12. [5] How does chapter 11 repair the sin of chapter 1?
+13. [5] What is similar and what is different between the oath to Noach and the oath to Israel?
+14. How does Malbim distinguish between the two stages of the desired fast?
+15. Why does a chapter about a fast end with Shabbat?
+
+### Short answers
+
+1. "ידיכם דמים מלאו" (Your hands are full of blood). Mitzvot between man and Hashem are not accepted without mitzvot between man and his fellow.
+2. The names grow closer (nation, people, offspring, children) and the sins grow worse, so the disappointment is greater.
+3. Verse 9 is the punishment, and a remnant was left. Verse 10 is the sin.
+4. Repentance: "ציון במשפט תפדה" (Zion will be redeemed by justice). Punishment: "ואשיבה ידי עליך" (I will turn My hand against you).
+5. A river goes down, and the nations are drawn upward out of great desire.
+6. To Hashem: You left Your people because of their sins. To the people: you left the good deeds.
+7. To end arrogance, until "ונשגב ה' לבדו" (Hashem alone will be exalted).
+8. The listeners judge without knowing it is about them, and the rebuke is sharp because there is a verdict.
+9. Removing the seven nations (Radak). The Mishkan and the Mikdash (Rashi).
+10. משפט and משפח, צדקה and צעקה: one letter turns good into evil.
+11. Rambam: a parable, and nature will not change. Ramban: literal, and the animals will return to their nature before the sin.
+12. In chapter 1 justice is perverted. In chapter 11 the king judges the poor with justice.
+13. Similar: a new beginning out of destruction. Different: for Noach the survival of humanity, for Israel also constant kindness and peace.
+14. First: a duty, and the light is like dawn. Second: beyond the letter of the law, the light shines in the dark and Hashem guides always.
+15. One comes close to Hashem through delight too, when giving up personal desire.

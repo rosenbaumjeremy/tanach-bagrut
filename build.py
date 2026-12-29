@@ -12,7 +12,8 @@ BOOKS = [
     ("yaakov", ["yaakov"], "בראשית: יעקב", "Bereishit: Yaakov"),
     ("yosef", ["yosef"], "בראשית: יוסף", "Bereishit: Yosef"),
     ("yeshayahu", ["yeshayahu", "yeshayahu-plus"], "ישעיהו", "Yeshayahu"),
-    ("yona-tehilim", ["yona-tehilim"], "יונה ותהלים", "Yona and Tehilim"),
+    ("yona", ["yona"], "יונה", "Yona"),
+    ("tehilim", ["tehilim"], "תהלים", "Tehilim"),
     ("rut", ["rut"], "רות", "Rut"),
 ]
 NIK = "\u0591-\u05c7"

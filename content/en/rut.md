@@ -35,7 +35,7 @@ The teacher's material says that about 20% of the question tests **skills**, inc
 - Naomi is left without a husband and without sons. The repeated words "ותשאר" (she was left) stress the loss.
 - She returns because she heard that Hashem had remembered His people and the famine was over.
 
-**The Torah's prohibition:** "לא יבא עמוני ומואבי בקהל ה'" (An Ammonite or a Moabite may not enter the congregation of Hashem) (Devarim 23). Chazal (Sifrei): "מואבי ולא מואבית" (A Moabite man and not a Moabite woman), the prohibition applies only to men.
+**The Torah's prohibition:** "לא יבא עמוני ומואבי בקהל ה'" (An Ammonite or a Moabite may not enter the congregation of Hashem) (Devarim 23). Chazal ([Sifrei](sefaria:Sifrei_Devarim.249)): "מואבי ולא מואבית" (A Moabite man and not a Moabite woman), the prohibition applies only to men.
 
 **Why does this matter?** The permission was not yet accepted by everyone. This explains Naomi's words to her daughters-in-law, how the people of Beit Lechem treat Rut, and the redeemer's refusal in chapter 4.
 
@@ -58,7 +58,7 @@ The teacher's material says that about 20% of the question tests **skills**, inc
 
 ### In Beit Lechem (19-22)
 
-- "הזאת נעמי?" (Is this Naomi?) **Rut Rabba:** once she walked in shoes and silk clothes, her face glowing from plenty. Now she is barefoot, in rags, her face sallow from hunger.
+- "הזאת נעמי?" (Is this Naomi?) **[Rut Rabba](sefaria:Ruth_Rabbah.3.6):** once she walked in shoes and silk clothes, her face glowing from plenty. Now she is barefoot, in rags, her face sallow from hunger.
 - Naomi asks to be called **"מרה" (Mara) (bitter)**. Usually a change of name expresses growth, and here it is despair.
 - "אני מלאה הלכתי וריקם השיבני ה'" (I went away full and Hashem brought me back empty). The faith remains: she mentions Hashem again and again, and understands the disasters as a punishment from Him.
 
@@ -71,7 +71,7 @@ The teacher's material says that about 20% of the question tests **skills**, inc
 | Naomi | Puts her daughters-in-law before herself, clear-sighted, believing but in despair | "שבנה בנתי" (Go back, my daughters), the request to be called "מרה" (Mara) |
 | Rut | Loyal, determined, believing | "ורות דבקה בה" (And Rut clung to her), "ואלהיך אלהי" (your God is my God) |
 
-### Name midrashim
+### [Name midrashim](sefaria:Ruth_Rabbah.2.5)
 
 | The name | The explanation |
 | --- | --- |
@@ -81,13 +81,13 @@ The teacher's material says that about 20% of the question tests **skills**, inc
 | Orpa | Turned her back (עורף) on her mother-in-law |
 | Rut | Saw (ראתה), meaning accepted, her mother-in-law's words |
 
-**Elimelech** (Enrichment, Yalkut Shimoni and Rashi): rich and a provider for his generation, who fled so as not to support the poor, and so was punished.
+**Elimelech** (Enrichment, [Yalkut Shimoni](sefaria:Yalkut_Shimoni_on_Nach.598) and [Rashi](sefaria:Rashi_on_Ruth.1.1)): rich and a provider for his generation, who fled so as not to support the poor, and so was punished.
 
 ### Guiding word: שו"ב (return)
 
 The root appears 12 times, both for returning to Yehuda and for returning to Moav. **The question:** where does each woman belong? Orpa returned to Moav. Rut "שבה" (returned) to Yehuda, although she had probably never been there (Rav Yonatan Grossman).
 
-### Malbim (Enrichment)
+### [Malbim](sefaria:Malbim_on_Ruth.1.18) (Enrichment)
 
 At first Naomi thought that her daughters-in-law were only escorting her. Rut explains that her goal is not profit or marriage, but Naomi's own goal: the Torah and the mitzvot. When Naomi saw that she was converting wholeheartedly, she stopped.
 
@@ -102,8 +102,8 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 - **Boaz:** a relative of Elimelech, "איש גבור חיל" (a man of substance): strong, important and wealthy.
 - **Rut** takes the initiative: "אלכה נא השדה ואלקטה בשבלים" (Let me go to the field and glean ears of grain).
 - **"ותלך ותבוא ותלקט" (She went, came and gleaned):** why "ותבוא" (came) before "ותלקט" (gleaned)?
-  - Shabbat 113: she went back and forth until she found decent people to go with. This shows caution and modesty.
-  - Rashi from the midrash: she marked the way so as not to get lost. This shows that she was a stranger there, so her initiative is even more impressive.
+  - [Shabbat 113](sefaria:Shabbat.113b): she went back and forth until she found decent people to go with. This shows caution and modesty.
+  - [Rashi](sefaria:Rashi_on_Ruth.2.3) from the midrash: she marked the way so as not to get lost. This shows that she was a stranger there, so her initiative is even more impressive.
 - **"ויקר מקרה" (It happened by chance)** (Enrichment): what looks like chance is Hashem's providence.
 
 **The background, gifts to the poor (מתנות עניים):** leket (fallen ears), shikcha (forgotten sheaves) and pe'ah (the corner of the field), for the poor, the convert, the orphan and the widow. You need to know the mitzva, not its details.
@@ -112,8 +112,8 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 
 **"למי הנערה הזאת?" (Whose girl is this?) Why did he ask?**
 
-- **Ibn Ezra:** perhaps he saw that her clothing was like that of Moav.
-- **Rut Rabba:** he saw that her deeds were fine. She sits and gleans, behaves modestly, and takes only what is ownerless. This shows modesty and honesty.
+- **[Ibn Ezra](sefaria:Ibn_Ezra_on_Ruth.2.5):** perhaps he saw that her clothing was like that of Moav.
+- **[Rut Rabba](sefaria:Ruth_Rabbah.4.6):** he saw that her deeds were fine. She sits and gleans, behaves modestly, and takes only what is ownerless. This shows modesty and honesty.
 
 **The servant's answer: praise or criticism?**
 
@@ -133,7 +133,7 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 **"ותעזבי אביך ואמך" (You left your father and your mother):**
 
 - **Peshat:** she left her parents. The praise is for her devotion to Naomi.
-- **Rut Rabba:** she left idol worship, as in "אומרים לעץ אבי אתה" (they say to a tree, you are my father) (Yirmiyahu 2). The praise is for her faith.
+- **[Rut Rabba](sefaria:Ruth_Rabbah.5.3):** she left idol worship, as in "אומרים לעץ אבי אתה" (they say to a tree, you are my father) (Yirmiyahu 2). The praise is for her faith.
 
 **Avraham and Rut** (Enrichment): she too left a land, a birthplace and a father's house. Rav Yonatan Grossman: the comparison praises her and gives her legitimacy.
 
@@ -147,7 +147,7 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 - The economic lack begins to be filled.
 - Hope awakens: "קרוב לנו האיש מגאלנו הוא" (The man is related to us, he is one of our redeemers).
 - The ending disappoints: the harvest is over, and they are still alone.
-- **Who does kindness to whom?** (Enrichment, Rut Rabba): more than the householder does for the poor man, the poor man does for the householder. Rut said "אשר עשיתי עמו" (for whom I did).
+- **Who does kindness to whom?** (Enrichment, [Rut Rabba](sefaria:Ruth_Rabbah.5.9)): more than the householder does for the poor man, the poor man does for the householder. Rut said "אשר עשיתי עמו" (for whom I did).
 
 ### Rut's epithets
 
@@ -180,7 +180,7 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 | What is done | He marries the widow, or chalitza | He buys the field back |
 | The purpose | "ולא ימחה שמו מישראל" (That his name not be erased from Israel) | The inheritance stays in the family |
 
-**Is this yibum?** No. Boaz and the redeemer are not Rut's brothers-in-law, and the megilla says "גאולה" (redemption). The purpose is similar: to preserve the name of the dead. **Ramban:** the early Sages of Israel extended the practice to other heirs of an inheritance too, and called it redemption.
+**Is this yibum?** No. Boaz and the redeemer are not Rut's brothers-in-law, and the megilla says "גאולה" (redemption). The purpose is similar: to preserve the name of the dead. **[Ramban](sefaria:Ramban_on_Genesis.38.8):** the early Sages of Israel extended the practice to other heirs of an inheritance too, and called it redemption.
 
 ### Naomi's initiative (1-5)
 
@@ -188,16 +188,16 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 
 **The difficulty:** meeting alone at night does not fit modesty, and Boaz too asks to keep it hidden. **So why do it this way?**
 
-| A social explanation | An explanation of intention (the Alshich) |
+| A social explanation | An explanation of intention ([the Alshich](sefaria:Alshich_on_Ruth.3)) |
 | --- | --- |
 | The community opposed marriage to a Moabite woman. Only a personal meeting would start the process, and later it would be made public | The act is unusual, but done for the sake of Heaven, as with Tamar and Yael. Hashem agreed: He gave her a pregnancy at once |
 | Between man and society | Between man and Hashem |
 
 ### Rut and Boaz (6-15)
 
-- **"ופרשת כנפך על אמתך כי גאל אתה" (Spread your wing over your servant, for you are a redeemer):** a request for marriage. **Rashi** (Enrichment): when she comes to the field people will say "זו היא אשת מחלון" (this is Machlon's wife), and the dead man's name will be remembered.
+- **"ופרשת כנפך על אמתך כי גאל אתה" (Spread your wing over your servant, for you are a redeemer):** a request for marriage. **[Rashi](sefaria:Rashi_on_Ruth.3.9)** (Enrichment): when she comes to the field people will say "זו היא אשת מחלון" (this is Machlon's wife), and the dead man's name will be remembered.
 - Boaz was not obliged to marry her (Enrichment, R. Yeshaya di Trani): by Torah law one must only redeem the inheritance. The marriage was a custom.
-- **"היטבת חסדך האחרון מן הראשון" (Your latest kindness is better than the first):** the first is the kindness to Naomi. The latest is turning to Boaz: according to Chazal because he was old, and according to Malbim because she wanted to preserve her dead husband's name.
+- **"היטבת חסדך האחרון מן הראשון" (Your latest kindness is better than the first):** the first is the kindness to Naomi. The latest is turning to Boaz: according to Chazal because he was old, and according to [Malbim](sefaria:Malbim_on_Ruth.3.10) because she wanted to preserve her dead husband's name.
 - **"אשת חיל את" (You are a woman of substance):** parallels "גבור חיל" (a man of substance) about Boaz.
 - **The commitment:** there is a closer redeemer. If he does not want to, "וגאלתיך אנכי" (I will redeem you).
 
@@ -221,7 +221,7 @@ Rut returns. Naomi is sure that Boaz will finish the matter that very day.
 
 ### Enrichment
 
-- **"אשת חיל" (A woman of substance) (Mishlei 31):** Midrash Mishlei identifies her with Rut, who came with her mother-in-law and accepted the mitzvot, and from whom David descended.
+- **"אשת חיל" (A woman of substance) (Mishlei 31):** [Midrash Mishlei](sefaria:Midrash_Mishlei.31) identifies her with Rut, who came with her mother-in-law and accepted the mitzvot, and from whom David descended.
 - **Lot's daughters and Tamar:** they too acted in an unusual way so that there would be a continuation. From them came Moav and Peretz. The difference: Rut and Boaz married in public and in daylight.
 
 ## Chapter 4: The redemption and the birth
@@ -256,14 +256,14 @@ In chapter 1 the women asked "הזאת נעמי?" (Is this Naomi?) and ignored R
 
 ### The epithet "פלוני אלמוני" (Ploni Almoni) (so-and-so)
 
-**Rashi:** his name was not written because he did not want to redeem. The man who did not preserve the dead man's name remains nameless, and ironically is called "הגואל" (the redeemer).
+**[Rashi](sefaria:Rashi_on_Ruth.4.1):** his name was not written because he did not want to redeem. The man who did not preserve the dead man's name remains nameless, and ironically is called "הגואל" (the redeemer).
 
 ### Guiding word: "שם" (name)
 
 It appears 7 times:
 
 - **"להקים שם המת" (To preserve the name of the dead):** to remember the dead.
-- **"וקרא שם" (May a name be called), "ויקרא שמו" (may his name be called):** fame and success (Rashi, Malbim).
+- **"וקרא שם" (May a name be called), "ויקרא שמו" (may his name be called):** fame and success ([Rashi](sefaria:Rashi_on_Ruth.4.11), [Malbim](sefaria:Malbim_on_Ruth.4.11)).
 - **"ותקראנה שמו עובד" (They named him Oved):** a name for the child.
 
 **The idea:** Boaz worked to preserve another man's name, and so his own name is remembered.
@@ -277,7 +277,7 @@ Peretz, Chetzron, Ram, Aminadav, Nachshon, Salmon, **Boaz, Oved, Yishai, David**
 
 ## Summary: Kindness in the megilla
 
-**Rabbi Zeira (Rut Rabba):** the megilla was written to teach "כמה שכר טוב לגומלי חסדים" (how good a reward there is for those who do kindness).
+**Rabbi Zeira ([Rut Rabba](sefaria:Ruth_Rabbah.2.14)):** the megilla was written to teach "כמה שכר טוב לגומלי חסדים" (how good a reward there is for those who do kindness).
 
 ### The word "חסד" (kindness)
 

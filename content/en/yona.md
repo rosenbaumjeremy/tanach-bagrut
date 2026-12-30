@@ -26,7 +26,7 @@ The central idea: Hashem has mercy on all His creatures and wants them to repent
 - Nineveh was the capital of Ashur (Assyria), on the Tigris river. Its people's sins were between man and his fellow: "הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם" (the violence in their hands).
 - The book is read at Mincha on Yom Kippur, because it deals with repentance.
 
-**Why does the Tanach include a prophecy about non-Jews?** (Radak)
+**Why does the Tanach include a prophecy about non-Jews?** ([Radak](sefaria:Radak_on_Jonah.1.1))
 
 1. A lesson for Israel: the non-Jews repented the first time they were rebuked, while Israel does not repent even though the prophets rebuke them constantly.
 2. To teach that Hashem has compassion on those who repent from every nation, and all the more so when they are many.
@@ -37,8 +37,8 @@ The central idea: Hashem has mercy on all His creatures and wants them to repent
 
 | Commentator | The explanation |
 | --- | --- |
-| Radak | The non-Jews are quick to repent. If Nineveh repents, it will make Israel look guilty, since they do not repent despite the prophets. |
-| Abarbanel | Ashur is destined to punish Israel. Yona did not want to save those who would destroy his people. |
+| [Radak](sefaria:Radak_on_Jonah.1.1) | The non-Jews are quick to repent. If Nineveh repents, it will make Israel look guilty, since they do not repent despite the prophets. |
+| [Abarbanel](sefaria:Abarbanel_on_Jonah.1) | Ashur is destined to punish Israel. Yona did not want to save those who would destroy his people. |
 
 **What they share:** according to both, Yona is protecting the Jewish people and is ready to risk his life for them.
 
@@ -48,8 +48,8 @@ Yona knows it is impossible. He himself says that Hashem "עָשָׂה אֶת ה
 
 - **"מִפְּנֵי ה'"** (from Hashem) = from Hashem Himself. Impossible, because He is everywhere.
 - **"מִלִּפְנֵי ה'"** (from before Hashem) = from prophecy and from the mission. This is what Yona runs from.
-- **Radak and the Mechilta:** Yona thought that outside the Land of Israel the spirit of prophecy would not rest on him.
-- **Rashi** (Enrichment): a parable of a kohen's servant who fled to a cemetery, and his master tells him: I have other servants I can send after you.
+- **[Radak](sefaria:Radak_on_Jonah.1.3) and the [Mechilta](sefaria:Mekhilta_DeRabbi_Yishmael,_Tractate_Pischa.1):** Yona thought that outside the Land of Israel the spirit of prophecy would not rest on him.
+- **[Rashi](sefaria:Rashi_on_Jonah.1.3)** (Enrichment): a parable of a kohen's servant who fled to a cemetery, and his master tells him: I have other servants I can send after you.
 
 ### Yona's descent
 
@@ -69,12 +69,12 @@ Hashem says "**קוּם** לֵךְ" (Get up and go), and Yona: "וַיֵּרֶד
 | 16 | "יִרְאָה גְדוֹלָה אֶת ה' וַיִּזְבְּחוּ זֶבַח לַה'" (A great fear of Hashem, and they offered a sacrifice to Hashem) | Fear of Hashem, a sacrifice and vows |
 
 - **Guiding word:** י.ר.א (fear) for the sailors, against י.ר.ד (going down) for Yona. The more Yona goes down, the more they go up. (Enrichment)
-- **The sailors' morality:** they row for shore before throwing Yona in, and pray "אַל תִּתֵּן עָלֵינוּ דָּם נָקִיא" (do not hold us guilty of innocent blood). In Pirkei DeRabbi Eliezer they lower him in stages: to his knees, to his neck, and only then all of him.
+- **The sailors' morality:** they row for shore before throwing Yona in, and pray "אַל תִּתֵּן עָלֵינוּ דָּם נָקִיא" (do not hold us guilty of innocent blood). In [Pirkei DeRabbi Eliezer](sefaria:Pirkei_DeRabbi_Eliezer.10) they lower him in stages: to his knees, to his neck, and only then all of him.
 - **Yona's morality:** he is ready to risk his own life, but not the sailors': "שָׂאוּנִי וַהֲטִילֻנִי" (Lift me up and throw me in).
 - **Yona's part in their repentance:** he mentions Hashem's name, and straight away they do too.
-- **What happened to them afterwards?** (Enrichment, Tanchuma) They threw away their idols and went up to Yerushalayim.
+- **What happened to them afterwards?** (Enrichment, [Tanchuma](sefaria:Midrash_Tanchuma,_Vayikra.8)) They threw away their idols and went up to Yerushalayim.
 
-### How should we judge Yona? A dispute in the Mechilta
+### How should we judge Yona? A dispute in the [Mechilta](sefaria:Mekhilta_DeRabbi_Yishmael,_Tractate_Pischa.1)
 
 | Rabbi Natan | Other Sages |
 | --- | --- |
@@ -87,7 +87,7 @@ Hashem says "**קוּם** לֵךְ" (Get up and go), and Yona: "וַיֵּרֶד
 **For everyone:** Yona is inside the fish for three days and three nights, and only then prays. Hashem brings him to call out to Him and renew his commitment. Yona describes his situation, promises to fulfil his vows, and the fish spits him out onto dry land.
 
 - **Rav Bachrach:** perhaps Yona did not pray at once because the miracle came to him against his will, so he did not feel it.
-- **Yalkut Shimoni** (Enrichment): Hashem moved him from a roomy male fish to a crowded pregnant one, so that he would suffer and pray.
+- **[Yalkut Shimoni](sefaria:Yalkut_Shimoni_on_Nach.550)** (Enrichment): Hashem moved him from a roomy male fish to a crowded pregnant one, so that he would suffer and pray.
 
 ### [5] Yona's prayer (2–10)
 
@@ -97,7 +97,7 @@ Hashem says "**קוּם** לֵךְ" (Get up and go), and Yona: "וַיֵּרֶד
 
 | Commentator | The explanation |
 | --- | --- |
-| Ibn Ezra | A prophet's prayer is said with the spirit of prophecy. Yona foresaw that he would be saved, so he already gave thanks. |
+| [Ibn Ezra](sefaria:Ibn_Ezra_on_Jonah.2.2) | A prophet's prayer is said with the spirit of prophecy. Yona foresaw that he would be saved, so he already gave thanks. |
 | Rav M. Hirsch | Yona understood that the fish was sent to save him: he stayed alive where death was certain, a sign that Hashem had forgiven him and wanted him to live. |
 
 **What is missing from the prayer?** Confession and a request for forgiveness for running away. Rav Bachrach: Yona will go to Nineveh because that is Hashem's will, but in his heart he still objects. This prepares us for chapter 4.
@@ -108,7 +108,7 @@ Hashem says "**קוּם** לֵךְ" (Get up and go), and Yona: "וַיֵּרֶד
 
 - Moshe and Yirmiyahu refused because they thought they were not worthy. Yona refused, it seems, because he thought **the mission** was not worthy.
 - Yona does not argue in words. He states the reason for his escape only in chapter 4.
-- Chazal (Sifrei): a prophet who suppresses his prophecy deserves death at the hands of Heaven. Even so, Hashem had compassion on Yona and gave him a chance to return.
+- Chazal ([Sifrei](sefaria:Sifrei_Devarim.177)): a prophet who suppresses his prophecy deserves death at the hands of Heaven. Even so, Hashem had compassion on Yona and gave him a chance to return.
 
 ## Yona chapter 3: Nineveh's repentance
 
@@ -122,8 +122,8 @@ Hashem says "**קוּם** לֵךְ" (Get up and go), and Yona: "וַיֵּרֶד
 
 **Does Yona identify with the mission?** It seems so, but he carries it out minimally. His prophecy is five Hebrew words with no explanation: "עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת" (Another forty days and Nineveh will be overturned).
 
-- **"נהפכת" (Overturned)** (Radak): like the overturning of Sedom and Amora, because their deeds were similar.
-- **Why did they believe him?** (Enrichment, Ibn Ezra citing R. Yeshua) The people from the ship reached Nineveh and told of him.
+- **"נהפכת" (Overturned)** ([Radak](sefaria:Radak_on_Jonah.3.4)): like the overturning of Sedom and Amora, because their deeds were similar.
+- **Why did they believe him?** (Enrichment, [Ibn Ezra](sefaria:Ibn_Ezra_on_Jonah.3.3) citing R. Yeshua) The people from the ship reached Nineveh and told of him.
 
 ### What did the people of Nineveh do? (5–9)
 
@@ -134,8 +134,8 @@ They believed in God, fasted and wore sackcloth "מִגְּדוֹלָם וְעַ
 | Real | Superficial |
 | --- | --- |
 | Quick, thorough, everyone takes part | The speed and exaggeration (even animals fast) raise suspicion |
-| **[5] Mishna Taanit:** Hashem saw **their deeds**, not the sackcloth and the fast | **[5] Reish Lakish (Yerushalmi):** "תשובה של רמיות" (deceitful repentance), meaning manipulation through the suffering of the animals |
-| **[5] Shmuel (Bavli):** whoever had stolen a beam and built it into a tower tore down the tower and returned it | **[5] R. Yochanan (Yerushalmi):** they returned what was in their hands, but not what was hidden in a chest or a box |
+| **[5] [Mishna Taanit](sefaria:Mishnah_Taanit.2.1):** Hashem saw **their deeds**, not the sackcloth and the fast | **[5] Reish Lakish ([Yerushalmi](sefaria:Jerusalem_Talmud_Taanit.2.1)):** "תשובה של רמיות" (deceitful repentance), meaning manipulation through the suffering of the animals |
+| **[5] Shmuel ([Bavli](sefaria:Taanit.16a)):** whoever had stolen a beam and built it into a tower tore down the tower and returned it | **[5] R. Yochanan ([Yerushalmi](sefaria:Jerusalem_Talmud_Taanit.2.1)):** they returned what was in their hands, but not what was hidden in a chest or a box |
 
 **Hashem accepted their repentance (10).** We can conclude that it was sincere, or that even partial repentance is accepted: Hashem expects us to begin a process, not to be perfect.
 
@@ -155,7 +155,7 @@ They believed in God, fasted and wore sackcloth "מִגְּדוֹלָם וְעַ
 
 - **Similar:** non-Jews who are far from Hashem draw close to Him in a time of danger, led by a leader and thanks to the prophet, and are saved.
 - **Different:** the sailors had not sinned. The people of Nineveh deserved destruction for their sins.
-- **What we learn:** "גויים קרובי תשובה הם" (non-Jews are close to repentance) (Rashi), and this is what Yona feared.
+- **What we learn:** "גויים קרובי תשובה הם" (non-Jews are close to repentance) ([Rashi](sefaria:Rashi_on_Jonah.1.3)), and this is what Yona feared.
 
 ### Comparisons within the Tanach (Enrichment)
 
@@ -171,13 +171,13 @@ They believed in God, fasted and wore sackcloth "מִגְּדוֹלָם וְעַ
 
 | Source | What angered him |
 | --- | --- |
-| Yerushalmi (also Rashi) | Nineveh's repentance **accuses Israel**: the non-Jews repented at once, and Israel did not despite the prophets. Now Hashem will be angrier with them. |
-| Abarbanel | (1) **Favoritism:** Nineveh gave up only violence and not idol worship, and was forgiven. Israel was not forgiven for idol worship. (2) Ashur, now saved, **will destroy the kingdom of Israel**. |
+| [Yerushalmi](sefaria:Jerusalem_Talmud_Sanhedrin.11.5) (also [Rashi](sefaria:Rashi_on_Jonah.4.1)) | Nineveh's repentance **accuses Israel**: the non-Jews repented at once, and Israel did not despite the prophets. Now Hashem will be angrier with them. |
+| [Abarbanel](sefaria:Abarbanel_on_Jonah.4) | (1) **Favoritism:** Nineveh gave up only violence and not idol worship, and was forgiven. Israel was not forgiven for idol worship. (2) Ashur, now saved, **will destroy the kingdom of Israel**. |
 | Rav Bachrach | Yona is a man of **truth**, and it is hard for him to accept the idea of repentance, especially partial repentance. |
 
 **Evidence for Rav Bachrach's explanation:** Yona lists Hashem's attributes (4:2): "אֵל חַנּוּן וְרַחוּם אֶרֶךְ אַפַּיִם וְרַב חֶסֶד וְנִחָם עַל הָרָעָה" (a gracious and merciful God, slow to anger, abounding in kindness, and relenting from evil). Shemot 34 says "וְרַב חֶסֶד **וֶאֱמֶת**" (abounding in kindness and truth). Yona left out the attribute of truth.
 
-**What is a sinner's punishment?** (Yerushalmi Makot)
+**What is a sinner's punishment?** ([Yerushalmi Makot](sefaria:Jerusalem_Talmud_Makkot.2.6))
 
 - Wisdom: "חַטָּאִים תְּרַדֵּף רָעָה" (evil pursues sinners).
 - Prophecy: "הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת" (the soul that sins shall die).
@@ -200,7 +200,7 @@ Hashem does not explain to Yona. He asks "הַהֵיטֵב חָרָה לָךְ" 
 **How to word it in the exam:** if Yona cares about a small, passing plant he did not work for, then surely Hashem will care about a city full of His creatures.
 
 - **"אֲשֶׁר לֹא יָדַע בֵּין יְמִינוֹ לִשְׂמֹאלוֹ" (Who do not know their right hand from their left)** = small children, who cannot tell good from bad.
-- **Radak:** Yona really cared about his own suffering. In the same way Hashem spares Nineveh for the sake of **His honor**, because His creatures are His honor. Repentance is what allows the world to exist.
+- **[Radak](sefaria:Radak_on_Jonah.4.10):** Yona really cared about his own suffering. In the same way Hashem spares Nineveh for the sake of **His honor**, because His creatures are His honor. Repentance is what allows the world to exist.
 
 ### [5] Hashem's messengers
 
@@ -236,13 +236,13 @@ Read the wording in Hebrew, explain it aloud in your own words, and only then ch
 
 | Source | The wording | In simple words |
 | --- | --- | --- |
-| Ibn Ezra, chapter 2 | "כל תפילת נביא וברכתו היא ברוח נבואה" | Yona foresaw that he would be saved, so he thanks and does not ask |
-| Mishna Taanit, chapter 3 | "אחינו לא נאמר באנשי נינוה 'וירא אלהים את שקם ואת תעניתם' אלא 'וירא אלהים את מעשיהם'" | What counts is deeds, not outward signs |
-| Shmuel, Taanit 16 | "אפילו גזל מריש ובנאו בבירה מקעקע כל הבירה ומחזיר מריש לבעליו" | They tore down a whole tower to return one stolen beam |
-| Reish Lakish, Yerushalmi | "תשובה של רמיות עשו אנשי נינוה" | A deceitful repentance |
-| R. Yochanan, Yerushalmi | "מה שהיה בכף ידיהם החזירו, מה שהיה בשידה, תיבה לא החזירו" | They returned only the stolen goods that were in plain sight |
-| Yerushalmi Sanhedrin, chapter 4 | "יודע אני שהגוים קרובי תשובה הן... והקב"ה בא ופורע משונאיהן של ישראל" | "שונאיהן של ישראל" (The haters of Israel) is a polite way of saying Israel themselves: they will be punished |
-| Abarbanel, chapter 4 | "שהיה משוא פנים בדבר, כי הנה העבודה זרה הוא היותר חמור שהיה ביניהם והם לא שבו ממנו" | Nineveh was forgiven although it did not give up its most serious sin |
+| [Ibn Ezra](sefaria:Ibn_Ezra_on_Jonah.2.2), chapter 2 | "כל תפילת נביא וברכתו היא ברוח נבואה" | Yona foresaw that he would be saved, so he thanks and does not ask |
+| [Mishna Taanit](sefaria:Mishnah_Taanit.2.1), chapter 3 | "אחינו לא נאמר באנשי נינוה 'וירא אלהים את שקם ואת תעניתם' אלא 'וירא אלהים את מעשיהם'" | What counts is deeds, not outward signs |
+| Shmuel, [Taanit 16](sefaria:Taanit.16a) | "אפילו גזל מריש ובנאו בבירה מקעקע כל הבירה ומחזיר מריש לבעליו" | They tore down a whole tower to return one stolen beam |
+| Reish Lakish, [Yerushalmi](sefaria:Jerusalem_Talmud_Taanit.2.1) | "תשובה של רמיות עשו אנשי נינוה" | A deceitful repentance |
+| R. Yochanan, [Yerushalmi](sefaria:Jerusalem_Talmud_Taanit.2.1) | "מה שהיה בכף ידיהם החזירו, מה שהיה בשידה, תיבה לא החזירו" | They returned only the stolen goods that were in plain sight |
+| [Yerushalmi Sanhedrin](sefaria:Jerusalem_Talmud_Sanhedrin.11.5), chapter 4 | "יודע אני שהגוים קרובי תשובה הן... והקב"ה בא ופורע משונאיהן של ישראל" | "שונאיהן של ישראל" (The haters of Israel) is a polite way of saying Israel themselves: they will be punished |
+| [Abarbanel](sefaria:Abarbanel_on_Jonah.4), chapter 4 | "שהיה משוא פנים בדבר, כי הנה העבודה זרה הוא היותר חמור שהיה ביניהם והם לא שבו ממנו" | Nineveh was forgiven although it did not give up its most serious sin |
 
 ## Test yourself
 

@@ -8,7 +8,7 @@
 
 ### Why did the brothers hate him? (1-11)
 
-- **Bad reports** (Rashi): he told his father three things about Leah's sons, and was punished **measure for measure**:
+- **Bad reports** ([Rashi](sefaria:Rashi_on_Genesis.37.2)): he told his father three things about Leah's sons, and was punished **measure for measure**:
 
 | What he told | The punishment |
 | --- | --- |
@@ -16,11 +16,11 @@
 | They call the maidservants' sons slaves | "לעבד נמכר יוסף" (Yosef was sold as a slave) |
 | They are suspected of immorality | Potiphar's wife |
 
-- **"והוא נער" (And he was a youth)** (Rashi): youthful behavior, he fixed his hair. He was close to the maidservants' sons.
+- **"והוא נער" (And he was a youth)** ([Rashi](sefaria:Rashi_on_Genesis.37.2)): youthful behavior, he fixed his hair. He was close to the maidservants' sons.
 - **Yaakov's love, "בן זקנים":**
-  - Rashi: he was born in Yaakov's old age. Onkelos: "בר חכים" (a wise son), Yaakov passed on to him everything he had learned. Another view: his face resembled his father's.
-  - **[5] Ramban** rejects the first explanation: the others were also born in his old age, and Yissachar and Zevulun are only slightly older. Rather, a ben zekunim is the son who serves his elderly father and is always with him.
-- **The striped coat** (Bereishit Rabba): "צריך אדם שלא לשנות בין בניו" (A person must not treat one of his sons differently from the others).
+  - [Rashi](sefaria:Rashi_on_Genesis.37.3): he was born in Yaakov's old age. [Onkelos](sefaria:Onkelos_Genesis.37.3): "בר חכים" (a wise son), Yaakov passed on to him everything he had learned. Another view: his face resembled his father's.
+  - **[5] [Ramban](sefaria:Ramban_on_Genesis.37.3)** rejects the first explanation: the others were also born in his old age, and Yissachar and Zevulun are only slightly older. Rather, a ben zekunim is the son who serves his elderly father and is always with him.
+- **The striped coat** ([Bereishit Rabba](sefaria:Bereshit_Rabbah.84.8)): "צריך אדם שלא לשנות בין בניו" (A person must not treat one of his sons differently from the others).
 
 **The dreams**
 
@@ -29,18 +29,18 @@
 | Who bows | The brothers | The brothers and the parents |
 | How Yosef appears | As a symbol, a sheaf | As himself |
 
-**Yaakov's reaction** (Rashi): he scolded him to remove the jealousy from the brothers' hearts. But he "שמר את הדבר" (kept the matter): he waited for it to come true.
+**Yaakov's reaction** ([Rashi](sefaria:Rashi_on_Genesis.37.10)): he scolded him to remove the jealousy from the brothers' hearts. But he "שמר את הדבר" (kept the matter): he waited for it to come true.
 
 ### The mission (12-17)
 
-- **"הנני" (Here I am)** (Rashi): humility and promptness, although he knew that his brothers hated him.
-- **[5] "מעמק חברון" (From the valley of Chevron)** (Rashi): but Chevron is on a mountain! Rather, "מעצה עמוקה" (from the deep counsel) of Avraham, who is buried in Chevron, to fulfil "כי גר יהיה זרעך" (your offspring will be strangers).
-- **[5] "וימצאהו איש" (A man found him)** (Ramban): Yosef could have gone back, and carried on out of respect for his father. And Hashem provided him with a guide: "הגזרה אמת והחריצות שקר" (the decree is true and human effort is false).
+- **"הנני" (Here I am)** ([Rashi](sefaria:Rashi_on_Genesis.37.13)): humility and promptness, although he knew that his brothers hated him.
+- **[5] "מעמק חברון" (From the valley of Chevron)** ([Rashi](sefaria:Rashi_on_Genesis.37.14)): but Chevron is on a mountain! Rather, "מעצה עמוקה" (from the deep counsel) of Avraham, who is buried in Chevron, to fulfil "כי גר יהיה זרעך" (your offspring will be strangers).
+- **[5] "וימצאהו איש" (A man found him)** ([Ramban](sefaria:Ramban_on_Genesis.37.15)): Yosef could have gone back, and carried on out of respect for his father. And Hashem provided him with a guide: "הגזרה אמת והחריצות שקר" (the decree is true and human effort is false).
 
 ### The sale (18-36)
 
-- **Sforno, why did they want to kill him?** They thought Yosef was plotting against them so that Yaakov would curse them and he would remain "לבדו ברוך" (the only one blessed). So they thought: "הבא להרגך השכם להרגו" (If someone comes to kill you, kill him first). They misread his intention.
-- **Tanchuma:** the sale was a grave sin, and they were not atoned for it until their death.
+- **[Sforno](sefaria:Sforno_on_Genesis.37.18), why did they want to kill him?** They thought Yosef was plotting against them so that Yaakov would curse them and he would remain "לבדו ברוך" (the only one blessed). So they thought: "הבא להרגך השכם להרגו" (If someone comes to kill you, kill him first). They misread his intention.
+- **[Tanchuma](sefaria:Midrash_Tanchuma,_Vayeshev.2):** the sale was a grave sin, and they were not atoned for it until their death.
 
 |  | Reuven | Yehuda |
 | --- | --- | --- |
@@ -48,24 +48,24 @@
 | The reason | "אל תשפכו דם" (Do not shed blood) | "מה בצע... כי אחינו בשרנו הוא" (What do we gain... for he is our brother, our flesh) |
 | The intention | "למען הציל אתו מידם" (To save him from their hands) | Not to kill, and to profit |
 
-- **"למען הציל אתו" (To save him)** (Rashi): divine inspiration testifies for him. Reuven did not say this to the brothers. **[5]** The proof: it makes no sense that he would tell them, and if these were his words it would say "מידכם" (from your hands).
-- **"והבור רק אין בו מים" (The pit was empty, there was no water in it)** (Rashi): there was no water, but there were snakes and scorpions.
+- **"למען הציל אתו" (To save him)** ([Rashi](sefaria:Rashi_on_Genesis.37.22)): divine inspiration testifies for him. Reuven did not say this to the brothers. **[5]** The proof: it makes no sense that he would tell them, and if these were his words it would say "מידכם" (from your hands).
+- **"והבור רק אין בו מים" (The pit was empty, there was no water in it)** ([Rashi](sefaria:Rashi_on_Genesis.37.24)): there was no water, but there were snakes and scorpions.
 - **"וישבו לאכל לחם" (They sat down to eat bread):** indifference, while Yosef was begging (according to chapter 42).
-- **Who sold him?** (Enrichment) Rashi: the brothers. Rashbam: the Midyanim, without the brothers' knowledge.
+- **Who sold him?** (Enrichment) [Rashi](sefaria:Rashi_on_Genesis.37.28): the brothers. [Rashbam](sefaria:Rashbam_on_Genesis.37.28): the Midyanim, without the brothers' knowledge.
 - **Yaakov:** sees the coat dipped in blood, tears his clothes and refuses to be comforted.
 
 ## Chapter 42:1-25: The first meeting
 
 **What happens:** the brothers come to buy food without Binyamin. Yosef recognizes them, accuses them of spying, locks them up for three days, keeps Shimon and demands Binyamin.
 
-- **"אחי יוסף" (Yosef's brothers)** (Rashi): not "בני יעקב" (Yaakov's sons), because they regretted it and intended to ransom him at any price.
-- **"והם לא הכרהו" (They did not recognize him)** (Rashi): when they parted he did not yet have a beard, and now he does. Ramban (Enrichment): it did not occur to them that the slave was the ruler.
-- **"ויתנכר אליהם" (He acted as a stranger to them)** (Rashi): he spoke harshly to them, like a foreigner.
+- **"אחי יוסף" (Yosef's brothers)** ([Rashi](sefaria:Rashi_on_Genesis.42.3)): not "בני יעקב" (Yaakov's sons), because they regretted it and intended to ransom him at any price.
+- **"והם לא הכרהו" (They did not recognize him)** ([Rashi](sefaria:Rashi_on_Genesis.42.8)): when they parted he did not yet have a beard, and now he does. [Ramban](sefaria:Ramban_on_Genesis.42.8) (Enrichment): it did not occur to them that the slave was the ruler.
+- **"ויתנכר אליהם" (He acted as a stranger to them)** ([Rashi](sefaria:Rashi_on_Genesis.42.7)): he spoke harshly to them, like a foreigner.
 
 ### What was the spying charge based on?
 
-- **Rashi:** they entered through ten gates. Yaakov had told them to because of the evil eye. They answered that they had spread out to look for their lost brother.
-- **[5] Ramban** (you need one):
+- **[Rashi](sefaria:Rashi_on_Genesis.42.12):** they entered through ten gates. Yaakov had told them to because of the evil eye. They answered that they had spread out to look for their lost brother.
+- **[5] [Ramban](sefaria:Ramban_on_Genesis.42.9)** (you need one):
   1. They look respectable, and people like that send servants.
   2. They were the first to come from Canaan to buy food.
 
@@ -73,12 +73,12 @@
 
 | Commentator | Explanation |
 | --- | --- |
-| R. Yitzchak Arama (Akeidat Yitzchak) | To check whether they still hate or have repented. The test is how they will treat Binyamin. |
-| [5] Ramban | To fulfil the dreams in order: first 11 brothers, so Binyamin is needed, and afterwards his father too. |
+| R. Yitzchak Arama ([Akeidat Yitzchak](sefaria:Akeidat_Yitzchak.29)) | To check whether they still hate or have repented. The test is how they will treat Binyamin. |
+| [5] [Ramban](sefaria:Ramban_on_Genesis.42.9) | To fulfil the dreams in order: first 11 brothers, so Binyamin is needed, and afterwards his father too. |
 
-**[5] Why did he not send word to his father?** Ramban: he knew that the bowing had to happen in Egypt. Otherwise it would have been a great sin to cause his father pain.
+**[5] Why did he not send word to his father?** [Ramban](sefaria:Ramban_on_Genesis.42.9): he knew that the bowing had to happen in Egypt. Otherwise it would have been a great sin to cause his father pain.
 
-**[5] Arama rejects Ramban:** (1) What is the benefit in fulfilling the dreams? (2) Even if there is one, it is forbidden to sin against his father. (3) The One who gives dreams will fulfil them, and that is not man's job.
+**[5] [Arama](sefaria:Akeidat_Yitzchak.29) rejects [Ramban](sefaria:Ramban_on_Genesis.42.9):** (1) What is the benefit in fulfilling the dreams? (2) Even if there is one, it is forbidden to sin against his father. (3) The One who gives dreams will fulfil them, and that is not man's job.
 
 **Rav Chanan Porat** (Enrichment): Yosef kept silent so as not to break up the family.
 
@@ -86,24 +86,24 @@
 
 "אבל אשמים אנחנו על אחינו אשר ראינו צרת נפשו בהתחננו אלינו ולא שמענו" (Indeed we are guilty about our brother, whose anguish we saw when he begged us and we did not listen).
 
-- **Radak:** when trouble comes, one must examine one's deeds, regret and confess.
-- **Sforno:** they regret their **cruelty**. **Measure for measure:** the man is cruel to them as they were cruel to their brother.
+- **[Radak](sefaria:Radak_on_Genesis.42.21):** when trouble comes, one must examine one's deeds, regret and confess.
+- **[Sforno](sefaria:Sforno_on_Genesis.42.21):** they regret their **cruelty**. **Measure for measure:** the man is cruel to them as they were cruel to their brother.
 - **Nechama Leibowitz, why now?** Because again ten left and nine will return, and again they will have to explain to their father why a brother is missing.
-- **[5] Why is the begging not mentioned in chapter 37?** Ramban: (1) It is obvious. (2) The text was brief about their disgrace. (3) The text is brief in one place and expands in another. The second explanation fits only this story.
-- **Why Shimon?** (Enrichment, Rashi) He threw Yosef into the pit, or to separate him from Levi.
+- **[5] Why is the begging not mentioned in chapter 37?** [Ramban](sefaria:Ramban_on_Genesis.42.21): (1) It is obvious. (2) The text was brief about their disgrace. (3) The text is brief in one place and expands in another. The second explanation fits only this story.
+- **Why Shimon?** (Enrichment, [Rashi](sefaria:Rashi_on_Genesis.42.24)) He threw Yosef into the pit, or to separate him from Levi.
 
 ## Chapter 42:26 to 43: Reuven and Yehuda
 
 **What happens:** the brothers find the money in their sacks and tell Yaakov, and he refuses to send Binyamin. When the food runs out Yehuda persuades him. In Egypt Yosef hosts them, and weeps in secret when he sees Binyamin.
 
 - **"מה זאת עשה אלהים לנו" (What is this that God has done to us):** the brothers understand that the troubles come from Hashem.
-- **"אתי שכלתם" (You have bereaved me)** (Rashi): Yaakov suspected that they had killed or sold Shimon, like Yosef.
+- **"אתי שכלתם" (You have bereaved me)** ([Rashi](sefaria:Rashi_on_Genesis.42.36)): Yaakov suspected that they had killed or sold Shimon, like Yosef.
 
 ### [5] The report to Yaakov against what happened
 
 - **What they hid:** the imprisonment, and that leaving Shimon was an arrest ("הניחו אתי" (leave with me)).
 - **What they added:** "ואת הארץ תסחרו" (and you may trade in the land).
-- **Ramban:** (1) They altered it for the sake of peace, so that Yaakov would send Binyamin. (2) Perhaps Yosef really said it, and the text was brief.
+- **[Ramban](sefaria:Ramban_on_Genesis.42.34):** (1) They altered it for the sake of peace, so that Yaakov would send Binyamin. (2) Perhaps Yosef really said it, and the text was brief.
 
 ### Why did Yaakov agree to Yehuda and not to Reuven?
 
@@ -114,39 +114,39 @@
 | The guarantee | "את שני בני תמית" (Kill my two sons) | "אנכי אערבנו... וחטאתי לך כל הימים" (I will guarantee him... and I will have sinned to you forever) |
 | The character | Sinned against his father in the past | A leader, took responsibility (Tamar) |
 
-**Rashi on Reuven:** "בכור שוטה" (a foolish firstborn), are his sons not my sons too?
+**[Rashi](sefaria:Rashi_on_Genesis.42.38) on Reuven:** "בכור שוטה" (a foolish firstborn), are his sons not my sons too?
 
 ### The second descent (43:11-34)
 
 - **Yaakov's preparations:** a gift and prayer ("ואל שדי יתן לכם רחמים" (may El Shaddai grant you mercy)). Similar to the preparations before meeting Esav.
-- **"אחיכם אחר" (Your other brother)** (Enrichment, Rashi): divine inspiration entered him, and he hinted at Yosef too.
-- **"נכמרו רחמיו" (His mercy was stirred)** (Enrichment, Rashi): Binyamin named all his sons after Yosef's troubles.
+- **"אחיכם אחר" (Your other brother)** (Enrichment, [Rashi](sefaria:Rashi_on_Genesis.43.14)): divine inspiration entered him, and he hinted at Yosef too.
+- **"נכמרו רחמיו" (His mercy was stirred)** (Enrichment, [Rashi](sefaria:Rashi_on_Genesis.43.30)): Binyamin named all his sons after Yosef's troubles.
 - Yosef seats them by order of birth, and they are astonished.
-- **Binyamin receives five times as much.** Sforno (Enrichment): "לראות אם יקנאו בו" (to see if they would envy him).
+- **Binyamin receives five times as much.** [Sforno](sefaria:Sforno_on_Genesis.43.34) (Enrichment): "לראות אם יקנאו בו" (to see if they would envy him).
 
 ## Chapter 44: The goblet and Yehuda's speech
 
 ### Why the goblet plot?
 
-- **Abarbanel:** Yosef still doubted whether the brothers loved Binyamin or still hated Rachel's sons. He checks whether they will fight for him.
-- **[5] Abarbanel continued, why did he return the money too?** So that they would understand that it was a plot and that Binyamin was not a thief. Otherwise they might abandon him out of shame and not out of hatred, as Rachel stole the terafim.
-- **Rambam, complete repentance (תשובה גמורה):** a person who returns to the same situation, can sin, and refrains. The brothers can again abandon a son of Rachel, and do not.
+- **[Abarbanel](sefaria:Abarbanel_on_Torah,_Genesis.43.15):** Yosef still doubted whether the brothers loved Binyamin or still hated Rachel's sons. He checks whether they will fight for him.
+- **[5] [Abarbanel](sefaria:Abarbanel_on_Torah,_Genesis.43.15) continued, why did he return the money too?** So that they would understand that it was a plot and that Binyamin was not a thief. Otherwise they might abandon him out of shame and not out of hatred, as Rachel stole the terafim.
+- **[Rambam](sefaria:Mishneh_Torah,_Repentance.2.1), complete repentance (תשובה גמורה):** a person who returns to the same situation, can sin, and refrains. The brothers can again abandon a son of Rachel, and do not.
 
 ### The brothers' reaction (7-16)
 
-- **Kal vachomer** (Rashi: one of ten in the Torah). The lighter case: we returned money we found in our sacks. The weightier: surely we would not steal from your master's house.
+- **Kal vachomer** ([Rashi](sefaria:Rashi_on_Genesis.44.8): one of ten in the Torah). The lighter case: we returned money we found in our sacks. The weightier: surely we would not steal from your master's house.
 - They all tear their clothes and return. No one blames Binyamin.
-- **"האלהים מצא את עון עבדיך" (God has found your servants' sin)** (Sforno): not about the goblet, but about the old sin.
+- **"האלהים מצא את עון עבדיך" (God has found your servants' sin)** ([Sforno](sefaria:Sforno_on_Genesis.44.16)): not about the goblet, but about the old sin.
 - "יהודה ואחיו" (Yehuda and his brothers): Yehuda is now the leader.
 
 ### Yehuda's speech (18-34)
 
 **Appeasement or war?**
 
-| Appeasement (peshat) | Firmness (Chazal and Rashi) |
+| Appeasement (peshat) | Firmness (Chazal and [Rashi](sefaria:Rashi_on_Genesis.44.18)) |
 | --- | --- |
 | Flattery: "עבד" (servant) 13 times, "אדוני" (my lord) 7, "כי כמוך כפרעה" (for you are like Pharaoh) | "ויגש" (He came near): war, appeasement and prayer. Yehuda is ready for anything. |
-| Pity: "אב" (father) 14 times, "נער" (boy) 7, "אח" (brother) 6 | Rashi: "ואל יחר אפך" (do not be angry), which shows that he spoke harshly to him |
+| Pity: "אב" (father) 14 times, "נער" (boy) 7, "אח" (brother) 6 | [Rashi](sefaria:Rashi_on_Genesis.44.18): "ואל יחר אפך" (do not be angry), which shows that he spoke harshly to him |
 
 **The structure of the speech**
 
@@ -165,10 +165,10 @@
 ### Why now?
 
 1. **Peshat:** Yehuda's speech touched his heart. He also understood for the first time that Yaakov and the brothers think he is dead.
-2. **Abarbanel and Akeidat Yitzchak:** the brothers proved complete repentance.
-3. **Ramban** (Enrichment): the first dream was fulfilled, and the second can now be.
+2. **[Abarbanel](sefaria:Abarbanel_on_Torah,_Genesis.45.1) and Akeidat Yitzchak:** the brothers proved complete repentance.
+3. **[Ramban](sefaria:Ramban_on_Genesis.42.9)** (Enrichment): the first dream was fulfilled, and the second can now be.
 
-**"הוציאו כל איש מעלי" (Send everyone away from me)** (Ramban): the Egyptians there were asking him to forgive Binyamin. Yosef sent them out so that they would not hear about the sale. So he protected **his brothers' honor**, and the Egyptians' trust in the family.
+**"הוציאו כל איש מעלי" (Send everyone away from me)** ([Ramban](sefaria:Ramban_on_Genesis.45.1)): the Egyptians there were asking him to forgive Binyamin. Yosef sent them out so that they would not hear about the sale. So he protected **his brothers' honor**, and the Egyptians' trust in the family.
 
 ### The double causality (5-8)
 
@@ -186,12 +186,12 @@
 - **The brothers:** they are shocked and cannot answer. They speak only after Yosef weeps and kisses them.
 - **Pharaoh:** is pleased and sends wagons.
 - **Yaakov, in stages:** "ויפג לבו כי לא האמין להם" (his heart went numb, for he did not believe them), he sees the wagons, "ותחי רוח יעקב" (Yaakov's spirit revived), "אלכה ואראנו בטרם אמות" (I will go and see him before I die).
-- **"ותחי רוח יעקב" (Yaakov's spirit revived)** (Rashi): the Shechina, which had left him, returned to him.
-- **"אל תרגזו בדרך" (Do not quarrel on the way)** (Enrichment, Rashi): do not deal with halacha on the road. Peshat: do not argue about the sale.
+- **"ותחי רוח יעקב" (Yaakov's spirit revived)** ([Rashi](sefaria:Rashi_on_Genesis.45.27)): the Shechina, which had left him, returned to him.
+- **"אל תרגזו בדרך" (Do not quarrel on the way)** (Enrichment, [Rashi](sefaria:Rashi_on_Genesis.45.24)): do not deal with halacha on the road. Peshat: do not argue about the sale.
 
 ### [5] Did Yaakov know about the sale?
 
-| Rashi (42:36) | Ramban (45:27) |
+| [Rashi](sefaria:Rashi_on_Genesis.42.36) (42:36) | [Ramban](sefaria:Ramban_on_Genesis.45.27) (45:27) |
 | --- | --- |
 | He suspected them: "שמא הרגוהו או מכרוהו כיוסף" (perhaps they killed him or sold him like Yosef) | He never knew all his life. He thought Yosef got lost in the field and was sold. |
 |  | Proof: had he known, the brothers would have asked him to instruct Yosef himself. |
@@ -209,18 +209,18 @@
 | 2. Goren Ha'atad | A great eulogy. The Canaanites call the place "אבל מצרים" (Avel Mitzrayim). |
 | 3. The Cave of Machpela | Only the sons. All are called "בניו" (his sons) and are equal in status. |
 
-- **Why did the Egyptians weep?** Radak: in honor of Yosef, and according to Chazal also in honor of Yaakov, because the famine stopped thanks to him. Rashi: blessing came to them because of him.
-- Yosef is very important but **not independent**: he needs permission to leave, and the women and children stay behind. Rashi (Enrichment): Pharaoh agreed only because of the oath.
+- **Why did the Egyptians weep?** [Radak](sefaria:Radak_on_Genesis.50.3): in honor of Yosef, and according to Chazal also in honor of Yaakov, because the famine stopped thanks to him. [Rashi](sefaria:Rashi_on_Genesis.50.3): blessing came to them because of him.
+- Yosef is very important but **not independent**: he needs permission to leave, and the women and children stay behind. [Rashi](sefaria:Rashi_on_Genesis.50.6) (Enrichment): Pharaoh agreed only because of the oath.
 
 ### The brothers' fear (15-21)
 
 - **Radak:** perhaps Yosef did them no harm only out of respect for his father, and now he will take revenge.
-- **"אביך צוה" (Your father commanded)** (Rashi): "שינו בדבר מפני השלום" (they altered the matter for the sake of peace). Yaakov did not command this, because he did not suspect Yosef.
-- **"ויבך יוסף" (Yosef wept):** Bereishit Rabba: "כך אחי חושדין אותי?" (Is this how my brothers suspect me?) Bechor Shor: he pitied them.
+- **"אביך צוה" (Your father commanded)** ([Rashi](sefaria:Rashi_on_Genesis.50.16)): "שינו בדבר מפני השלום" (they altered the matter for the sake of peace). Yaakov did not command this, because he did not suspect Yosef.
+- **"ויבך יוסף" (Yosef wept):** [Bereishit Rabba](sefaria:Bereshit_Rabbah.100.8): "כך אחי חושדין אותי?" (Is this how my brothers suspect me?) [Bechor Shor](sefaria:Bekhor_Shor,_Genesis.50.17): he pitied them.
 - **Yosef's answer:**
-  1. "התחת אלהים אני" (Am I in God's place), "ואתם חשבתם עלי רעה אלהים חשבה לטבה" (you planned evil against me, God planned it for good). Rashi: if all of you together did not manage to harm me, how could I alone harm you? This is again **double causality**.
+  1. "התחת אלהים אני" (Am I in God's place), "ואתם חשבתם עלי רעה אלהים חשבה לטבה" (you planned evil against me, God planned it for good). [Rashi](sefaria:Rashi_on_Genesis.50.19): if all of you together did not manage to harm me, how could I alone harm you? This is again **double causality**.
   2. "אנכי אכלכל אתכם ואת טפכם" (I will support you and your children).
-- **Rabbeinu Bachya** (Enrichment): it does not say that Yosef forgave. He calmed them and kept the family united.
+- **[Rabbeinu Bachya](sefaria:Rabbeinu_Bahya,_Bereshit.50.17)** (Enrichment): it does not say that Yosef forgave. He calmed them and kept the family united.
 
 ### Yosef's oath (22-26)
 

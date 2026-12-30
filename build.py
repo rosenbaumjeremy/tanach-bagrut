@@ -3,7 +3,7 @@
 Usage: pip install markdown-it-py && python build.py
 Both languages must keep the same headings, tables and lists; the build stops if they differ.
 """
-import html, pathlib, re, sys
+import html, json, pathlib, re, sys
 from markdown_it import MarkdownIt
 
 ROOT = pathlib.Path(__file__).parent
@@ -16,6 +16,20 @@ BOOKS = [
     ("tehilim", ["tehilim"], "תהלים", "Tehilim"),
     ("rut", ["rut"], "רות", "Rut"),
 ]
+# Which verses open under each chapter heading: (English book, Hebrew name, English name, [(chapter, first, last)])
+G, I, J, P, R = ("Genesis", "בראשית", "Bereishit"), ("Isaiah", "ישעיהו", "Yeshayahu"), ("Jonah", "יונה", "Yona"), ("Psalms", "תהלים", "Tehilim"), ("Ruth", "רות", "Rut")
+PEREK = {
+    "avraham": (G, [[(12,)], [(15,)], [(17,)], [(18,)], [(22,)]]),
+    "yaakov": (G, [[(25,)], [(27,), (28, 1, 9)], [(28, 10, 22)], [(32,), (33,)]]),
+    "yosef": (G, [[(37,)], [(42, 1, 25)], [(42, 26, 38), (43,)], [(44,)], [(45,)], [(50,)]]),
+    "yeshayahu": (I, [[(1,)], [(2,)], [(5,)], [(11,)], [(54,)], [(58,)]]),
+    "yeshayahu-plus": (I, [[(6,)], [(7,)], [(10,)]]),
+    "yona": (J, [[(1,)], [(2,)], [(3,)], [(4,)]]),
+    "tehilim": (P, [[(121,)], [(126,)], [(130,)]]),
+    "rut": (R, [[(1,)], [(2,)], [(3,)], [(4,)]]),
+}
+CHAPTER_HEAD = re.compile(r"<h2>(?=(?:<span[^>]*>[^<]*</span> )?(?:פרק|פרקים|יונה פרק|תהלים ק|Chapters? \d|Yona chapter|Tehilim \d))(.*?)</h2>")
+VERSES = json.loads((ROOT / "content" / "verses.json").read_text("utf-8"))
 NIK = "\u0591-\u05c7"
 md = MarkdownIt("commonmark").enable("table")
 
@@ -23,7 +37,7 @@ md = MarkdownIt("commonmark").enable("table")
 def render(text, lang):
     # A quote mark between Hebrew letters is an abbreviation (רש"י), not a quotation.
     text = re.sub(rf"(?<=[א-ת{NIK}])\"(?=[א-ת](?![א-ת{NIK}']))", "״", text)
-    out = md.render(text)
+    out = links(md.render(text), lang)
 
     def quote(m):
         s = m.group(1)
@@ -34,8 +48,58 @@ def render(text, lang):
     out = re.sub(r"&quot;((?:(?!&quot;|</?(?:p|li|td|th|h\d)).)+)&quot;", quote, out)
     badge = '5 יח״ל' if lang == "he" else "5 units"
     out = out.replace("<strong>[5]</strong>", "[5]").replace("[5]", f'<span class="five">{badge}</span>')
-    out = re.sub(r"\((העמקה|Enrichment)([^()<]*)\)", r'<span class="enr">\1\2</span>', out)
+    out = re.sub(r"\((העמקה|Enrichment)((?:[^()<]|</?a\b[^>]*>)*)\)", r'<span class="enr">\1\2</span>', out)
     return out.replace("<table>", '<div class="tbl"><table>').replace("</table>", "</table></div>")
+
+
+def gem(n):
+    """Hebrew numeral: 15 -> טו."""
+    s = "ק" * (n // 100)
+    n %= 100
+    if n in (15, 16):
+        return s + "ט" + "וז"[n - 15]
+    return s + ["", *"יכלמנסעפצ"][n // 10] + ["", *"אבגדהוזחט"][n % 10]
+
+
+def sefaria(ref, lang):
+    # In English show Hebrew beside the translation, since many commentaries have no translation.
+    return f'https://www.sefaria.org/{ref}?lang={"he" if lang == "he" else "bi"}'
+
+
+def links(h, lang):
+    tip = "פתיחה בספריא" if lang == "he" else "Open on Sefaria"
+    return re.sub(r'<a href="sefaria:([^"]+)">', lambda m: f'<a class="src" href="{sefaria(m.group(1), lang)}" target="_blank" rel="noopener" title="{tip}">', h)
+
+
+def perek(book, spans, lang):
+    """The chapter itself, each verse with a button to Steinsaltz's commentary on it."""
+    (ref, he, en), rows, names = book, [], []
+    for c, *r in spans:
+        text = VERSES[f"{ref}.{c}"]
+        a, z = r or (1, len(text))
+        part = "" if not r else (f", {gem(a)}–{gem(z)}" if lang == "he" else f":{a}–{z}")
+        names.append((gem(c) if lang == "he" else str(c)) + part)
+        if len(spans) > 1:
+            rows.append(f'<p class="pc">{"פרק " + gem(c) if lang == "he" else f"Chapter {c}"}</p>')
+        for v in range(a, z + 1):
+            st = f'https://www.sefaria.org/Steinsaltz_on_{ref}.{c}.{v}?lang={lang}'
+            label, tip = ("שטיינזלץ", f"ביאור שטיינזלץ לפסוק {gem(v)}, בספריא") if lang == "he" else ("Steinsaltz", f"Steinsaltz on verse {v}, on Sefaria")
+            rows.append(f'<div class="v"><span class="vn">{gem(v)}</span><span class="vt" lang="he" dir="rtl">{html.escape(text[v - 1], quote=False)}</span>'
+                        f'<a class="st" href="{st}" target="_blank" rel="noopener" aria-label="{tip}" title="{tip}">{label}</a></div>')
+    if lang == "he":
+        title, note = f'הפרק עצמו: {he} {" ו־".join(names)}', "הכפתור שליד כל פסוק פותח את ביאור שטיינזלץ בספריא."
+    else:
+        title, note = f'The chapter itself: {en} {" and ".join(names)}', "The button beside each verse opens Steinsaltz's explanation in English on Sefaria."
+    return f'<details class="perek"><summary><span>{title}</span></summary><div class="vs"><p class="vnote">{note}</p>{"".join(rows)}</div></details>'
+
+
+def chapters(h, f, lang):
+    book, plan = PEREK[f]
+    found = CHAPTER_HEAD.findall(h)
+    if len(found) != len(plan):
+        sys.exit(f"{f} ({lang}): {len(found)} chapter headings, expected {len(plan)}")
+    it = iter(plan)
+    return CHAPTER_HEAD.sub(lambda m: m.group(0) + perek(book, next(it), lang), h)
 
 
 def self_test(h):
@@ -60,7 +124,7 @@ nav, body = [], []
 for book, files, he, en in BOOKS:
     pages = {}
     for lang in ("he", "en"):
-        h = "".join(self_test(render((ROOT / "content" / lang / f"{f}.md").read_text("utf-8"), lang)) for f in files)
+        h = "".join(chapters(self_test(render((ROOT / "content" / lang / f"{f}.md").read_text("utf-8"), lang)), f, lang) for f in files)
         first = h.index("<h1>") + 4
         pages[lang] = h[:first] + h[first:].replace("<h1>", '<h1 class="part">')
     if shape(pages["he"]) != shape(pages["en"]):

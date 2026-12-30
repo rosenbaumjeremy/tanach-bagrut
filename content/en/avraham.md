@@ -14,18 +14,18 @@ The Torah explains why Noach was chosen ("איש צדיק תמים" (a righteous
 
 | Source | Explanation |
 | --- | --- |
-| Maharal | Noach's choice was an "בחירה פרטית" (individual choice), based on his deeds, so it could be cancelled. Avraham's was a "בחירה כללית" (general choice) of a nation. It does not depend on deeds, so it is eternal. |
-| [5] Sefat Emet | "לך לך" (Lech lecha) is said to all people at all times. Avraham's praise is that he "שמע וקיבל" (heard and accepted), and was ready to receive the call. |
+| [Maharal](sefaria:Netzach_Yisrael.11) | Noach's choice was an "בחירה פרטית" (individual choice), based on his deeds, so it could be cancelled. Avraham's was a "בחירה כללית" (general choice) of a nation. It does not depend on deeds, so it is eternal. |
+| [5] [Sefat Emet](sefaria:Sefat_Emet,_Genesis,_Lech_Lecha.1.5) | "לך לך" (Lech lecha) is said to all people at all times. Avraham's praise is that he "שמע וקיבל" (heard and accepted), and was ready to receive the call. |
 
 ### The first test (1-3)
 
-- **Repetition and progression:** "מארצך וממולדתך ומבית אביך" (from your land, your birthplace and your father's house). **Ramban:** it is hard to leave one's land, harder to leave one's birthplace, and hardest of all to leave one's father's house. Avraham leaves "הכל לאהבתו של הקב"ה" (everything for the love of Hashem).
-- **An unknown destination:** "אל הארץ אשר אראך" (to the land that I will show you). **Radak:** Avraham did not know whether the land was good or bad, and accepted everything out of love.
+- **Repetition and progression:** "מארצך וממולדתך ומבית אביך" (from your land, your birthplace and your father's house). **[Ramban](sefaria:Ramban_on_Genesis.12.1):** it is hard to leave one's land, harder to leave one's birthplace, and hardest of all to leave one's father's house. Avraham leaves "הכל לאהבתו של הקב"ה" (everything for the love of Hashem).
+- **An unknown destination:** "אל הארץ אשר אראך" (to the land that I will show you). **[Radak](sefaria:Radak_on_Genesis.12.1):** Avraham did not know whether the land was good or bad, and accepted everything out of love.
 - **The blessing and the calling:** "ואעשך לגוי גדול" (I will make you a great nation) (the promise of offspring), "ונברכו בך כל משפחת האדמה" (all the families of the earth will be blessed through you).
 
 ### Carrying out the command (4-9)
 
-- **"ואת הנפש אשר עשו בחרן" (The souls they had made in Charan)** (Rashi):
+- **"ואת הנפש אשר עשו בחרן" (The souls they had made in Charan)** ([Rashi](sefaria:Rashi_on_Genesis.12.5)):
   - Derash: Avraham converted the men and Sarah the women, "כאלו עשאום" (as if they had made them).
   - Peshat: servants they had acquired. Evidence: "עשה את כל הכבוד הזה" (he made all this wealth).
 - **The promise of the Land:** "לזרעך אתן את הארץ הזאת" (To your offspring I will give this land) (7).
@@ -36,17 +36,17 @@ The Torah explains why Noach was chosen ("איש צדיק תמים" (a righteous
 
 A famine, the descent to Egypt, "אמרי נא אחתי את" (please say you are my sister). Sarah is taken to Pharaoh's house, Hashem brings plagues, and Pharaoh sends them away.
 
-**What was the plan? Sforno:** anyone who wanted Sarah would come to negotiate with her "אחיה" (brother), and meanwhile they would manage to leave. The plan failed because Pharaoh took her without negotiating.
+**What was the plan? [Sforno](sefaria:Sforno_on_Genesis.12.13):** anyone who wanted Sarah would come to negotiate with her "אחיה" (brother), and meanwhile they would manage to leave. The plan failed because Pharaoh took her without negotiating.
 
 **[5] Did Avraham act properly?**
 
-| Radak: yes | Ramban: no |
+| [Radak](sefaria:Radak_on_Genesis.12.12): yes | [Ramban](sefaria:Ramban_on_Genesis.12.10): no |
 | --- | --- |
 | The famine was a test, and Avraham did not question Hashem. He had livestock and many people, and could not stay. | "חטא חטא גדול בשגגה" (He committed a great sin unintentionally): he put Sarah in danger, and should have trusted Hashem. Leaving the Land was also a sin. |
 | "שלא יסמוך במקום סכנה על הנס" (One should not rely on a miracle in a place of danger) | Because of this the exile in Egypt was decreed on his offspring |
 | Human effort | Trust |
 
-### "כל מה שאירע לאבות סימן לבנים" (Whatever happened to the Avot is a sign for the children) (Ramban 12:6, 10)
+### "כל מה שאירע לאבות סימן לבנים" (Whatever happened to the Avot is a sign for the children) ([Ramban](sefaria:Ramban_on_Genesis.12.6) 12:6, 10)
 
 The stories of the Avot are told in detail because they teach what will happen to their offspring.
 
@@ -66,25 +66,25 @@ The stories of the Avot are told in detail because they teach what will happen t
 
 ### The promise of offspring (1-6)
 
-- **"ויאמר... ויאמר" (He said... he said)** (2-3): the same speaker twice, a sign of a pause. **Abarbanel:** Avraham, in his humility, first asked by hint. Hashem did not answer, because He "מתאוה לתפלתם של צדיקים" (desires the prayers of the righteous), so Avraham asked openly: "הן לי לא נתתה זרע" (You have given me no offspring).
-- **"ויוצא אתו החוצה" (He took him outside)** (Rashi):
+- **"ויאמר... ויאמר" (He said... he said)** (2-3): the same speaker twice, a sign of a pause. **[Abarbanel](sefaria:Abarbanel_on_Torah,_Genesis.15.3):** Avraham, in his humility, first asked by hint. Hashem did not answer, because He "מתאוה לתפלתם של צדיקים" (desires the prayers of the righteous), so Avraham asked openly: "הן לי לא נתתה זרע" (You have given me no offspring).
+- **"ויוצא אתו החוצה" (He took him outside)** ([Rashi](sefaria:Rashi_on_Genesis.15.5)):
   1. Peshat: He took him out of the tent to see the stars.
   2. Derash: "צא מאצטגנינות שלך" (Leave your astrology). Avram has no son, but Avraham does.
   3. Derash: He took him "מחללו של עולם" (out of the space of the world) and lifted him above the stars. Israel is above the laws of nature and fate.
-- **"והאמן בה' ויחשבה לו צדקה" (He believed in Hashem, and He counted it to him as righteousness)** (Rashi): Avraham did not ask for a sign. Hashem counted his faith as a merit.
+- **"והאמן בה' ויחשבה לו צדקה" (He believed in Hashem, and He counted it to him as righteousness)** ([Rashi](sefaria:Rashi_on_Genesis.15.6)): Avraham did not ask for a sign. Hashem counted his faith as a merit.
 
 **What was new in the promise of offspring?** A son born to Avraham himself, a symbolic act, and his response: "והאמן" (he believed).
 
 ### "במה אדע כי אירשנה" (How will I know that I will inherit it) (8)
 
-**Ramban:** Avraham feared two things, and asked for certain knowledge:
+**[Ramban](sefaria:Ramban_on_Genesis.15.7):** Avraham feared two things, and asked for certain knowledge:
 
 1. That his own sin or his offspring's would prevent the inheritance.
 2. That the Canaanites would repent and not be driven out.
 
 So Hashem made a covenant "שיירשנה על כל פנים" (that he would inherit it in any case).
 
-### The covenant: peshat and derash (Rashi)
+### The covenant: peshat and derash ([Rashi](sefaria:Rashi_on_Genesis.15.10))
 
 | Peshat | Derash |
 | --- | --- |
@@ -97,9 +97,9 @@ So Hashem made a covenant "שיירשנה על כל פנים" (that he would inh
 
 "ידע תדע כי גר יהיה זרעך בארץ לא להם ועבדום וענו אתם ארבע מאות שנה" (Know for certain that your offspring will be strangers in a land not theirs, and they will enslave them and oppress them for four hundred years). And then: "ואחרי כן יצאו ברכש גדול" (afterwards they will leave with great wealth), "ודור רביעי ישובו הנה" (the fourth generation will return here).
 
-- **Rashi:** "אימה חשכה גדלה" (a great dark dread) hints at the troubles and darkness of the exiles.
+- **[Rashi](sefaria:Rashi_on_Genesis.15.12):** "אימה חשכה גדלה" (a great dark dread) hints at the troubles and darkness of the exiles.
 - **Rav Chanan Porat, why exile?** A natural bond to a land ("תבנית נוף מולדתו" (the landscape of one's birthplace)) can fade. Israel became a people in a foreign land and left by a miracle, so their bond to the Land comes from Hashem's command, and it is eternal. This exile has no cause in the past. It has a **purpose** for the future.
-- **Further explanations** (Enrichment): Ramban: a punishment for the descent to Egypt. Nechama Leibowitz: so that the people would feel in their own flesh what slavery is.
+- **Further explanations** (Enrichment): [Ramban](sefaria:Ramban_on_Genesis.12.10): a punishment for the descent to Egypt. Nechama Leibowitz: so that the people would feel in their own flesh what slavery is.
 
 **What was new in the promise of the Land?** A covenant, a symbolic act, borders ("מנהר מצרים עד הנהר הגדל נהר פרת" (from the river of Egypt to the great river, the Euphrates)) and a list of the nations.
 
@@ -111,31 +111,31 @@ So Hashem made a covenant "שיירשנה על כל פנים" (that he would inh
 
 ### "התהלך לפני והיה תמים" (Walk before Me and be whole) (1)
 
-- **Tanchuma:** the Avot walk before Hashem like elders before a leader, and make His honor known in the world. This is also the task of the Jewish people.
-- **[5] R. Yosef Bechor Shor:** "התהלך לפני" (Walk before Me) is keeping the mitzva of mila. "והיה תמים" (Be whole): do not think that you will be blemished. It is mila that makes you "תמים ושלם" (whole and complete).
+- **[Tanchuma](sefaria:Midrash_Tanchuma_Buber,_Lech_Lecha.26):** the Avot walk before Hashem like elders before a leader, and make His honor known in the world. This is also the task of the Jewish people.
+- **[5] R. Yosef [Bechor Shor](sefaria:Bekhor_Shor,_Genesis.17.1):** "התהלך לפני" (Walk before Me) is keeping the mitzva of mila. "והיה תמים" (Be whole): do not think that you will be blemished. It is mila that makes you "תמים ושלם" (whole and complete).
 
 ### The three promises (4-8)
 
-Offspring, land, and "להיות לך לאלהים ולזרעך אחריך" (to be a God to you and to your offspring after you). **Abarbanel:** the third promise is that Hashem's providence will be attached to Avraham and his offspring forever.
+Offspring, land, and "להיות לך לאלהים ולזרעך אחריך" (to be a God to you and to your offspring after you). **[Abarbanel](sefaria:Abarbanel_on_Torah,_Genesis.17.4):** the third promise is that Hashem's providence will be attached to Avraham and his offspring forever.
 
 ### The mitzva of mila (9-14)
 
 Guiding word: **covenant (ברית)**. Mila is "אות ברית" (a sign of the covenant) in the body, for all generations, on the eighth day.
 
-- **Sefer Hachinuch (mitzva 2):** man was not created complete, to teach that just as he completes his body, so "בידו להשלים צורת נפשו" (it is in his hands to complete the form of his soul) by his deeds.
+- **[Sefer Hachinuch](sefaria:Sefer_HaChinukh.2) (mitzva 2):** man was not created complete, to teach that just as he completes his body, so "בידו להשלים צורת נפשו" (it is in his hands to complete the form of his soul) by his deeds.
 - **[5] Rav Yonatan Grossman:** a baby cannot object, so mila testifies to the **parents'** covenant. The father testifies that Hashem kept the promise of offspring, and brings his son into the covenant.
-- **Tanchuma Tazria** (Enrichment): Rabbi Akiva to Turnus Rufus: man's deeds are finer, like rolls compared with stalks of grain. The mitzvot were given to refine Israel.
+- **[Tanchuma Tazria](sefaria:Midrash_Tanchuma,_Tazria.5)** (Enrichment): Rabbi Akiva to Turnus Rufus: man's deeds are finer, like rolls compared with stalks of grain. The mitzvot were given to refine Israel.
 
 ### The promise about Yitzchak (15-22)
 
-- **New names:** Avraham, "אב המון גוים" (father of a multitude of nations). Sarah (Rashi): not only "שרי לי" (my princess), but "שרה על כל" (princess over all).
-- **"ויצחק" (He laughed)** (Rashi): laughter of joy, as Onkelos translates, "וחדי" (he rejoiced).
-- **"לו ישמעאל יחיה לפניך" (If only Yishmael might live before You)** (Rashi): "איני כדאי לקבל מתן שכר כזה" (I am not worthy of receiving such a reward). "יחיה לפניך" (Live before You) = in fear of You. Ramban (Enrichment): he feared that Yishmael would die.
+- **New names:** Avraham, "אב המון גוים" (father of a multitude of nations). Sarah ([Rashi](sefaria:Rashi_on_Genesis.17.15)): not only "שרי לי" (my princess), but "שרה על כל" (princess over all).
+- **"ויצחק" (He laughed)** ([Rashi](sefaria:Rashi_on_Genesis.17.17)): laughter of joy, as [Onkelos](sefaria:Onkelos_Genesis.17.17) translates, "וחדי" (he rejoiced).
+- **"לו ישמעאל יחיה לפניך" (If only Yishmael might live before You)** ([Rashi](sefaria:Rashi_on_Genesis.17.18)): "איני כדאי לקבל מתן שכר כזה" (I am not worthy of receiving such a reward). "יחיה לפניך" (Live before You) = in fear of You. [Ramban](sefaria:Ramban_on_Genesis.17.18) (Enrichment): he feared that Yishmael would die.
 - The covenant will continue through Yitzchak. Yishmael will be blessed and become a great nation.
 
 ### Carrying it out (23-27)
 
-"בעצם היום הזה" (On that very day) (Rashi): the same day, by day and not at night, "לא נתיירא לא מן הגויים ולא מן הלצנים" (he feared neither the nations nor the mockers). It teaches promptness and courage. Avraham was 99 and Yishmael 13.
+"בעצם היום הזה" (On that very day) ([Rashi](sefaria:Rashi_on_Genesis.17.23)): the same day, by day and not at night, "לא נתיירא לא מן הגויים ולא מן הלצנים" (he feared neither the nations nor the mockers). It teaches promptness and courage. Avraham was 99 and Yishmael 13.
 
 ### Comparing the two covenants
 
@@ -154,35 +154,35 @@ Guiding word: **covenant (ברית)**. Mila is "אות ברית" (a sign of the 
 
 - Guiding words: **run and hurry**. The many verbs show promptness.
 - He says little ("פת לחם" (a piece of bread)) and does much (a feast). The whole household takes part.
-- **[5] Rashbam, "וירא אליו ה'" (Hashem appeared to him):** the difficulty: it does not say what Hashem said. The answer: the revelation is the arrival of the three angels, because "שלוחו כמותו" (one's messenger is like oneself). The verse is a heading.
+- **[5] [Rashbam](sefaria:Rashbam_on_Genesis.18.1), "וירא אליו ה'" (Hashem appeared to him):** the difficulty: it does not say what Hashem said. The answer: the revelation is the arrival of the three angels, because "שלוחו כמותו" (one's messenger is like oneself). The verse is a heading.
 
 ### Sarah's laughter (9-15)
 
-- **Ramban, how could a prophetess deny it?** She did not know they were angels. The text says "ושרה שמעת" (Sarah was listening), and perhaps she never saw them.
-- **The difference between the two laughters** (Enrichment, Rashi): Avraham rejoiced and believed, Sarah scoffed.
+- **[Ramban](sefaria:Ramban_on_Genesis.18.15), how could a prophetess deny it?** She did not know they were angels. The text says "ושרה שמעת" (Sarah was listening), and perhaps she never saw them.
+- **The difference between the two laughters** (Enrichment, [Rashi](sefaria:Rashi_on_Genesis.17.17)): Avraham rejoiced and believed, Sarah scoffed.
 
 ### Why does Hashem tell Avraham about Sedom? (17-19)
 
-- **Rashi on 17:** (1) The Land was given to Avraham, and the cities of Sedom are in it. (2) He is "אב המון גוים" (father of a multitude of nations): "ואשמיד את הבנים ולא אודיע לאב שהוא אוהבי?" (Shall I destroy the sons and not tell the father, who loves Me?)
-- **Rashi on 19, "כי ידעתיו" (for I have known him):** a term of affection. Hashem loves him because he instructs his children to keep the way of Hashem.
-- **[5] Rav S.R. Hirsch:** Avraham was not chosen for his own sake, but to found and educate a nation. Hashem teaches him His ways of justice so that he will pass them on to his children.
+- **[Rashi](sefaria:Rashi_on_Genesis.18.17) on 17:** (1) The Land was given to Avraham, and the cities of Sedom are in it. (2) He is "אב המון גוים" (father of a multitude of nations): "ואשמיד את הבנים ולא אודיע לאב שהוא אוהבי?" (Shall I destroy the sons and not tell the father, who loves Me?)
+- **[Rashi](sefaria:Rashi_on_Genesis.18.19) on 19, "כי ידעתיו" (for I have known him):** a term of affection. Hashem loves him because he instructs his children to keep the way of Hashem.
+- **[5] Rav S.R. [Hirsch](sefaria:Rav_Hirsch_on_Torah,_Genesis.18.17):** Avraham was not chosen for his own sake, but to found and educate a nation. Hashem teaches him His ways of justice so that he will pass them on to his children.
 
 ### The sin of Sedom (20-21)
 
-- **"הכצעקתה" (Whether according to its cry)** (Rashi): the cry of the land. The first ה is a question, and the last is a possessive ("שלה" (its)). If they persist in their rebellion, "כלה" (destruction). If not, "אדעה" (I will know) how to punish them through suffering.
-- **Pirkei DeRabbi Eliezer:** the cry of Plotit, Lot's daughter, who was burned for giving food to a poor man.
+- **"הכצעקתה" (Whether according to its cry)** ([Rashi](sefaria:Rashi_on_Genesis.18.21)): the cry of the land. The first ה is a question, and the last is a possessive ("שלה" (its)). If they persist in their rebellion, "כלה" (destruction). If not, "אדעה" (I will know) how to punish them through suffering.
+- **[Pirkei DeRabbi Eliezer](sefaria:Pirkei_DeRabbi_Eliezer.25):** the cry of Plotit, Lot's daughter, who was burned for giving food to a poor man.
 - **Nechama Leibowitz:** in Sedom, evil is **the law**. The one who does good is the criminal.
-- **[5] Ramban (19:5):** Sedom was punished so severely because of the special status of the Land of Israel. The Land is "נחלת ה'" (Hashem's inheritance) and does not tolerate people of abominations. There are nations no less wicked who were not punished like this.
+- **[5] [Ramban](sefaria:Ramban_on_Genesis.19.5) (19:5):** Sedom was punished so severely because of the special status of the Land of Israel. The Land is "נחלת ה'" (Hashem's inheritance) and does not tolerate people of abominations. There are nations no less wicked who were not punished like this.
 
 ### Avraham pleads for Sedom (23-33)
 
-- **"ויגש" (He came near)** (Rashi), three meanings: war ("לדבר קשות" (to speak harshly)), appeasement and prayer.
+- **"ויגש" (He came near)** ([Rashi](sefaria:Rashi_on_Genesis.18.23)), three meanings: war ("לדבר קשות" (to speak harshly)), appeasement and prayer.
 - **Two requests:**
   1. Justice: do not kill the righteous with the wicked (23, 25).
   2. Beyond strict justice: save the whole city for the sake of the righteous (24).
 - Progression: 50, 45, 40, 30, 20, 10. Humility: "ואנכי עפר ואפר" (I am dust and ashes).
 - **"בתוך העיר" (Within the city):** Hashem agrees, on a condition.
-  - **[5] Ibn Ezra:** that they "יראים את ה' בפרהסיא" (fear Hashem in public). Evidence: "שוטטו בחוצות ירושלים" (roam the streets of Yerushalayim) (Yirmiyahu 5).
+  - **[5] [Ibn Ezra](sefaria:Ibn_Ezra_on_Genesis.18.26):** that they "יראים את ה' בפרהסיא" (fear Hashem in public). Evidence: "שוטטו בחוצות ירושלים" (roam the streets of Yerushalayim) (Yirmiyahu 5).
   - **Nechama Leibowitz:** a few righteous people save a city only if they are involved and influential in it, and not hidden away in their rooms.
 
 ### Avraham's house and Sedom
@@ -202,13 +202,13 @@ Guiding word: **covenant (ברית)**. Mila is "אות ברית" (a sign of the 
 
 | Source | Explanation | For whom |
 | --- | --- | --- |
-| Ramban | "להוציא הדבר מן הכח אל הפועל" (To bring the matter from potential to actual), in order to give "שכר מעשה טוב, לא שכר לב טוב בלבד" (reward for a good deed, and not only for a good heart). Man is free to choose, so from his side it is a test. | The one tested |
-| [5] Bereishit Rabba | The parable of flax: good flax improves when it is beaten. The test makes the righteous person grow. | The one tested |
-| Abarbanel | "נסה" comes from **נס**, a banner. Avraham is an example to the nations. | The world |
+| [Ramban](sefaria:Ramban_on_Genesis.22.1) | "להוציא הדבר מן הכח אל הפועל" (To bring the matter from potential to actual), in order to give "שכר מעשה טוב, לא שכר לב טוב בלבד" (reward for a good deed, and not only for a good heart). Man is free to choose, so from his side it is a test. | The one tested |
+| [5] [Bereishit Rabba](sefaria:Bereshit_Rabbah.55.2) | The parable of flax: good flax improves when it is beaten. The test makes the righteous person grow. | The one tested |
+| [Abarbanel](sefaria:Abarbanel_on_Torah,_Genesis.22.1) | "נסה" comes from **נס**, a banner. Avraham is an example to the nations. | The world |
 
 ### The command (1-2)
 
-- **"את בנך את יחידך אשר אהבת את יצחק" (Your son, your only one, whom you love, Yitzchak)** (Rashi): a dialogue between Hashem and Avraham. Hashem reveals it gradually, "שלא לערבבו פתאום" (so as not to confuse him suddenly).
+- **"את בנך את יחידך אשר אהבת את יצחק" (Your son, your only one, whom you love, Yitzchak)** ([Rashi](sefaria:Rashi_on_Genesis.22.2)): a dialogue between Hashem and Avraham. Hashem reveals it gradually, "שלא לערבבו פתאום" (so as not to confuse him suddenly).
 - **"הנני" (Here I am)**, a guiding word, three times: complete readiness.
 
 |  | "לך לך" (Lech lecha) in chapter 12 | "לך לך" (Lech lecha) in chapter 22 |
@@ -219,9 +219,9 @@ Guiding word: **covenant (ברית)**. Mila is "אות ברית" (a sign of the 
 
 ### The way (3-8)
 
-- **Many verbs** (Rashi): "וישכם" (he got up early), he hurried to the mitzva. "ויחבש" (He saddled), he himself, "שהאהבה מקלקלת השורה" (for love disrupts the usual order).
-- **"ביום השלישי" (On the third day)** (Ramban): not in "מהירות ובהלה" (haste and panic), but "בישוב דעת ועצה" (with a settled mind and deliberation).
-- **"וילכו שניהם יחדו" (The two of them walked together)** twice (Rashi):
+- **Many verbs** ([Rashi](sefaria:Rashi_on_Genesis.22.3)): "וישכם" (he got up early), he hurried to the mitzva. "ויחבש" (He saddled), he himself, "שהאהבה מקלקלת השורה" (for love disrupts the usual order).
+- **"ביום השלישי" (On the third day)** ([Ramban](sefaria:Ramban_on_Genesis.22.2)): not in "מהירות ובהלה" (haste and panic), but "בישוב דעת ועצה" (with a settled mind and deliberation).
+- **"וילכו שניהם יחדו" (The two of them walked together)** twice ([Rashi](sefaria:Rashi_on_Genesis.22.6)):
   - Verse 6: Avraham knows, and walks as gladly as Yitzchak, who does not know.
   - Verse 8: Yitzchak has understood by now, and they still walk "בלב שווה" (with equal heart).
 - **"אב" (Father) and "בן" (son)**, guiding words: Avraham does not cancel his love, and still obeys.
@@ -230,15 +230,15 @@ Guiding word: **covenant (ברית)**. Mila is "אות ברית" (a sign of the 
 
 | Source | What was new |
 | --- | --- |
-| Rashi | Hashem has an answer for the Satan and the nations who ask why He loves Avraham. Fits Abarbanel. |
-| [5] Ramban | Avraham's fear of God had been potential, and now it became actual, and his reward is complete. |
-| [5] Rambam | All people learned "גבול יראת ה' מה הוא" (what the limit of the fear of Hashem is). Fits Abarbanel. |
+| [Rashi](sefaria:Rashi_on_Genesis.22.12) | Hashem has an answer for the Satan and the nations who ask why He loves Avraham. Fits Abarbanel. |
+| [5] [Ramban](sefaria:Ramban_on_Genesis.22.12) | Avraham's fear of God had been potential, and now it became actual, and his reward is complete. |
+| [5] [Rambam](sefaria:Guide_for_the_Perplexed,_Part_3.24) | All people learned "גבול יראת ה' מה הוא" (what the limit of the fear of Hashem is). Fits Abarbanel. |
 
 **"אל תשלח ידך אל הנער" (Do not reach out your hand against the boy)** (Enrichment): the Torah forbids child sacrifice forever.
 
 ### The oath (15-18)
 
-**[5] Ramban:** offspring had already been promised, but now Hashem **swears**, and adds "וירש זרעך את שער איביו" (your offspring will inherit the gate of their enemies). No sin will cause Israel to be destroyed. This is a promise of the future redemption.
+**[5] [Ramban](sefaria:Ramban_on_Genesis.22.16):** offspring had already been promised, but now Hashem **swears**, and adds "וירש זרעך את שער איביו" (your offspring will inherit the gate of their enemies). No sin will cause Israel to be destroyed. This is a promise of the future redemption.
 
 ### The Akeida through the generations
 

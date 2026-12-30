@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>סיכום לבגרות בתנ"ך</title>
 <meta name="description" content="סיכום לבגרות בתנ&quot;ך, 5 יח&quot;ל, בעברית ובאנגלית">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f5560'/><text x='16' y='24' font-size='22' text-anchor='middle' fill='white' font-family='serif'>ת</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2316305c'/><text x='16' y='24' font-size='22' text-anchor='middle' fill='white' font-family='serif'>ת</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:#f4f6f5;--panel:#fff;--ink:#17242b;--soft:#55656d;--line:#d6dedd;--verse:#0f5560;--five:#a12c45;--fivebg:#f8e7ea;--enr:#5d6420;--enrbg:#eef0dc;
+:root{color-scheme:light dark;--navy:#16305c;--navy2:#0f2245;--gold:#b8924a;
+--bg:light-dark(#faf9f6,#15171c);--panel:light-dark(#fff,#1e2128);--tint:light-dark(#f3f1ec,#1e2128);--ink:light-dark(#1e1c1a,#ebe7df);--soft:light-dark(#6c6862,#a29d94);--line:light-dark(#e2ded6,#343841);--verse:light-dark(#16305c,#8fb0e8);--five:light-dark(#b23a3a,#e88080);--fivebg:light-dark(#f8e7e7,#3d2424);--enr:light-dark(#75561a,#dcc08a);--enrbg:light-dark(#f6efe0,#33291a);
 --body:"Assistant","Segoe UI",Arial,sans-serif;--serif:"Frank Ruhl Libre","David","Times New Roman",serif}
-@media(prefers-color-scheme:dark){:root{--bg:#10191d;--panel:#17232a;--ink:#e6edec;--soft:#a0b0b4;--line:#2c3c43;--verse:#83cbd2;--five:#f2a0b0;--fivebg:#40222b;--enr:#cdd58c;--enrbg:#2e321c}}
 *{box-sizing:border-box}
 html{scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 var(--body)}
 html[data-lang=he] [data-l=en],html[data-lang=en] [data-l=he]{display:none!important}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--verse);outline-offset:2px;border-radius:4px}
-header{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:0 20px;height:60px}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#faf6ec;border-bottom:3px solid var(--gold);display:flex;align-items:center;gap:12px;padding:0 20px;height:60px}
 header .name{font:700 21px/1 var(--serif);text-decoration:none;margin-inline-end:auto;white-space:nowrap}
-button{font:600 16px/1 var(--body);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:8px;height:44px;padding:0 14px;cursor:pointer}
-button:hover{border-color:var(--verse)}
+button{font:600 16px/1 var(--body);color:#faf6ec;background:var(--navy2);border:1px solid var(--gold);border-radius:8px;height:44px;padding:0 14px;cursor:pointer}
+button:hover{background:var(--gold);color:var(--navy2)}header :focus-visible{outline-color:var(--gold)}
 #menu{display:none}
 .wrap{display:grid;grid-template-columns:270px minmax(0,780px);gap:52px;max-width:1160px;margin:0 auto;padding:0 20px}
 nav{position:sticky;top:60px;align-self:start;height:calc(100vh - 60px);overflow:auto;padding:24px 0 40px;font-size:16px;line-height:1.35}
@@ -34,9 +34,9 @@ nav ul a{display:block;text-decoration:none;padding:7px 0;color:var(--soft)}
 nav ul .grp{font-weight:700;color:var(--ink);padding:14px 0 4px}
 main{padding:36px 0 110px}
 body.js article{display:none}body.js article.on{display:block}
-h1,h2,h3{font-family:var(--serif);line-height:1.25;text-wrap:balance}
+h1,h2,h3{font-family:var(--serif);color:var(--verse);line-height:1.25;text-wrap:balance}
 h1{font-size:38px;margin:0 0 18px}
-h1.part{margin-top:88px;padding-top:32px;border-top:3px solid var(--verse)}
+h1.part{margin-top:88px;padding-top:32px;border-top:3px solid var(--gold)}
 h2{font-size:30px;margin:64px 0 14px;padding-top:22px;border-top:1px solid var(--line)}
 h1+h2,h1+p+h2{margin-top:36px}
 h3{font-size:22px;margin:36px 0 10px}
@@ -58,14 +58,27 @@ summary .n{color:var(--verse);font:700 1.05em/1.5 var(--serif);min-width:1.4em}
 summary::after{content:"+";margin-inline-start:auto;color:var(--soft);font-size:22px;line-height:1.2}
 details[open] summary::after{content:"\2212"}
 details .a{padding:0 16px 14px;margin-inline-start:calc(1.4em + 12px)}
+.src{color:var(--verse);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
+.src:hover{background:var(--enrbg)}
+.perek{border-inline-start:4px solid var(--gold);margin:0 0 22px}
+.perek summary{font:700 19px/1.5 var(--serif);color:var(--verse)}
+.vs{padding:0 16px 10px}.vnote{color:var(--soft);font-size:16px;margin:0 0 6px}
+.pc{font:700 20px/1.3 var(--serif);color:var(--verse);margin:18px 0 4px}
+.v{display:flex;direction:rtl;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+.vn{font:700 17px/1.9 var(--serif);color:var(--soft);min-width:1.5em}
+.vt{flex:1;font:400 21px/1.7 var(--serif)}
+.st{flex:none;margin-top:3px;font:600 14px/1 var(--body);color:var(--verse);text-decoration:none;border:1px solid var(--gold);border-radius:999px;padding:8px 12px}
+.st:hover{background:var(--navy);color:#fff}
+footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
 @media(max-width:900px){
+ .v{flex-wrap:wrap}.vt{flex-basis:calc(100% - 4em)}.st{margin-inline-start:calc(1.5em + 10px);padding:11px 16px}
  .wrap{display:block}#menu{display:block}
  nav{display:none;position:fixed;inset:60px 0 0;align-self:auto;height:calc(100dvh - 60px);background:var(--bg);z-index:4;padding:16px 20px 60px}
  body.open nav{display:block}body.open{overflow:hidden}nav ul a{padding:10px 0}
  h1{font-size:31px}h2{font-size:26px;margin-top:52px}h3{font-size:21px}main{padding-top:24px}
  header{padding:0 14px;gap:8px}header .name{font-size:18px}
 }
-@media print{header,nav{display:none}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details{break-inside:avoid}h2,h3{break-after:avoid}}
+@media print{header,nav{display:none}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.st,.vnote{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
@@ -80,6 +93,7 @@ details .a{padding:0 16px 14px;margin-inline-start:calc(1.4em + 12px)}
 </nav>
 <main>
 <!--BOOKS-->
+<footer><p data-l="he">הפסוקים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a>, נוסח Tanach with Nikkud (נחלת הכלל). שם ה' נכתב כאן ה'. ביאור שטיינזלץ והמפרשים נפתחים באתר ספריא.</p><p data-l="en">Verses: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>, Tanach with Nikkud edition (public domain). Hashem's name is written here as ה'. Steinsaltz and the commentaries open on Sefaria's site.</p></footer>
 </main>
 </div>
 <script>

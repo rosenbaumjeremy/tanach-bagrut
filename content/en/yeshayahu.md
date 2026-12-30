@@ -12,7 +12,7 @@
 
 Yeshayahu ben Amotz. He prophesied about Yehuda and Yerushalayim, not about the kingdom of Israel, in the days of Uziyahu, Yotam, Achaz and Chizkiyahu.
 
-**"חזון" (Vision)** (Enrichment, Rashi): the harshest of the ten terms for prophecy, because these are harsh rebukes.
+**"חזון" (Vision)** (Enrichment, [Rashi](sefaria:Rashi_on_Isaiah.1.1)): the harshest of the ten terms for prophecy, because these are harsh rebukes.
 
 ### Ingratitude (2-4)
 
@@ -27,8 +27,8 @@ Yeshayahu ben Amotz. He prophesied about Yehuda and Yerushalayim, not about the 
 | Offspring (זרע) | Evildoers |
 | Children (בנים) | Corrupt, left Hashem, scorned Him |
 
-- **Are sinners still called children?** R. Yehuda (Sifrei): only if they behave like children. R. Meir: "בין כך ובין כך בנים אתם" (Either way, you are children).
-- **Why heaven and earth?** (Enrichment, Radak): they are the witnesses Moshe called against Israel, and they last forever. Or: they will carry out the punishment, the heavens without dew and the earth without produce.
+- **Are sinners still called children?** R. Yehuda ([Sifrei](sefaria:Sifrei_Devarim.96)): only if they behave like children. R. Meir: "בין כך ובין כך בנים אתם" (Either way, you are children).
+- **Why heaven and earth?** (Enrichment, [Radak](sefaria:Radak_on_Isaiah.1.2)): they are the witnesses Moshe called against Israel, and they last forever. Or: they will carry out the punishment, the heavens without dew and the earth without produce.
 
 ### The wounded land (5-9)
 
@@ -37,9 +37,9 @@ Yeshayahu ben Amotz. He prophesied about Yehuda and Yerushalayim, not about the 
 | A sick man: "מכף רגל ועד ראש אין בו מתם" (from the sole of the foot to the head, nothing is sound) | The whole land is beaten |
 | "כסכה בכרם" (Like a hut in a vineyard) | Yerushalayim was left alone |
 
-- **The background (Radak, and most commentators):** Sancheriv's campaign in the days of Chizkiyahu. The fortified cities of Yehuda were captured, and only Yerushalayim was saved.
+- **The background ([Radak](sefaria:Radak_on_Isaiah.1.8), and most commentators):** Sancheriv's campaign in the days of Chizkiyahu. The fortified cities of Yehuda were captured, and only Yerushalayim was saved.
 - **A double meaning:** a miracle and rescue, but also a survivor in the midst of destruction, and a warning to its people.
-- **Punctuating "כמעט" (almost) in verse 9** (Enrichment): Rashi reads "כמעט כסדום היינו" (we were almost like Sedom), all of us destroyed. Malbim reads "שריד כמעט" (a small remnant), a little was left, following the cantillation marks.
+- **Punctuating "כמעט" (almost) in verse 9** (Enrichment): [Rashi](sefaria:Rashi_on_Isaiah.1.9) reads "כמעט כסדום היינו" (we were almost like Sedom), all of us destroyed. [Malbim](sefaria:Malbim_on_Isaiah.1.9) reads "שריד כמעט" (a small remnant), a little was left, following the cantillation marks.
 
 ### Rebuke over the service of Hashem (10-15)
 
@@ -52,7 +52,7 @@ The people bring sacrifices, make pilgrimages, keep Shabbat and festivals and pr
 ### The call to repent and the two ways (16-20)
 
 - A series of verbs: "רחצו הזכו" (wash, purify yourselves), "חדלו הרע" (stop doing evil), "למדו היטב" (learn to do good), "דרשו משפט" (seek justice). They show how many sins there were, and also that repair is possible.
-- **The terms of repentance** (Enrichment): nine terms, for the days between Rosh Hashana and Yom Kippur. Rashi counts ten, for the Ten Days of Repentance.
+- **The terms of repentance** (Enrichment): nine terms, for the days between Rosh Hashana and Yom Kippur. [Rashi](sefaria:Rashi_on_Isaiah.1.16) counts ten, for the Ten Days of Repentance.
 - **The two ways:** "אם תאבו ושמעתם טוב הארץ תאכלו" (If you agree and listen, you will eat the good of the land), "ואם תמאנו ומריתם חרב תאכלו" (and if you refuse and rebel, you will be eaten by the sword). A play on words: to eat, or to be eaten by the sword.
 
 ### The lament over Yerushalayim (21-23)
@@ -62,7 +62,7 @@ The people bring sacrifices, make pilgrimages, keep Shabbat and festivals and pr
 
 ### The return of justice (24-31)
 
-| The way | The verse | Rashi |
+| The way | The verse | [Rashi](sefaria:Rashi_on_Isaiah.1.25) |
 | --- | --- | --- |
 | Punishment | "ואשיבה ידי עליך" (I will turn My hand against you) (25) | Blow after blow, until the sinners are gone |
 | Repentance | "ציון במשפט תפדה ושביה בצדקה" (Zion will be redeemed by justice, and those who return to her by righteousness) (27) | Thanks to those who do justice and those who repent |
@@ -90,14 +90,14 @@ For 3 units only verses 1-4 are required. **[5]** The whole chapter.
 - The nations will go up to learn: "כי מציון תצא תורה ודבר ה' מירושלם" (For Torah will go out from Zion, and the word of Hashem from Yerushalayim).
 - Peace is built on just judgment: "ושפט בין הגוים" (He will judge between the nations).
 
-**When?** Radak: wherever it says "אחרית הימים" (the End of Days) it means the days of the Mashiach. Da'at Mikra: it can also mean the near future. According to Chazal, Hashem wanted to make Chizkiyahu the Mashiach, and it was postponed.
+**When?** [Radak](sefaria:Radak_on_Isaiah.2.2): wherever it says "אחרית הימים" (the End of Days) it means the days of the Mashiach. Da'at Mikra: it can also mean the near future. According to Chazal, Hashem wanted to make Chizkiyahu the Mashiach, and it was postponed.
 
 **"ונהרו" (They will stream):**
 
-- Rashi: they will gather and be drawn to it like rivers.
-- Malbim: a river flows to a low place. Here the nations are drawn upward, out of great desire.
+- [Rashi](sefaria:Rashi_on_Isaiah.2.2): they will gather and be drawn to it like rivers.
+- [Malbim](sefaria:Malbim_on_Isaiah.2.2): a river flows to a low place. Here the nations are drawn upward, out of great desire.
 
-**"ושפט בין הגוים" (He will judge between the nations)** (Radak): the King Mashiach will judge between the peoples, so they will need neither war nor weapons.
+**"ושפט בין הגוים" (He will judge between the nations)** ([Radak](sefaria:Radak_on_Isaiah.2.4)): the King Mashiach will judge between the peoples, so they will need neither war nor weapons.
 
 **"וכתתו חרבותם לאתים" (They will beat their swords into plowshares):** weapons of war become working tools. Iron was precious, so this proves real peace. In Yoel (4) it is the reverse: "כתו אתיכם לחרבות" (Beat your plowshares into swords).
 
@@ -111,16 +111,16 @@ For 3 units only verses 1-4 are required. **[5]** The whole chapter.
 ### [5] Rebuke over arrogance (5-8)
 
 - **The contrast:** in the future the nations will learn from Israel. In the present Israel learns from the nations.
-- **Malbim:** the prophet saw the nations walking in Hashem's name, and called on Israel to learn from them. Then he was alarmed by his own generation's state.
+- **[Malbim](sefaria:Malbim_on_Isaiah.2.1):** the prophet saw the nations walking in Hashem's name, and called on Israel to learn from them. Then he was alarmed by his own generation's state.
 
-**"כי נטשתה עמך" (For you have abandoned your people), two explanations in Rashi:**
+**"כי נטשתה עמך" (For you have abandoned your people), two explanations in [Rashi](sefaria:Rashi_on_Isaiah.2.6):**
 
 1. The prophet speaks to Hashem: You left Your people because of their sins.
 2. The prophet speaks to the people: you left the good deeds thanks to which you became a people.
 
-**The sins:** sorcery and ties with foreigners (Rashi), wealth, horses and idols. The root is arrogance of the heart: "למעשה ידיו ישתחוו" (they bow to the work of their hands).
+**The sins:** sorcery and ties with foreigners ([Rashi](sefaria:Rashi_on_Isaiah.2.6)), wealth, horses and idols. The root is arrogance of the heart: "למעשה ידיו ישתחוו" (they bow to the work of their hands).
 
-**Radak:** first the land was filled with silver, gold and horses, and then with idols, as in "וישמן ישורון ויבעט" (Yeshurun grew fat and kicked). So it was in Shlomo's days.
+**[Radak](sefaria:Radak_on_Isaiah.2.7):** first the land was filled with silver, gold and horses, and then with idols, as in "וישמן ישורון ויבעט" (Yeshurun grew fat and kicked). So it was in Shlomo's days.
 
 **A hint to the laws of the king (Devarim 17):** a king must not have too many horses, wives, silver and gold, so that his heart does not become proud. The hint is aimed at Shlomo and at Uziyahu, who in his arrogance went in to burn incense and was struck with tzaraat.
 
@@ -128,7 +128,7 @@ For 3 units only verses 1-4 are required. **[5]** The whole chapter.
 
 - **A repeated sentence:** "ונשגב ה' לבדו ביום ההוא" (Hashem alone will be exalted on that day).
 - The list goes down from high to low: cedars and mountains, towers and walls, ships, and finally caves and rock crevices. Everything that gives man security will be brought low.
-- **"ועל כל נשא ושפל" (And on all that is lofty, ושפל)** (Radak and R. Yosef Kara): "שפל" is a verb, "וישפל" (and it will be brought low). Everything lofty will be brought low.
+- **"ועל כל נשא ושפל" (And on all that is lofty, ושפל)** ([Radak](sefaria:Radak_on_Isaiah.2.12) and R. Yosef Kara): "שפל" is a verb, "וישפל" (and it will be brought low). Everything lofty will be brought low.
 - **What is the Day of Hashem?** A day of closeness to Hashem and of open reward and punishment. In Yeshayahu its purpose is to end arrogance and to recognize Hashem.
 - **"חדלו לכם מן האדם" (Stop relying on man)** (22): a call to choose. Whoever recognizes Hashem willingly does not need to learn it through suffering.
 
@@ -155,11 +155,11 @@ For 3 units the general idea is enough. **[5]** You also need the details of the
 
 | In the parable | Explanation | [5] The meaning |
 | --- | --- | --- |
-| "בקרן בן שמן" (On a fertile hill) | An excellent place | The Land of Israel, high, flowing with milk and honey (Radak) |
-| "ויעזקהו" | Dug it, or fenced it around | The Clouds of Glory in the desert (Rashi) |
-| "ויסקלהו" | Cleared away stones | Removing the seven nations (Radak) |
-| "ויטעהו שרק" | A choice vine | The offspring of Avraham, Yitzchak and Yaakov (Radak) |
-| "ויבן מגדל" (He built a tower) | A watchtower | The Mishkan and the Mikdash (Rashi) |
+| "בקרן בן שמן" (On a fertile hill) | An excellent place | The Land of Israel, high, flowing with milk and honey ([Radak](sefaria:Radak_on_Isaiah.5.1)) |
+| "ויעזקהו" | Dug it, or fenced it around | The Clouds of Glory in the desert ([Rashi](sefaria:Rashi_on_Isaiah.5.7)) |
+| "ויסקלהו" | Cleared away stones | Removing the seven nations ([Radak](sefaria:Radak_on_Isaiah.5.2)) |
+| "ויטעהו שרק" | A choice vine | The offspring of Avraham, Yitzchak and Yaakov ([Radak](sefaria:Radak_on_Isaiah.5.2)) |
+| "ויבן מגדל" (He built a tower) | A watchtower | The Mishkan and the Mikdash ([Rashi](sefaria:Rashi_on_Isaiah.5.7)) |
 
 **"ויעש באשים" (It produced באושים):** bad, unfit fruit. **Noga Hareuveni** (Enrichment): grapes stuck between unripe and ripe, like a people that wavers between two opinions.
 
@@ -188,13 +188,13 @@ Verses 1-10 are required for everyone. Verses 11-16 are optional.
 
 - **חוטר:** a branch that grows from the trunk. **נצר:** a soft stem that grows from the root.
 - **The image:** the felled tree is the people, after the exile of the north and Sancheriv's destruction of the cities of Yehuda. The branch is a new king from the house of David.
-- **Shadal:** the king of Ashur is compared to a great forest that fell, and the house of David to a small shoot that grows.
+- **[Shadal](sefaria:Shadal_on_Isaiah.11.1):** the king of Ashur is compared to a great forest that fell, and the house of David to a small shoot that grows.
 
 ### The king's qualities (2-5)
 
 - **"ונחה עליו רוח ה'" (The spirit of Hashem will rest on him):** special power and talent from Hashem, as with David. The spirit: wisdom and understanding, counsel and strength, knowledge and fear of Hashem.
-- **"והריחו ביראת ה'" (והריחו (he will sense) in fear of Hashem)** (Metzudat David): smell is a light sensation. With little reflection he will tell the good from the bad, thanks to his fear of Hashem.
-- **"ושפט בצדק דלים" (He will judge the poor with justice)** (Radak): he will not favor the rich, and will rebuke the strong so that they do not exploit the humble.
+- **"והריחו ביראת ה'" (והריחו (he will sense) in fear of Hashem)** ([Metzudat David](sefaria:Metzudat_David_on_Isaiah.11.3)): smell is a light sensation. With little reflection he will tell the good from the bad, thanks to his fear of Hashem.
+- **"ושפט בצדק דלים" (He will judge the poor with justice)** ([Radak](sefaria:Radak_on_Isaiah.11.4)): he will not favor the rich, and will rebuke the strong so that they do not exploit the humble.
 - His power is in speech: "בשבט פיו" (the rod of his mouth), "וברוח שפתיו" (the breath of his lips).
 
 **"ולא למראה עיניו ישפוט" (He will not judge by what his eyes see)** (Enrichment):
@@ -203,7 +203,7 @@ Verses 1-10 are required for everyone. Verses 11-16 are optional.
 | --- | --- |
 | Inner knowledge, with no need to investigate | The opposite: he will investigate deeply and not be satisfied with appearances and witnesses |
 
-**Bar Koziba** (Enrichment, Sanhedrin 93): the Sages tested whether he could "מריח ודן" (smell and judge), and when he could not, they rejected him as the Mashiach.
+**Bar Koziba** (Enrichment, [Sanhedrin 93](sefaria:Sanhedrin.93b)): the Sages tested whether he could "מריח ודן" (smell and judge), and when he could not, they rejected him as the Mashiach.
 
 **[5] Connection to chapter 1:** there the sin is the perversion of justice, and the repair is "ואשיבה שפטיך כבראשנה" (I will restore your judges as at first). Here the king carries out the repair.
 
@@ -211,7 +211,7 @@ Verses 1-10 are required for everyone. Verses 11-16 are optional.
 
 **The reason for the peace:** "כי מלאה הארץ דעה את ה'" (For the earth will be full of the knowledge of Hashem). As in chapter 2: the nations learn Hashem's way and stop fighting.
 
-|  | Rambam | Ramban |
+|  | [Rambam](sefaria:Mishneh_Torah,_Kings_and_Wars.12.1) | [Ramban](sefaria:Ramban_on_Leviticus.26.6) |
 | --- | --- | --- |
 | Reading | A parable | Literal |
 | Meaning | Israel will live safely with wicked nations, who are compared to a wolf and a leopard | The animals will return to their nature before Adam's sin and will not prey |
@@ -219,7 +219,7 @@ Verses 1-10 are required for everyone. Verses 11-16 are optional.
 
 You need to know Ramban's principle, not his wording.
 
-**Radak** (Enrichment): a third opinion. The nature of the animals will not change, but they will do no harm in the Land of Israel.
+**[Radak](sefaria:Radak_on_Isaiah.11.6)** (Enrichment): a third opinion. The nature of the animals will not change, but they will do no harm in the Land of Israel.
 
 ### [5] For the days of Chizkiyahu or for the End of Days?
 
@@ -228,13 +228,13 @@ Both options are correct, because the prophecy is for its time and for all gener
 1. **Near future:** after the fall of Ashur. Hashem wanted to make Chizkiyahu the Mashiach, and they did not merit it.
 2. **Distant future:** the complete redemption.
 
-**Malbim** (Enrichment): "זכו אחישנה, לא זכו בעתה" (If they merit it, I will hasten it; if not, in its time). Since the days of Chizkiyahu redemption has been possible through merit, and if not, it will come at its set time.
+**[Malbim](sefaria:Malbim_on_Isaiah.11.1)** (Enrichment): "זכו אחישנה, לא זכו בעתה" (If they merit it, I will hasten it; if not, in its time). Since the days of Chizkiyahu redemption has been possible through merit, and if not, it will come at its set time.
 
 ### The ingathering and unity (11-16, optional)
 
 - Hashem will gather the remnant of His people "שנית" (a second time), as in the Exodus. The banner (נס) will signal the exiles to assemble (Da'at Mikra).
-- **Efraim and Yehuda** (Malbim): Efraim envied Yehuda's kingship, and Yehuda was angry about the rebellion against the house of David. In the future they will recognize that the kingship belongs to the house of David.
-- **The splitting of the river:** Metzudat David takes it literally, the river will split into seven streams. Da'at Mikra: Hashem will ease the way for those returning.
+- **Efraim and Yehuda** ([Malbim](sefaria:Malbim_on_Isaiah.11.13)): Efraim envied Yehuda's kingship, and Yehuda was angry about the rebellion against the house of David. In the future they will recognize that the kingship belongs to the house of David.
+- **The splitting of the river:** [Metzudat David](sefaria:Metzudat_David_on_Isaiah.11.15) takes it literally, the river will split into seven streams. Da'at Mikra: Hashem will ease the way for those returning.
 
 ## [5] Chapter 54:1-10: "רני עקרה" (Sing, barren one)
 
@@ -259,12 +259,12 @@ The whole chapter is only for 5 units. This is one of the seven haftarot of cons
 | Enlarge the tent: "הרחיבי מקום אהלך" (widen the place of your tent) | "כי ימין ושמאול תפרצי" (For you will spread out right and left) |
 | Do not be afraid: "אל תיראי" (do not fear) | "כי בשת עלומיך תשכחי" (For you will forget the shame of your youth) |
 
-**Malbim:** verse 2 is a parable for the growth of the people, and verse 3 is its meaning: the people will spread and settle cities.
+**[Malbim](sefaria:Malbim_on_Isaiah.54.2):** verse 2 is a parable for the growth of the people, and verse 3 is its meaning: the people will spread and settle cities.
 
 ### Who is the redeemer? (5)
 
-- **Radak:** "ה' צבאות" (Hashem of Hosts), the ability is in His hands, because He is Lord of above and below.
-- **Abarbanel:** "אלהי כל הארץ יקרא" (He will be called God of all the earth), in the redemption all the peoples will recognize Him, so they will no longer harm Israel.
+- **[Radak](sefaria:Radak_on_Isaiah.54.5):** "ה' צבאות" (Hashem of Hosts), the ability is in His hands, because He is Lord of above and below.
+- **[Abarbanel](sefaria:Abarbanel_on_Isaiah.54):** "אלהי כל הארץ יקרא" (He will be called God of all the earth), in the redemption all the peoples will recognize Him, so they will no longer harm Israel.
 
 ### Exile against redemption (6-8)
 
@@ -274,7 +274,7 @@ The whole chapter is only for 5 units. This is one of the seven haftarot of cons
 | "בשצף קצף הסתרתי פני רגע" (In a burst of anger I hid My face for a moment) | "ובחסד עולם רחמתיך" (And with eternal kindness I have had mercy on you) |
 
 - Small against great, a moment against eternity, leaving against gathering, anger against kindness.
-- **Is the suffering really "רגע קטן" (a small moment)?** Malbim: it will be considered a moment compared with the greatness of the salvation.
+- **Is the suffering really "רגע קטן" (a small moment)?** [Malbim](sefaria:Malbim_on_Isaiah.54.7): it will be considered a moment compared with the greatness of the salvation.
 
 ### The oath (9-10)
 
@@ -300,12 +300,12 @@ The whole chapter is only for 5 units. This is one of the seven haftarot of cons
 ### The actual fast (1-5)
 
 - The prophet must rebuke aloud: "כשופר הרם קולך" (Raise your voice like a shofar).
-- **The difficulty in verse 2:** it seems that the people want Hashem. **Metzudat David:** they only present themselves as if they were careful with the mitzvot.
+- **The difficulty in verse 2:** it seems that the people want Hashem. **[Metzudat David](sefaria:Metzudat_David_on_Isaiah.58.2):** they only present themselves as if they were careful with the mitzvot.
 - **The people's complaint:** "למה צמנו ולא ראית" (Why did we fast and You did not see).
-- **The answer:** "הן ביום צמכם תמצאו חפץ" (On your fast day you pursue your own business). **Radak:** on the fast day the people gather, and a man finds the one who owes him money, pressures him and even hits him. The fast is for your own needs and not for Hashem.
+- **The answer:** "הן ביום צמכם תמצאו חפץ" (On your fast day you pursue your own business). **[Radak](sefaria:Radak_on_Isaiah.58.3):** on the fast day the people gather, and a man finds the one who owes him money, pressures him and even hits him. The fast is for your own needs and not for Hashem.
 - **The word "חפץ" (desire, business):** in verse 2 they supposedly desire closeness to Hashem. In verse 3 the real desire is revealed: money. This is the gap between declarations and deeds.
 
-**"וכל עצביכם תנגשו"** (Enrichment): Rashi, debtors who are saddened because of you. Radak, your money, which was earned with sorrow and toil.
+**"וכל עצביכם תנגשו"** (Enrichment): [Rashi](sefaria:Rashi_on_Isaiah.58.3), debtors who are saddened because of you. [Radak](sefaria:Radak_on_Isaiah.58.3), your money, which was earned with sorrow and toil.
 
 ### The desired fast: two stages (6-12)
 
@@ -316,10 +316,10 @@ The whole chapter is only for 5 units. This is one of the seven haftarot of cons
 | The light | "אז יבקע כשחר אורך" (Then your light will break out like dawn): natural, gradual | "וזרח בחשך אורך" (Your light will shine in the darkness): sudden, in the midst of the dark |
 | The bond with Hashem | "אז תקרא וה' יענה" (Then you will call and Hashem will answer) | "ונחך ה' תמיד" (Hashem will guide you always), with no need to call |
 
-- The distinction is **Malbim's**. In the second stage one also gives heart, joy and words of comfort.
+- The distinction is **[Malbim](sefaria:Malbim_on_Isaiah.58.10)'s**. In the second stage one also gives heart, joy and words of comfort.
 - Both stages have "סור מרע" (turn from evil) and "עשה טוב" (do good).
 - **Measure for measure:** the greater the deed, the greater the bond with Hashem. "וה' יענה" (Hashem will answer) replies to the complaint "למה צמנו ולא ראית" (Why did we fast and You did not see).
-- **Bava Batra 9** (Enrichment): one who gives a poor man a coin receives six blessings. One who comforts him with words receives eleven.
+- **[Bava Batra 9](sefaria:Bava_Batra.9b)** (Enrichment): one who gives a poor man a coin receives six blessings. One who comforts him with words receives eleven.
 
 ### The actual fast against the desired one
 
@@ -334,9 +334,9 @@ The whole chapter is only for 5 units. This is one of the seven haftarot of cons
 ### Shabbat (13-14)
 
 - **Turn from evil:** "אם תשיב משבת רגלך" (If you hold back your foot because of Shabbat). **Do good:** "וקראת לשבת ענג" (and call Shabbat a delight).
-- **Rambam:** things that are forbidden although they are not melacha: walking to inspect fields, or talking about trade and building. "ודבר דבר" (Speaking of matters), speech is forbidden and thought is permitted.
-- **Radak:** it is a positive mitzva to delight the body with good food, and so to remember Creation and praise Hashem.
-- **Measure for measure:** whoever calls Shabbat a delight, "אז תתענג על ה'" (then you will delight in Hashem). Radak (Enrichment): this is the soul's delight.
+- **[Rambam](sefaria:Mishneh_Torah,_Sabbath.24.1):** things that are forbidden although they are not melacha: walking to inspect fields, or talking about trade and building. "ודבר דבר" (Speaking of matters), speech is forbidden and thought is permitted.
+- **[Radak](sefaria:Radak_on_Isaiah.58.13):** it is a positive mitzva to delight the body with good food, and so to remember Creation and praise Hashem.
+- **Measure for measure:** whoever calls Shabbat a delight, "אז תתענג על ה'" (then you will delight in Hashem). [Radak](sefaria:Radak_on_Isaiah.58.14) (Enrichment): this is the soul's delight.
 
 ### How is Shabbat connected to the fast?
 

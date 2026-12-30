@@ -12,7 +12,7 @@
 ### Background to the three psalms
 
 - All of them belong to the "שירי המעלות" (Shirei Hama'alot) (psalms 120–134). 121 is the only one that opens "שיר **ל**מעלות".
-- **Rashi (from the Mishna):** the Leviim sang them on the 15 steps between the Women's Courtyard and the Israelite Courtyard.
+- **[Rashi](sefaria:Rashi_on_Psalms.120.1) (from the Mishna):** the Leviim sang them on the 15 steps between the Women's Courtyard and the Israelite Courtyard.
 - **Attributed to Rashbam:** they were said on the pilgrimage to Yerushalayim.
 - **121 in prayer:** weekday Arvit (Edot Hamizrach), Kiddush Levana, and between Mincha and Arvit on Shabbat.
 
@@ -25,12 +25,12 @@
 
 **Who is speaking in verses 3–8?**
 
-- **Radak and Da'at Mikra:** someone else answers him (a kohen, a prophet or a friend).
-- **Meiri:** the same speaker now turns to the audience and strengthens them.
+- **[Radak](sefaria:Radak_on_Psalms.121.3) and Da'at Mikra:** someone else answers him (a kohen, a prophet or a friend).
+- **[Meiri](sefaria:Meiri_on_Psalms.121):** the same speaker now turns to the audience and strengthens them.
 
-**Who is the psalm for?** Pilgrims, exiles and wanderers (Ibn Ezra), those going out to war (Meiri), and anyone at a new stage of life.
+**Who is the psalm for?** Pilgrims, exiles and wanderers ([Ibn Ezra](sefaria:Ibn_Ezra_on_Psalms.121.1)), those going out to war ([Meiri](sefaria:Meiri_on_Psalms.121)), and anyone at a new stage of life.
 
-**Radak** (Enrichment): Jews in exile strengthen one another. It seems as if Hashem is "ישן" (asleep), but He guards both in exile and on the return to the Land.
+**[Radak](sefaria:Radak_on_Psalms.121.4)** (Enrichment): Jews in exile strengthen one another. It seems as if Hashem is "ישן" (asleep), but He guards both in exile and on the return to the Land.
 
 ### Verse by verse
 
@@ -52,14 +52,14 @@ All students must explain the images. Only 5-unit students need the wording of t
 ### The psalm's language
 
 - **Guiding word ש.מ.ר (guard),** six times: the need for protection and the belief in it.
-- **From end to end (merism):** two extremes that include everything between them. "יוֹמָם... בַּלָּיְלָה" (By day... at night), "צֵאתְךָ וּבוֹאֶךָ" (your going out and your coming in), "מֵעַתָּה וְעַד עוֹלָם" (from now and forever). **Malbim:** the protection is everywhere and always, even from things that are opposite by nature (hot sun and cold moon).
+- **From end to end (merism):** two extremes that include everything between them. "יוֹמָם... בַּלָּיְלָה" (By day... at night), "צֵאתְךָ וּבוֹאֶךָ" (your going out and your coming in), "מֵעַתָּה וְעַד עוֹלָם" (from now and forever). **[Malbim](sefaria:Malbim_on_Psalms.121.6):** the protection is everywhere and always, even from things that are opposite by nature (hot sun and cold moon).
 
 ### The midrashim
 
-- **Yaakov Avinu (for everyone):** the midrash reads the psalm about Yaakov leaving for Charan. "אַל יִתֵּן לַמּוֹט רַגְלֶךָ" (He will not let your foot slip) into the hands of Lavan, "אַל יָנוּם שֹׁמְרֶךָ" (your Guardian will not slumber) and leave you to Esav.
+- **Yaakov Avinu (for everyone):** [the midrash](sefaria:Bereshit_Rabbah.68.2) reads the psalm about Yaakov leaving for Charan. "אַל יִתֵּן לַמּוֹט רַגְלֶךָ" (He will not let your foot slip) into the hands of Lavan, "אַל יָנוּם שֹׁמְרֶךָ" (your Guardian will not slumber) and leave you to Esav.
   - Parallels: "וּשְׁמַרְתִּיךָ" (I will guard you) with ש.מ.ר, "וְשַׁבְתִּי בְשָׁלוֹם" (and I return in peace) with "צֵאתְךָ וּבוֹאֶךָ" (your going out and your coming in), the ladder reaching heaven with "עֹשֵׂה שָׁמַיִם וָאָרֶץ" (maker of heaven and earth), "וַיָּלֶן שָׁם" (he slept there) with "לֹא יָנוּם וְלֹא יִישָׁן" (neither slumbers nor sleeps).
   - The meaning: Yaakov symbolizes Israel in exile. Every Jew who sets out continues his journey.
-- **[5] A king of flesh and blood (Menachot):** a human king sits inside and his servants guard him outside. With Hashem the servants are inside, and He guards them from outside, through the mezuza on the right of the door. Protection is an expression of love.
+- **[5] A king of flesh and blood ([Menachot](sefaria:Menachot.33b)):** a human king sits inside and his servants guard him outside. With Hashem the servants are inside, and He guards them from outside, through the mezuza on the right of the door. Protection is an expression of love.
 - **The methods of midrash:** contrast, the image of a king, gezera shava (a verbal parallel), identifying an anonymous speaker with a known figure, and seeing the Tanach as one whole.
 
 ## Tehilim 126: The return to Zion
@@ -84,7 +84,7 @@ All students must explain the images. Only 5-unit students need the wording of t
 **The difficulty:** verse 1 describes a return in the past tense, and verse 4 asks for a return.
 
 1. **After the return to Zion had begun:** part of the people had already returned, and they ask for the redemption to be completed.
-2. **Before the redemption, in the "עבר נבואי" (prophetic past)** (Metzudat David): the future is described in the past tense because it is certain to happen.
+2. **Before the redemption, in the "עבר נבואי" (prophetic past)** ([Metzudat David](sefaria:Metzudat_David_on_Psalms.126.1)): the future is described in the past tense because it is certain to happen.
 
 **Who composed it?** (Enrichment) Ibn Ezra and Radak: David or poets of his time, with divine inspiration. Malbim: some psalms are by later prophets, up to the time of Ezra.
 
@@ -92,12 +92,12 @@ All students must explain the images. Only 5-unit students need the wording of t
 
 **"בְּשׁוּב ה' אֶת שִׁיבַת צִיּוֹן" (When Hashem brings back the return of Zion)**
 
-- **Metzudat Zion:** "בשוב" = bringing back, "שיבת" = captives. Hashem will return the captives to their land. A **physical, national** redemption.
-- **[5] Radak:** the word means **repentance** (teshuva). Hashem will stir Israel to return to Him. A **spiritual** redemption.
+- **[Metzudat Zion](sefaria:Metzudat_Zion_on_Psalms.126.1):** "בשוב" = bringing back, "שיבת" = captives. Hashem will return the captives to their land. A **physical, national** redemption.
+- **[5] [Radak](sefaria:Radak_on_Psalms.126.1):** the word means **repentance** (teshuva). Hashem will stir Israel to return to Him. A **spiritual** redemption.
 - The two explanations complete each other: full redemption includes a return to the Land and a return to Hashem.
-- **Rashi on Devarim 30** (Enrichment): the Shechina too went into exile with Israel, and returns with them.
+- **[Rashi](sefaria:Rashi_on_Deuteronomy.30.3) on Devarim 30** (Enrichment): the Shechina too went into exile with Israel, and returns with them.
 
-**"הָיִינוּ כְּחֹלְמִים" (We were like dreamers)** (Meiri)
+**"הָיִינוּ כְּחֹלְמִים" (We were like dreamers)** ([Meiri](sefaria:Meiri_on_Psalms.126))
 
 | Explanation | What the dream is | Time |
 | --- | --- | --- |
@@ -121,8 +121,8 @@ Laughter and song are outward expressions, and "שמחים" (joyful) describes a
 
 Here the psalm moves from description to request.
 
-- **Metzudat David:** water flowing **powerfully** in a dry place. A request for a mighty redemption.
-- **Radak:** exile is the Negev and salvation is the water. **Something wonderfully new** in a thirsty land. A request for a miraculous redemption.
+- **[Metzudat David](sefaria:Metzudat_David_on_Psalms.126.4):** water flowing **powerfully** in a dry place. A request for a mighty redemption.
+- **[Radak](sefaria:Radak_on_Psalms.126.4):** exile is the Negev and salvation is the water. **Something wonderfully new** in a thirsty land. A request for a miraculous redemption.
 
 3 units: both ideas. [5]: the commentaries themselves too.
 
@@ -132,7 +132,7 @@ Here the psalm moves from description to request.
 - **The meaning:** exile and hardship are the sowing, and redemption is the harvest.
 - **Contrasts:** tears/song, sowing/reaping, going/coming, the bag of seed/sheaves.
 - **The message:** faith in long processes, the value of investing, and hardship as part of the way. Without sowing there is no harvest.
-- **Malbim** (Enrichment): a request for a surprising redemption, one that comes before its time and is greater than expected.
+- **[Malbim](sefaria:Malbim_on_Psalms.126.4)** (Enrichment): a request for a surprising redemption, one that comes before its time and is greater than expected.
 
 ### The psalm today
 
@@ -167,30 +167,30 @@ Hashem's name appears twice in every stanza.
 
 A metaphor for distress: physical depth (drowning), emotional, spiritual (distance and sin) or national (exile).
 
-- **Metzudat David (for everyone):** from the depth of troubles. **Personal** distress.
-- **[5] Radak:** exile is compared to deep waters. **National** distress.
+- **[Metzudat David](sefaria:Metzudat_David_on_Psalms.130.1) (for everyone):** from the depth of troubles. **Personal** distress.
+- **[5] [Radak](sefaria:Radak_on_Psalms.130.1):** exile is compared to deep waters. **National** distress.
 - **Expansion in verse 2:** "שִׁמְעָה" (listen) grows into "תִּהְיֶינָה אָזְנֶיךָ קַשֻּׁבוֹת" (let Your ears be attentive), and "בְקוֹלִי" (to my voice) into "לְקוֹל תַּחֲנוּנָי" (to the sound of my pleas).
 - **Connection to Yona:** "קָרָאתִי מִצָּרָה לִי" (I called out of my distress) with "מִמַּעֲמַקִּים קְרָאתִיךָ" (out of the depths I called You), and "שָׁמַעְתָּ קוֹלִי" (You heard my voice) with "שִׁמְעָה בְקוֹלִי" (listen to my voice). Yona was literally in the depths and was answered, and this encourages everyone who prays. On fast days we say: "מי שענה את יונה ממעי הדגה, הוא יענה אתכם" (He who answered Yona from inside the fish, He will answer you).
-- **Chazal** (Enrichment): we do not pray from a high place, but out of humility.
+- **[Chazal](sefaria:Berakhot.10b)** (Enrichment): we do not pray from a high place, but out of humility.
 
 ### Verses 3–4: the paradox of forgiveness and fear
 
 - **Contrast:** if Hashem kept count of sins, "מִי יַעֲמֹד" (who could stand). But "עִמְּךָ הַסְּלִיחָה" (with You is forgiveness).
 - Here the source of the distress is hinted at: the sins.
 - **The paradox:** usually someone who wants to be feared does not forgive. Here it is forgiveness that leads to fear: "לְמַעַן תִּוָּרֵא" (so that You may be feared).
-- **Ibn Ezra:** when Hashem forgives, other sinners see that there is hope and return too. If He did not forgive, they would despair and do whatever they liked. (Everyone needs the idea, [5] the wording too.)
+- **[Ibn Ezra](sefaria:Ibn_Ezra_on_Psalms.130.4):** when Hashem forgives, other sinners see that there is hope and return too. If He did not forgive, they would despair and do whatever they liked. (Everyone needs the idea, [5] the wording too.)
 
 ### Verses 5–6: "מִשֹּׁמְרִים לַבֹּקֶר" (More than watchmen for the morning)
 
 - The longing for Hashem is stronger than the watchmen's longing for morning.
-- **[5] Malbim:** someone waiting for a person is not sure he will come. Someone waiting for morning is sure it will arrive. The longing for Hashem is greater even than that.
+- **[5] [Malbim](sefaria:Malbim_on_Psalms.130.6):** someone waiting for a person is not sure he will come. Someone waiting for morning is sure it will arrive. The longing for Hashem is greater even than that.
 - **Expansion in verse 5:** "קִוִּיתִי" (I hoped) grows into "קִוְּתָה נַפְשִׁי" (my soul hoped), and "ה'" (Hashem) into "לִדְבָרוֹ הוֹחָלְתִּי" (for His word I waited).
 
 ### Verses 7–8: from the individual to the community
 
 - **Rav Soloveitchik:** the individual confesses out of insecurity, because he has no guarantee that he will be atoned for. The community confesses with **confidence and even joy**, thanks to the covenant with Hashem.
 - **The meaning in the psalm:** when the individual joins the whole of Israel, he finds comfort and confidence.
-- **Radak** (Enrichment): first Hashem forgives and puts it in their hearts to return, and only then comes the redemption from exile.
+- **[Radak](sefaria:Radak_on_Psalms.130.8)** (Enrichment): first Hashem forgives and puts it in their hearts to return, and only then comes the redemption from exile.
 
 ## Literary devices to identify
 
@@ -217,28 +217,28 @@ Read the wording in Hebrew, explain it aloud in your own words, and only then ch
 | --- | --- | --- |
 | Rasag, verse 5 | "ה' קרוב אליך יותר ממה שהצל של היד ימין שלך קרובה אליך" | The shadow expresses closeness |
 | Da'at Mikra, verse 5 | "כמי שהולך לימין חבר לסייע לו במלחמה ולשמרו או להיות לו משענת בהליכתו" | The right side expresses help and support |
-| Menachot 33 | "עבדיו יושבין מבפנים והוא משמרן מבחוץ" | The reverse of a human king: the King guards His servants |
+| [Menachot 33](sefaria:Menachot.33b) | "עבדיו יושבין מבפנים והוא משמרן מבחוץ" | The reverse of a human king: the King guards His servants |
 
 ### Tehilim 126
 
 | Source | The wording | In simple words |
 | --- | --- | --- |
-| Metzudat Zion, verse 1 | "בשוב - מלשון השבה; שיבת - מלשון שבי" | Hashem will return the captives |
-| Radak, verse 1 | "עניין תשובה, שישובו בני ציון לה'" | A spiritual return |
-| Meiri 1 | "יהיו צרות הגלות בעינינו כחלום ולא נחשבם כלל" | The troubles will be forgotten |
-| Meiri 2 | "שהפלא יהיה אז גדול עד שכל אדם ידמה בעיניו כאלו אינו אלא חלום" | The redemption will seem unreal |
-| Meiri 3 | "שבעודנו בגלות אנחנו כחולמים עניין הגאולה" | We are always thinking of redemption |
-| Metzudat David, verse 4 | "כמים הנגרים בחוזק במקום נגובה ויבשה" | The stress: power |
-| Radak, verse 4 | "דימה הגלות לנגב והישועה לאפיקי מים" | The stress: newness and wonder |
+| [Metzudat Zion](sefaria:Metzudat_Zion_on_Psalms.126.1), verse 1 | "בשוב - מלשון השבה; שיבת - מלשון שבי" | Hashem will return the captives |
+| [Radak](sefaria:Radak_on_Psalms.126.1), verse 1 | "עניין תשובה, שישובו בני ציון לה'" | A spiritual return |
+| [Meiri](sefaria:Meiri_on_Psalms.126) 1 | "יהיו צרות הגלות בעינינו כחלום ולא נחשבם כלל" | The troubles will be forgotten |
+| [Meiri](sefaria:Meiri_on_Psalms.126) 2 | "שהפלא יהיה אז גדול עד שכל אדם ידמה בעיניו כאלו אינו אלא חלום" | The redemption will seem unreal |
+| [Meiri](sefaria:Meiri_on_Psalms.126) 3 | "שבעודנו בגלות אנחנו כחולמים עניין הגאולה" | We are always thinking of redemption |
+| [Metzudat David](sefaria:Metzudat_David_on_Psalms.126.4), verse 4 | "כמים הנגרים בחוזק במקום נגובה ויבשה" | The stress: power |
+| [Radak](sefaria:Radak_on_Psalms.126.4), verse 4 | "דימה הגלות לנגב והישועה לאפיקי מים" | The stress: newness and wonder |
 
 ### Tehilim 130
 
 | Source | The wording | In simple words |
 | --- | --- | --- |
-| Metzudat David, verse 1 | "מעומק הצרות קראתי אליך ה'" | Personal distress |
-| Radak, verse 1 | "דימה הגלות למעמקי מים" | National distress |
-| Ibn Ezra, verse 4 | "כאשר תסלח לעוני ישמעו חטאים וישובו גם הם ויניחו חטאם, ואם לא תסלח לא ייראוך ויעשו חפצם" | Forgiveness gives hope, and so it leads to fear of Hashem |
-| Malbim, verse 6 | "אבל מי שממתין על הבוקר, הבוקר בודאי בא בזמנו. בכל זאת נפשי המיחלת לה', הייחול הזה גדול מהשומרים לבוקר" | The longing for Hashem is greater even than waiting for something certain |
+| [Metzudat David](sefaria:Metzudat_David_on_Psalms.130.1), verse 1 | "מעומק הצרות קראתי אליך ה'" | Personal distress |
+| [Radak](sefaria:Radak_on_Psalms.130.1), verse 1 | "דימה הגלות למעמקי מים" | National distress |
+| [Ibn Ezra](sefaria:Ibn_Ezra_on_Psalms.130.4), verse 4 | "כאשר תסלח לעוני ישמעו חטאים וישובו גם הם ויניחו חטאם, ואם לא תסלח לא ייראוך ויעשו חפצם" | Forgiveness gives hope, and so it leads to fear of Hashem |
+| [Malbim](sefaria:Malbim_on_Psalms.130.6), verse 6 | "אבל מי שממתין על הבוקר, הבוקר בודאי בא בזמנו. בכל זאת נפשי המיחלת לה', הייחול הזה גדול מהשומרים לבוקר" | The longing for Hashem is greater even than waiting for something certain |
 
 ## Test yourself
 

@@ -12,38 +12,38 @@ Three more chapters. The labels are the same as in the earlier chapters.
 
 **The difficulty:** here Yeshayahu is appointed as a messenger, yet this is chapter 6 and not chapter 1.
 
-|  | Rashi | [5] Malbim |
+|  | [Rashi](sefaria:Rashi_on_Isaiah.6.1) | [5] [Malbim](sefaria:Malbim_on_Isaiah.6.1) |
 | --- | --- | --- |
 | Is the chapter in its place in time? | No. This is the start of the prophecy, and "אין מוקדם ומאוחר בתורה" (the Torah is not in chronological order) | Yes. He prophesied before too, but not regularly |
 | What happens in chapter 6? | Yeshayahu is appointed as a prophet | He becomes a regular prophet |
 
 **What they share:** from chapter 6 Yeshayahu is a prophet with a mission.
 
-**"בשנת מות המלך עזיהו" (In the year King Uziyahu died)** (Enrichment): according to the peshat, the year of his death. Rashi, following the Targum: the year he was struck with tzaraat when he went in to burn incense, because "מצורע חשוב כמת" (a person with tzaraat is considered as dead).
+**"בשנת מות המלך עזיהו" (In the year King Uziyahu died)** (Enrichment): according to the peshat, the year of his death. [Rashi](sefaria:Rashi_on_Isaiah.6.1), following the Targum: the year he was struck with tzaraat when he went in to burn incense, because "מצורע חשוב כמת" (a person with tzaraat is considered as dead).
 
 ### The vision (1-4)
 
 - Hashem sits "על כסא רם ונשא" (on a high and lofty throne). The serafim, each with six wings, call "קדוש קדוש קדוש ה' צבאות מלא כל הארץ כבודו" (Holy, holy, holy is Hashem of Hosts, the whole earth is full of His glory). We say this in Kedusha.
-- **How can anyone see Hashem?** Moshe was told "לא יראני האדם וחי" (no man can see Me and live). Chazal (Yevamot 49): Yeshayahu saw through "אספקלריה לא מאירה" (a glass that is not clear), dimly.
+- **How can anyone see Hashem?** Moshe was told "לא יראני האדם וחי" (no man can see Me and live). Chazal ([Yevamot 49](sefaria:Yevamot.49b)): Yeshayahu saw through "אספקלריה לא מאירה" (a glass that is not clear), dimly.
 
 **"וינעו אמות הספים" (The doorposts shook)**
 
-| Malbim | Rashi |
+| [Malbim](sefaria:Malbim_on_Isaiah.6.4) | [Rashi](sefaria:Rashi_on_Isaiah.6.4) |
 | --- | --- |
 | Part of the prophetic vision | A real earthquake, in the days of Uziyahu |
 
-**According to Rashi:** Uziyahu challenged the priesthood, like Korach. The heavens wanted to burn him and the earth to swallow him, but his punishment was tzaraat. This is why the angels are called serafim (from שרף, burn).
+**According to [Rashi](sefaria:Rashi_on_Isaiah.6.4):** Uziyahu challenged the priesthood, like Korach. The heavens wanted to burn him and the earth to swallow him, but his punishment was tzaraat. This is why the angels are called serafim (from שרף, burn).
 
-**"ממעל לו" (Above Him)** (Enrichment, Rashi): the angels are not above Hashem. They stand to serve Him. **"רם ונשא" (High and lofty)** (Enrichment): Malbim: Hashem is the lofty one, to keep us from picturing Him physically. Ibn Ezra: the throne.
+**"ממעל לו" (Above Him)** (Enrichment, [Rashi](sefaria:Rashi_on_Isaiah.6.2)): the angels are not above Hashem. They stand to serve Him. **"רם ונשא" (High and lofty)** (Enrichment): [Malbim](sefaria:Malbim_on_Isaiah.6.1): Hashem is the lofty one, to keep us from picturing Him physically. [Ibn Ezra](sefaria:Ibn_Ezra_on_Isaiah.6.1): the throne.
 
 ### The prophet's response and purification (5-7)
 
-- **"אוי לי כי נדמיתי" (Woe to me, for I am lost)** (Rashi): I will die, because I was not worthy of seeing the Shechina.
+- **"אוי לי כי נדמיתי" (Woe to me, for I am lost)** ([Rashi](sefaria:Rashi_on_Isaiah.6.5)): I will die, because I was not worthy of seeing the Shechina.
 - **"טמא שפתים" (Of impure lips):** the gap between flesh and blood and the lofty vision. This is also the gap in the whole book, between the vision and reality.
 - A saraf touches his mouth with a glowing coal: "וסר עונך וחטאתך תכפר" (your sin is removed and your wrongdoing is atoned for).
-- **Tanchuma:** about yourself you may say "טמא שפתים" (of impure lips), but not about Israel, who put doing before hearing and declare Hashem's unity twice a day. The coal is atonement for his words: "רצפה" (coal) sounds like רוץ פה, crush the mouth.
+- **[Tanchuma](sefaria:Midrash_Tanchuma,_Vayishlach.2):** about yourself you may say "טמא שפתים" (of impure lips), but not about Israel, who put doing before hearing and declare Hashem's unity twice a day. The coal is atonement for his words: "רצפה" (coal) sounds like רוץ פה, crush the mouth.
 
-**Yechezkel and Yeshayahu** (Enrichment, Chazal and Radak): Yechezkel is like a villager who saw the king and describes everything. Yeshayahu is like a city dweller, who is used to it and so is brief.
+**Yechezkel and Yeshayahu** (Enrichment, [Chazal](sefaria:Chagigah.13b) and [Radak](sefaria:Radak_on_Isaiah.6.1)): Yechezkel is like a villager who saw the king and describes everything. Yeshayahu is like a city dweller, who is used to it and so is brief.
 
 ### The mission (8-10)
 
@@ -57,17 +57,17 @@ Three more chapters. The labels are the same as in the earlier chapters.
 | Yirmiyahu | Refuses: "כי נער אנכי" (for I am a youth) |
 | Yeshayahu | Is afraid, but after the atonement he volunteers |
 
-Radak: he knows that the mission is hard and that he may pay a price for it ("גוי נתתי למכים" (I gave my body to those who beat me)), and is still ready.
+[Radak](sefaria:Radak_on_Isaiah.6.8): he knows that the mission is hard and that he may pay a price for it ("גוי נתתי למכים" (I gave my body to those who beat me)), and is still ready.
 
 **"השמן לב העם הזה" (Make this people's heart fat): is the prophet sent to harden their hearts?**
 
-- **Rashi:** no. Verse 9: I tell you "שמעו שמוע" (listen well), and you do not pay attention to understand. Verse 10 describes what the people do to themselves: their heart grows dull, because they are **afraid** that they will understand and repent.
-- **Rambam** (Enrichment): there are sinners whose punishment is that repentance is withheld from them, after they sinned by choice. So too Pharaoh. The decision is Hashem's, not the prophet's.
+- **[Rashi](sefaria:Rashi_on_Isaiah.6.9):** no. Verse 9: I tell you "שמעו שמוע" (listen well), and you do not pay attention to understand. Verse 10 describes what the people do to themselves: their heart grows dull, because they are **afraid** that they will understand and repent.
+- **[Rambam](sefaria:Mishneh_Torah,_Repentance.6.3)** (Enrichment): there are sinners whose punishment is that repentance is withheld from them, after they sinned by choice. So too Pharaoh. The decision is Hashem's, not the prophet's.
 
 ### "עד מתי ה'" (Until when, Hashem) (11-13)
 
 - The prophet feels the people's pain. The answer: until the cities are ruined and Hashem sends the people far away.
-- **Rashi:** Hashem knows that they will not repent until punishment comes. The remnant too will be refined again and again, until only the completely righteous are left.
+- **[Rashi](sefaria:Rashi_on_Isaiah.6.11):** Hashem knows that they will not repent until punishment comes. The remnant too will be refined again and again, until only the completely righteous are left.
 - **The comfort:** "כאלה וכאלון אשר בשלכת מצבת בם" (Like a terebinth and an oak, whose stump remains when they are cut). **Da'at Mikra:** "שלכת" (shalechet) here is the cutting of the branches. The trunk stays strong, and so does the people of Israel: "זרע קדש מצבתה" (holy seed is its stump).
 
 **So why send a prophet?** His words affect later generations. R. Menachem Mendel of Kotzk: the words lie **on** the heart, and when the heart opens they will go in.
@@ -78,41 +78,41 @@ Radak: he knows that the mission is hard and that he may pay a price for it ("ג
 
 **The background (II Melachim 16):** Retzin king of Aram and Pekach ben Remalyahu king of Israel go up together against Yehuda. In the past each had defeated it alone, so "וינע לבבו ולבב עמו כנוע עצי יער מפני רוח" (his heart and his people's heart shook like forest trees in the wind). Achaz wants to call on Ashur.
 
-**The merit of the Avot** (Enrichment, Rashi): Achaz is mentioned with his father and grandfather, because thanks to them Yerushalayim was not captured.
+**The merit of the Avot** (Enrichment, [Rashi](sefaria:Rashi_on_Isaiah.7.1)): Achaz is mentioned with his father and grandfather, because thanks to them Yerushalayim was not captured.
 
 ### The first prophecy: do not be afraid (3-9)
 
-- **"שאר ישוב" (A remnant will return)**, Yeshayahu's son: a disaster, because only a remnant will be left. And a comfort, because it will return. Metzudat David: from exile, in the days of Ezra.
-- **"השמר והשקט" (Take care and be calm)** (Metzudat David): do not go out to war and do not be afraid.
+- **"שאר ישוב" (A remnant will return)**, Yeshayahu's son: a disaster, because only a remnant will be left. And a comfort, because it will return. [Metzudat David](sefaria:Metzudat_David_on_Isaiah.7.3): from exile, in the days of Ezra.
+- **"השמר והשקט" (Take care and be calm)** ([Metzudat David](sefaria:Metzudat_David_on_Isaiah.7.4)): do not go out to war and do not be afraid.
 - **"זנבות האודים העשנים" (Tails of smoking firebrands):** the two kings are like the end of a piece of wood that has gone out. They smoke and frighten, but do not burn.
 - **Their plan:** to break into Yerushalayim and crown "בן טבאל" (the son of Tav'el), a king under their control.
 - **Hashem's answer:** "לא תקום ולא תהיה" (It will not succeed and will not be). Man's thoughts are many, and it is Hashem's plan that will stand.
 - **"ראש" (Head) against "זנב" (tail)** (Enrichment): in Damascus and Shomron they are a head. Facing Yerushalayim they are a tail.
-- **"ובעוד ששים וחמש שנה יחת אפרים מעם" (Within sixty-five years Efraim will be broken as a people):** the kingdom of Israel will be broken and will no longer threaten. Rashi (Enrichment): the 65 years are counted from the prophecy of Amos.
+- **"ובעוד ששים וחמש שנה יחת אפרים מעם" (Within sixty-five years Efraim will be broken as a people):** the kingdom of Israel will be broken and will no longer threaten. [Rashi](sefaria:Rashi_on_Isaiah.7.8) (Enrichment): the 65 years are counted from the prophecy of Amos.
 
-**"אם לא תאמינו כי לא תאמנו" (If you do not believe, you will not endure)**, a play on words: without **faith** (אמונה) there is no **survival** (קיום) (Radak and Metzudat Zion). This is the choice that Yehuda faces.
+**"אם לא תאמינו כי לא תאמנו" (If you do not believe, you will not endure)**, a play on words: without **faith** (אמונה) there is no **survival** (קיום) ([Radak](sefaria:Radak_on_Isaiah.7.9) and [Metzudat Zion](sefaria:Metzudat_Zion_on_Isaiah.7.9)). This is the choice that Yehuda faces.
 
 ### The second prophecy: the sign (10-17)
 
 Hashem offers Achaz any sign he wants, and Achaz answers: "לא אשאל ולא אנסה את ה'" (I will not ask, and I will not test Hashem). It sounds like fear of Heaven, but:
 
-- **Rashi:** he does not want Hashem's name to be sanctified through him.
-- **Radak:** this is lack of faith in the language of faith. So the prophet is angry, and calls him "בית דוד" (House of David) and not by his name.
+- **[Rashi](sefaria:Rashi_on_Isaiah.7.12):** he does not want Hashem's name to be sanctified through him.
+- **[Radak](sefaria:Radak_on_Isaiah.7.12):** this is lack of faith in the language of faith. So the prophet is angry, and calls him "בית דוד" (House of David) and not by his name.
 
 **The sign:** "הנה העלמה הרה וילדת בן וקראת שמו עמנו אל" (The young woman is pregnant and will give birth to a son, and will name him Immanuel).
 
 | The question | The answer |
 | --- | --- |
-| Who is the young woman? | Rashi: the prophet's wife. Radak: Achaz's wife. |
-| What is the sign? | Rashi: divine inspiration will rest on her, and she will give him this name |
+| Who is the young woman? | [Rashi](sefaria:Rashi_on_Isaiah.7.14): the prophet's wife. [Radak](sefaria:Radak_on_Isaiah.7.14): Achaz's wife. |
+| What is the sign? | [Rashi](sefaria:Rashi_on_Isaiah.7.14): divine inspiration will rest on her, and she will give him this name |
 | What does the name mean? | Hashem is with us, even against Pekach and Retzin |
 | What does it signal? | Before the child can tell good from bad, Aram and Israel will no longer be a threat |
 
 - An אות is a **sign**, and not necessarily a miracle.
 - **"חמאה ודבש יאכל" (He will eat butter and honey)** (Da'at Mikra): a good promise. The land will be quiet and there will be plenty.
-- **How did it happen?** (Rashi) That same year Ashur captured Damascus and killed Retzin, and Hoshea ben Ela killed Pekach.
+- **How did it happen?** ([Rashi](sefaria:Rashi_on_Isaiah.7.16)) That same year Ashur captured Damascus and killed Retzin, and Hoshea ben Ela killed Pekach.
 
-**"יביא ה' עליך... את מלך אשור" (Hashem will bring on you... the king of Ashur)** (17): the one Achaz called for help will go up against Yehuda. **Malbim:** because you did not trust Hashem and called on Ashur.
+**"יביא ה' עליך... את מלך אשור" (Hashem will bring on you... the king of Ashur)** (17): the one Achaz called for help will go up against Yehuda. **[Malbim](sefaria:Malbim_on_Isaiah.7.17):** because you did not trust Hashem and called on Ashur.
 
 **Achaz's sin is double:** toward Hashem, because he told the king of Ashur "עבדך ובנך אני" (I am your servant and your son). And toward the people, because he brought Ashur into the region.
 
@@ -129,7 +129,7 @@ Hashem offers Achaz any sign he wants, and Achaz answers: "לא אשאל ולא 
 
 **Who suffers the disaster in verse 20?** (Enrichment)
 
-|  | Rashi, Radak and Metzudot | Malbim |
+|  | [Rashi](sefaria:Rashi_on_Isaiah.7.20), [Radak](sefaria:Radak_on_Isaiah.7.20) and [Metzudot](sefaria:Metzudat_David_on_Isaiah.7.20) | [Malbim](sefaria:Malbim_on_Isaiah.7.20) |
 | --- | --- | --- |
 | Who is shaved | Ashur, in the plague | Yehuda, by Ashur, who is the razor |
 | When | The days of Chizkiyahu and Sancheriv | The days of Achaz and Tiglat Pileser |
@@ -149,13 +149,13 @@ Hashem offers Achaz any sign he wants, and Achaz answers: "לא אשאל ולא 
 | --- | --- |
 | "לשלל שלל ולבז בז" (To take spoil and to plunder): to harm property and humiliate | "להשמיד בלבבו ולהכרית גוים לא מעט" (To destroy is in his heart, and to cut off many nations) |
 
-- **"גוי חנף" (A flattering nation)** (Rashi): Israel. Their punishment is justified.
+- **"גוי חנף" (A flattering nation)** ([Rashi](sefaria:Rashi_on_Isaiah.10.6)): Israel. Their punishment is justified.
 - The king of Ashur lists the cities he captured, up to Damascus and Shomron, and is sure that Yerushalayim will fall too. He sees the victory also as a victory over the gods of the nations.
 - Shomron had already been destroyed by then, so the threat frightened Yehuda greatly.
 
-**[5] Ramban (Bereishit 15): if Hashem sent them, why are they punished?** Because they did more harm than was decreed. So too the Egyptians, who threw the sons into the river.
+**[5] [Ramban](sefaria:Ramban_on_Genesis.15.14) (Bereishit 15): if Hashem sent them, why are they punished?** Because they did more harm than was decreed. So too the Egyptians, who threw the sons into the river.
 
-**Malbim, three ways of overstepping** (Enrichment):
+**[Malbim](sefaria:Malbim_on_Isaiah.10.7), three ways of overstepping** (Enrichment):
 
 | The mission | What Ashur did |
 | --- | --- |
@@ -165,9 +165,9 @@ Hashem offers Achaz any sign he wants, and Achaz answers: "לא אשאל ולא 
 
 ### The punishment for arrogance (12-15)
 
-- **When?** (Malbim) When Hashem finishes punishing through Ashur, "בהר ציון ובירושלם" (at Mount Zion and in Yerushalayim), when Sancheriv comes to capture it.
+- **When?** ([Malbim](sefaria:Malbim_on_Isaiah.10.12)) When Hashem finishes punishing through Ashur, "בהר ציון ובירושלם" (at Mount Zion and in Yerushalayim), when Sancheriv comes to capture it.
 - **What did the king of Ashur say?** "בכח ידי עשיתי ובחכמתי" (By the strength of my hand I did it, and by my wisdom). He gathered peoples like abandoned eggs, and no one resisted.
-- **The prophet's answer:** "היתפאר הגרזן על החצב בו" (Does the axe boast over the one who chops with it). **Rashi:** you are the axe and the saw, and I am the One who chops and swings. A tool does not boast over the one who uses it.
+- **The prophet's answer:** "היתפאר הגרזן על החצב בו" (Does the axe boast over the one who chops with it). **[Rashi](sefaria:Rashi_on_Isaiah.10.15):** you are the axe and the saw, and I am the One who chops and swings. A tool does not boast over the one who uses it.
 
 **Two sins:** he overstepped the mission, and credited the success to himself.
 
@@ -176,8 +176,8 @@ Hashem offers Achaz any sign he wants, and Achaz answers: "לא אשאל ולא 
 ### [5] The downfall is near (24-34)
 
 - **"אל תירא עמי" (Do not fear, My people):** the anger is temporary, "כי עוד מעט מזער וכלה זעם" (for in a very little while the anger will end).
-- **Malbim:** Ashur strikes only with a rod, a blow that is not dangerous. The anger at Israel will end, and the wrath will move to Ashur's abominations.
-- **The parable of the forest (33-34):** Hashem cuts the branches, the tall trees and the thicket. **Malbim:** first the officers and warriors will fall, and then the whole camp.
+- **[Malbim](sefaria:Malbim_on_Isaiah.10.24):** Ashur strikes only with a rod, a blow that is not dangerous. The anger at Israel will end, and the wrath will move to Ashur's abominations.
+- **The parable of the forest (33-34):** Hashem cuts the branches, the tall trees and the thicket. **[Malbim](sefaria:Malbim_on_Isaiah.10.33):** first the officers and warriors will fall, and then the whole camp.
 - **The meaning:** in one night 185,000 men died in Ashur's camp (II Melachim 19).
 - **The connection to chapter 11:** Ashur's forest is cut down, and from the stump of Yishai a shoot comes out.
 

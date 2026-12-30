@@ -8,8 +8,8 @@
 
 ### The birth (19-26)
 
-- **"ויתרצצו הבנים" (The children struggled)** (Rashi): from the word for running. Near the study house of Shem and Ever, Yaakov struggles to come out, and near idol worship, Esav does.
-- **The prophecy to Rivka:** "שני גוים בבטנך... ורב יעבד צעיר" (Two nations are in your womb... and the elder will serve the younger). "ממעיך יפרדו" (Will part from your insides) (Rashi): "זה לרשעו וזה לתומו" (this one to his wickedness and that one to his innocence).
+- **"ויתרצצו הבנים" (The children struggled)** ([Rashi](sefaria:Rashi_on_Genesis.25.22)): from the word for running. Near the study house of Shem and Ever, Yaakov struggles to come out, and near idol worship, Esav does.
+- **The prophecy to Rivka:** "שני גוים בבטנך... ורב יעבד צעיר" (Two nations are in your womb... and the elder will serve the younger). "ממעיך יפרדו" (Will part from your insides) ([Rashi](sefaria:Rashi_on_Genesis.25.23)): "זה לרשעו וזה לתומו" (this one to his wickedness and that one to his innocence).
 
 ### A man of the field and a simple man (27)
 
@@ -17,34 +17,34 @@ For 3 units you need one commentary. **[5]** You need to compare the commentarie
 
 |  | Esav: "איש ידע ציד, איש שדה" (a man who knows hunting, a man of the field) | Yaakov: "איש תם, ישב אהלים" (a simple man, living in tents) |
 | --- | --- | --- |
-| Rashi (derash) | He traps his father with his mouth and deceives him: "היאך מעשרין את המלח ואת התבן" (How does one tithe salt and straw?) An idle man. | "כלבו כן פיו" (His mouth is like his heart). He studies in the tents of Shem and Ever. |
-| Ibn Ezra | Full of trickery, because that is how animals are hunted | The opposite of Esav |
-| Rashbam (peshat) |  | Tends his father's sheep |
+| [Rashi](sefaria:Rashi_on_Genesis.25.27) (derash) | He traps his father with his mouth and deceives him: "היאך מעשרין את המלח ואת התבן" (How does one tithe salt and straw?) An idle man. | "כלבו כן פיו" (His mouth is like his heart). He studies in the tents of Shem and Ever. |
+| [Ibn Ezra](sefaria:Ibn_Ezra_on_Genesis.25.27) | Full of trickery, because that is how animals are hunted | The opposite of Esav |
+| [Rashbam](sefaria:Rashbam_on_Genesis.25.27) (peshat) |  | Tends his father's sheep |
 
 ### The parents' love (28)
 
 |  | Yitzchak and Esav | Rivka and Yaakov |
 | --- | --- | --- |
-| Rashi | Esav misled him, and Yitzchak thought he was careful with mitzvot |  |
-| Sforno | Loved Esav **too**, although he knew he was not as complete as Yaakov | Loved only Yaakov, because she recognized Esav's wickedness |
+| [Rashi](sefaria:Rashi_on_Genesis.25.28) | Esav misled him, and Yitzchak thought he was careful with mitzvot |  |
+| [Sforno](sefaria:Sforno_on_Genesis.25.28) | Loved Esav **too**, although he knew he was not as complete as Yaakov | Loved only Yaakov, because she recognized Esav's wickedness |
 
-**[5] The difference:** according to Rashi, Yitzchak was mistaken. According to Sforno, he knew the truth.
+**[5] The difference:** according to [Rashi](sefaria:Rashi_on_Genesis.25.28), Yitzchak was mistaken. According to [Sforno](sefaria:Sforno_on_Genesis.25.28), he knew the truth.
 
 ### The sale of the birthright (29-34)
 
 **Why does Esav give it up? "הנה אנכי הולך למות" (I am going to die)**
 
-- **Ibn Ezra (peshat):** he risks his life every day hunting, and may die before his father.
-- **Rashi:** the birthright is the service of the korbanot, and it carries warnings and death penalties. "מה חפץ לי בה" (What do I want with it).
+- **[Ibn Ezra](sefaria:Ibn_Ezra_on_Genesis.25.32) (peshat):** he risks his life every day hunting, and may die before his father.
+- **[Rashi](sefaria:Rashi_on_Genesis.25.32):** the birthright is the service of the korbanot, and it carries warnings and death penalties. "מה חפץ לי בה" (What do I want with it).
 - **[5]** Rashi sees the dialogue as representing two generations and two ways of life, and not only a talk about food.
 
 **His attitude to the birthright:** the chain of verbs "ויאכל וישת ויקם וילך ויבז" (he ate, drank, got up, left and despised) shows contempt.
 
 **Enrichment**
 
-- Why did Yaakov want the birthright? Rashi: this wicked man is not worthy of bringing offerings to Hashem.
-- Sforno: the oath was needed because the birthright is something intangible, and the stew was the act of acquisition. Rashbam: Yaakov paid money, and the food was to seal the agreement.
-- Ramban: Esav lives only for the moment, and does not worry "ליום מחר" (about tomorrow).
+- Why did Yaakov want the birthright? [Rashi](sefaria:Rashi_on_Genesis.25.31): this wicked man is not worthy of bringing offerings to Hashem.
+- [Sforno](sefaria:Sforno_on_Genesis.25.33): the oath was needed because the birthright is something intangible, and the stew was the act of acquisition. [Rashbam](sefaria:Rashbam_on_Genesis.25.31): Yaakov paid money, and the food was to seal the agreement.
+- [Ramban](sefaria:Ramban_on_Genesis.25.34): Esav lives only for the moment, and does not worry "ליום מחר" (about tomorrow).
 - In chapter 25 there is no hint that Esav saw the sale as an injustice. Only in 27 does he claim: "את בכרתי לקח" (he took my birthright).
 
 ## Chapters 27 to 28:9: The blessings
@@ -52,7 +52,7 @@ For 3 units you need one commentary. **[5]** You need to compare the commentarie
 **The story:** the elderly Yitzchak asks Esav for game and wants to bless him. Rivka hears and sends Yaakov in disguise. Yaakov is blessed. Esav returns, cries out and receives another blessing. He plans to kill Yaakov, and Yaakov is sent to Charan.
 
 - **Family terms:** Esav is Yitzchak's "בנו" (son) and Yaakov is Rivka's "בנה" (son). This shows tension and different closeness.
-- **Yaakov hesitates:** "והבאתי עלי קללה" (I will bring a curse on myself). Rivka: "עלי קללתך בני" (Your curse be on me, my son). Bereishit Rabba: he went "אנוס וכפוף ובוכה" (forced, bent and weeping).
+- **Yaakov hesitates:** "והבאתי עלי קללה" (I will bring a curse on myself). Rivka: "עלי קללתך בני" (Your curse be on me, my son). [Bereishit Rabba](sefaria:Bereshit_Rabbah.65.15): he went "אנוס וכפוף ובוכה" (forced, bent and weeping).
 
 ### Why did Rivka act against Yitzchak?
 
@@ -60,30 +60,30 @@ For 3 units you need one commentary. **[5]** You need to compare the commentarie
 
 | Commentator | What Yitzchak wanted | Why Rivka acted |
 | --- | --- | --- |
-| Ramban | To give Esav, the firstborn, Avraham's blessing. "לא היה עשו רשע בעיני אביו" (Esav was not wicked in his father's eyes). | She knew from the prophecy ("ורב יעבד צעיר" (the elder will serve the younger)) and from reality that Yaakov was the worthy one |
-| Radak | Only a blessing to strengthen Esav, because he was not decent. Avraham's blessing would reach Yaakov anyway. | She did not know what Yitzchak intended |
-| Rav S.R. Hirsch | To divide: material power to Esav and spiritual to Yaakov, in partnership | She knew from Lavan's house that material without spirit is a curse. They must not be split. |
+| [Ramban](sefaria:Ramban_on_Genesis.27.4) | To give Esav, the firstborn, Avraham's blessing. "לא היה עשו רשע בעיני אביו" (Esav was not wicked in his father's eyes). | She knew from the prophecy ("ורב יעבד צעיר" (the elder will serve the younger)) and from reality that Yaakov was the worthy one |
+| [Radak](sefaria:Radak_on_Genesis.27.4) | Only a blessing to strengthen Esav, because he was not decent. Avraham's blessing would reach Yaakov anyway. | She did not know what Yitzchak intended |
+| Rav S.R. [Hirsch](sefaria:Rav_Hirsch_on_Torah,_Genesis.27.1) | To divide: material power to Esav and spiritual to Yaakov, in partnership | She knew from Lavan's house that material without spirit is a curse. They must not be split. |
 
 ### "אנכי עשו בכרך" (I am Esav your firstborn)
 
-**Yitzchak suspects:** "הקל קול יעקב והידים ידי עשו" (The voice is Yaakov's voice, and the hands are Esav's hands). **Rashi:** Esav does not usually mention Heaven, and Yaakov speaks politely.
+**Yitzchak suspects:** "הקל קול יעקב והידים ידי עשו" (The voice is Yaakov's voice, and the hands are Esav's hands). **[Rashi](sefaria:Rashi_on_Genesis.27.21):** Esav does not usually mention Heaven, and Yaakov speaks politely.
 
 **How should we understand Yaakov's words? [5]: Rashi and one more commentary.**
 
 | Commentator | The explanation | The principle |
 | --- | --- | --- |
-| Rashi | "אנכי" (It is I) who bring you this, and "עשו הוא בכורך" (Esav is your firstborn) | He did not utter an outright lie |
-| Chizkuni | "לפי צורך שעה אפשר לשנות הדיבור" (When the hour requires, one may change one's words), like Avraham in Egypt | It is permitted to alter the truth in a time of need |
-| Or Hachaim | He bought the birthright, so he counts as "עשו" (Esav) regarding the firstborn | It is true in terms of the birthright |
+| [Rashi](sefaria:Rashi_on_Genesis.27.19) | "אנכי" (It is I) who bring you this, and "עשו הוא בכורך" (Esav is your firstborn) | He did not utter an outright lie |
+| [Chizkuni](sefaria:Chizkuni,_Genesis.27.19) | "לפי צורך שעה אפשר לשנות הדיבור" (When the hour requires, one may change one's words), like Avraham in Egypt | It is permitted to alter the truth in a time of need |
+| [Or Hachaim](sefaria:Or_HaChaim_on_Genesis.27.19) | He bought the birthright, so he counts as "עשו" (Esav) regarding the firstborn | It is true in terms of the birthright |
 
-**Measure for measure** (Enrichment, Tanchuma): Yaakov deceived his father, and Leah deceived him in Lavan's house.
+**Measure for measure** (Enrichment, [Tanchuma](sefaria:Midrash_Tanchuma_Buber,_Vayetzei.11)): Yaakov deceived his father, and Leah deceived him in Lavan's house.
 
 ### Yitzchak's reaction: "ויחרד" (He trembled)... "גם ברוך יהיה" (he shall indeed be blessed)
 
 You need to know one of the commentaries.
 
-- **Radak:** he showed trembling so that Esav would not think he had done it on purpose. Now he confirms the blessing.
-- **Ramban:** he truly trembled, because his beloved Esav had lost the blessing forever.
+- **[Radak](sefaria:Radak_on_Genesis.27.33):** he showed trembling so that Esav would not think he had done it on purpose. Now he confirms the blessing.
+- **[Ramban](sefaria:Ramban_on_Genesis.27.33):** he truly trembled, because his beloved Esav had lost the blessing forever.
 
 ### Comparing the blessings
 
@@ -98,11 +98,11 @@ You need to know one of the commentaries.
 | Different | "הוה גביר לאחיך" (Be master over your brothers) | "ואת אחיך תעבד" (You will serve your brother) |
 | Different | "יעבדוך עמים" (Peoples will serve you) | "ועל חרבך תחיה" (By your sword you will live) |
 
-**"והיה כאשר תריד" (When you rebel)** (Enrichment, Rashi): when Israel transgresses the Torah, Esav will throw off its yoke.
+**"והיה כאשר תריד" (When you rebel)** (Enrichment, [Rashi](sefaria:Rashi_on_Genesis.27.40)): when Israel transgresses the Torah, Esav will throw off its yoke.
 
 ### Leaving for Charan
 
-- Rivka explains to Yaakov that Esav wants to kill him, and to Yitzchak she speaks about the daughters of Chet. **Ha'amek Davar** (Enrichment): she did not want to reveal Esav's wickedness to Yitzchak.
+- Rivka explains to Yaakov that Esav wants to kill him, and to Yitzchak she speaks about the daughters of Chet. **[Ha'amek Davar](sefaria:Haamek_Davar_on_Genesis.27.46)** (Enrichment): she did not want to reveal Esav's wickedness to Yitzchak.
 - She thought of "ימים אחדים" (a few days), and in fact about twenty years passed.
 - Yitzchak commands him to marry a wife from the family, like Avraham and Yitzchak before him.
 
@@ -114,7 +114,7 @@ You need to know one of the commentaries.
 
 For 5 units you need Rashi and one of Ramban's explanations.
 
-|  | Rashi | [5] Ramban 1 | [5] Ramban 2 |
+|  | [Rashi](sefaria:Rashi_on_Genesis.28.12) | [5] [Ramban](sefaria:Ramban_on_Genesis.28.12) 1 | [5] Ramban 2 |
 | --- | --- | --- | --- |
 | The angels | Escort Yaakov | Hashem's messengers in running the world | The ministering angels of the four empires |
 | Going up and down | The angels of the Land go up, and the angels of outside the Land come down to escort him | They report to Hashem and return to do His word | The nations rise to power and fall |
@@ -122,17 +122,17 @@ For 5 units you need Rashi and one of Ramban's explanations.
 
 **The difference:** Rashi speaks of Yaakov the man and his situation now. Ramban speaks of Yaakov as father of the nation and of the generations.
 
-**Bereishit Rabba** (Enrichment): the ladder is the altar, or Mount Sinai. **Shem MiShmuel:** this is how one rises from the material to the spiritual.
+**[Bereishit Rabba](sefaria:Bereshit_Rabbah.68.12)** (Enrichment): the ladder is the altar, or Mount Sinai. **Shem MiShmuel:** this is how one rises from the material to the spiritual.
 
 ### Hashem's words (13-15)
 
 - **13-14, to his offspring:** land and offspring, in language like the promises to Avraham. Hashem confirms Yitzchak's blessing.
-- **15, to Yaakov himself:** "והנה אנכי עמך ושמרתיך" (I am with you and will guard you). Rashi: because he feared Esav and Lavan.
+- **15, to Yaakov himself:** "והנה אנכי עמך ושמרתיך" (I am with you and will guard you). [Rashi](sefaria:Rashi_on_Genesis.28.15): because he feared Esav and Lavan.
 
 ### The response (16-19)
 
-- **"ואנכי לא ידעתי" (And I did not know)** (Rashi): had I known, I would not have slept in such a holy place.
-- **[5] Haketav Vehakabala:** Yaakov knew about Hashem from his fathers and from his own reason. Now he **experiences** prophecy for the first time, and is moved with joy.
+- **"ואנכי לא ידעתי" (And I did not know)** ([Rashi](sefaria:Rashi_on_Genesis.28.16)): had I known, I would not have slept in such a holy place.
+- **[5] [Haketav Vehakabala](sefaria:HaKtav_VeHaKabalah,_Genesis.28.16):** Yaakov knew about Hashem from his fathers and from his own reason. Now he **experiences** prophecy for the first time, and is moved with joy.
 - He sets up a monument and names the place Beit El.
 
 ### The vow (20-22)
@@ -143,16 +143,16 @@ For 5 units you need Rashi and one of Ramban's explanations.
 | "ושמרתיך בכל אשר תלך" (I will guard you wherever you go) | "ושמרני בדרך הזה" (And will guard me on this way) |
 | "והשבתיך אל האדמה" (I will bring you back to this land) | "ושבתי בשלום אל בית אבי" (And I return in peace to my father's house) |
 
-**Did Yaakov doubt?** Ramban brings two answers (you need one):
+**Did Yaakov doubt?** [Ramban](sefaria:Ramban_on_Genesis.28.20) brings two answers (you need one):
 
 1. He feared "שלא יגרום החטא" (that sin might cause it to be lost): "אין הבטחה לצדיקים בעולם הזה" (there is no guarantee for the righteous in this world).
 2. Peshat: "אם" means "כאשר" (when). This is ordinary language about the future, with no doubt in it.
 
 Yaakov keeps the vow in chapter 35.
 
-**"והיה ה' לי לאלהים" (And Hashem will be my God)** (Enrichment): Rashi: part of the condition, that no flaw be found in my offspring. Ramban: part of the commitment, to serve Hashem in the Land.
+**"והיה ה' לי לאלהים" (And Hashem will be my God)** (Enrichment): [Rashi](sefaria:Rashi_on_Genesis.28.21): part of the condition, that no flaw be found in my offspring. [Ramban](sefaria:Ramban_on_Genesis.28.21): part of the commitment, to serve Hashem in the Land.
 
-**More Rashi** (Enrichment): "ויצא" (He left): a righteous person's departure makes an impression. The sun set early, and the stones quarreled over Yaakov's head and became one stone.
+**More [Rashi](sefaria:Rashi_on_Genesis.28.10)** (Enrichment): "ויצא" (He left): a righteous person's departure makes an impression. The sun set early, and the stones quarreled over Yaakov's head and became one stone.
 
 ## Chapters 32-33: The meeting with Esav
 
@@ -162,14 +162,14 @@ Yaakov keeps the vow in chapter 35.
 
 ### Why does Yaakov approach Esav?
 
-1. **Out of fear (Ramban):** the road passes near Edom, so Yaakov moves first to appease him. He says "אדני" (my lord) and "עבדך" (your servant) to show as if the sale does not count, "להוציא המשטמה מלבו" (to remove the hatred from his heart).
+1. **Out of fear ([Ramban](sefaria:Ramban_on_Genesis.32.5)):** the road passes near Edom, so Yaakov moves first to appease him. He says "אדני" (my lord) and "עבדך" (your servant) to show as if the sale does not count, "להוציא המשטמה מלבו" (to remove the hatred from his heart).
 2. **From a wish to make peace (Enrichment, Rav D.Z. Hoffmann).**
 
-**[5] Ramban, the criticism:** Chazal criticized Yaakov: "לדרכו היה מהלך" (he was going on his own way), so why did you wake him? It is a hint for the generations: the kings of the Second Temple made a treaty with Rome, and so began our fall into the hands of Edom.
+**[5] [Ramban](sefaria:Ramban_on_Genesis.32.4), the criticism:** Chazal criticized Yaakov: "לדרכו היה מהלך" (he was going on his own way), so why did you wake him? It is a hint for the generations: the kings of the Second Temple made a treaty with Rome, and so began our fall into the hands of Edom.
 
-**Four hundred men:** apparently a military force. Rashbam: Esav came to honor Yaakov, and out of joy.
+**Four hundred men:** apparently a military force. [Rashbam](sefaria:Rashbam_on_Genesis.32.7): Esav came to honor Yaakov, and out of joy.
 
-### The three preparations (Rashi)
+### The three preparations ([Rashi](sefaria:Rashi_on_Genesis.32.9))
 
 | Preparation | Where |
 | --- | --- |
@@ -177,7 +177,7 @@ Yaakov keeps the vow in chapter 35.
 | Prayer | "אלהי אבי אברהם" (God of my father Avraham) (10) |
 | War | "והיה המחנה הנשאר לפליטה" (The remaining camp will escape) (9) |
 
-**[5] Ramban:** Yaakov did not rely on his righteousness and made every effort. So we must act through the generations toward the sons of Esav.
+**[5] [Ramban](sefaria:Ramban_on_Genesis.32.4):** Yaakov did not rely on his righteousness and made every effort. So we must act through the generations toward the sons of Esav.
 
 ### The struggle (25-33)
 
@@ -185,8 +185,8 @@ Yaakov keeps the vow in chapter 35.
 
 - **The name Israel:** "כי שרית עם אלהים ועם אנשים ותוכל" (for you have striven with God and with men and prevailed). **[5]** Hashem confirms the name in chapter 35.
 - **A reminder for the generations:** the prohibition of the gid hanasheh.
-- **Ramban, the meaning of the struggle:** a hint for the generations. Esav will overpower and harm Israel, as in the generation of religious persecution, but in the end Israel will come out whole: "ויבא יעקב שלם" (Yaakov arrived whole).
-- **Radak** (Enrichment): the angel came to strengthen Yaakov. Just as the angel could not defeat him, neither will Esav. The dawn hints at light after trouble.
+- **[Ramban](sefaria:Ramban_on_Genesis.32.26), the meaning of the struggle:** a hint for the generations. Esav will overpower and harm Israel, as in the generation of religious persecution, but in the end Israel will come out whole: "ויבא יעקב שלם" (Yaakov arrived whole).
+- **[Radak](sefaria:Radak_on_Genesis.32.25)** (Enrichment): the angel came to strengthen Yaakov. Just as the angel could not defeat him, neither will Esav. The dawn hints at light after trouble.
 
 ### The meeting (33:1-16)
 
@@ -199,16 +199,16 @@ Yaakov keeps the vow in chapter 35.
 
 **Was Esav reconciled?**
 
-- **Rashi:** there are dots over "וישקהו" (and he kissed him). One opinion: "לא נשקו בכל לבו" (he did not kiss him with all his heart). Rabbi Shimon bar Yochai: "בידוע ששונא עשו ליעקב" (it is known that Esav hates Yaakov), but at that moment his mercy was stirred and he kissed him with all his heart.
-- **Rav S.R. Hirsch** (Enrichment): "ויבכו" (they wept) proves real feeling. Tears do not lie.
-- **"יהי לך אשר לך" (Let what is yours be yours)** (Radak citing the midrash): Esav admits that the blessings belong to Yaakov.
+- **[Rashi](sefaria:Rashi_on_Genesis.33.4):** there are dots over "וישקהו" (and he kissed him). One opinion: "לא נשקו בכל לבו" (he did not kiss him with all his heart). Rabbi Shimon bar Yochai: "בידוע ששונא עשו ליעקב" (it is known that Esav hates Yaakov), but at that moment his mercy was stirred and he kissed him with all his heart.
+- **Rav S.R. [Hirsch](sefaria:Rav_Hirsch_on_Torah,_Genesis.33.4)** (Enrichment): "ויבכו" (they wept) proves real feeling. Tears do not lie.
+- **"יהי לך אשר לך" (Let what is yours be yours)** ([Radak](sefaria:Radak_on_Genesis.33.9) citing the midrash): Esav admits that the blessings belong to Yaakov.
 
-**Enrichment:** Ramban: "עד אשר אבא אל אדני שעירה" (until I come to my lord at Se'ir) was not a promise. Abarbanel: Esav offered guards, and Yaakov answered that he did not need them.
+**Enrichment:** [Ramban](sefaria:Ramban_on_Genesis.33.14): "עד אשר אבא אל אדני שעירה" (until I come to my lord at Se'ir) was not a promise. [Abarbanel](sefaria:Abarbanel_on_Torah,_Genesis.33.1): Esav offered guards, and Yaakov answered that he did not need them.
 
 ### Entering the Land (17-20)
 
 - Yaakov stops at Sukkot, reaches Shechem, **buys a field** and builds an altar. This resembles Avraham.
-- **[5] "ויבא יעקב שלם" (Yaakov arrived whole)** (Rashi): whole in body (healed of his limp), in his property and in his Torah. **Rashbam** (Enrichment): Shalem is the name of a city.
+- **[5] "ויבא יעקב שלם" (Yaakov arrived whole)** ([Rashi](sefaria:Rashi_on_Genesis.33.18)): whole in body (healed of his limp), in his property and in his Torah. **[Rashbam](sefaria:Rashbam_on_Genesis.33.18)** (Enrichment): Shalem is the name of a city.
 
 ## Test yourself
 

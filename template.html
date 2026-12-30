@@ -62,13 +62,29 @@ details .a{padding:0 16px 14px;margin-inline-start:calc(1.4em + 12px)}
 .src:hover{background:var(--enrbg)}
 .perek{border-inline-start:4px solid var(--gold);margin:0 0 22px}
 .perek summary{font:700 19px/1.5 var(--serif);color:var(--verse)}
-.vs{padding:0 16px 10px}.vnote{color:var(--soft);font-size:16px;margin:0 0 6px}
+.vs{padding:0 16px 10px}
 .pc{font:700 20px/1.3 var(--serif);color:var(--verse);margin:18px 0 4px}
-.v{display:flex;direction:rtl;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
-.vn{font:700 17px/1.9 var(--serif);color:var(--soft);min-width:1.5em}
-.vt{flex:1;font:400 21px/1.7 var(--serif)}
-.st{flex:none;margin-top:3px;font:600 14px/1 var(--body);color:var(--verse);text-decoration:none;border:1px solid var(--gold);border-radius:999px;padding:8px 12px}
-.st:hover{background:var(--navy);color:#fff}
+.v{direction:rtl;display:grid;grid-template-columns:1.6em minmax(0,1fr);column-gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+.vn{font:700 17px/2 var(--serif);color:var(--soft)}
+.vt{font:400 21px/1.7 var(--serif)}
+.mb,.mp{grid-column:2}
+.mb{display:flex;flex-wrap:wrap;gap:6px}.mb:not(:empty){padding:6px 0 2px}
+.vs button{color:var(--verse);background:transparent;border-color:var(--line)}
+.vs button:hover{border-color:var(--gold);background:var(--enrbg);color:var(--verse)}
+.vs button[aria-expanded=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.mb button{height:36px;padding:0 13px;border-radius:999px;font-size:15px}
+.mp>div{background:var(--tint);border-inline-start:3px solid var(--gold);border-radius:6px;padding:10px 14px;margin:8px 0;font-size:17px;line-height:1.7}
+.mp [lang=he]{font-family:var(--serif);font-size:18px}
+.mp p{margin:0 0 8px}.mp p:last-child{margin:0}
+.mp .who{font:700 16px/1.4 var(--body);color:var(--verse);margin:0 0 4px}.mp .who a{font-weight:400;font-size:15px;color:var(--soft);margin-inline-start:8px}
+.bar{position:sticky;top:0;z-index:1;background:var(--panel);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px}
+#verses .bar{background:var(--bg)}
+.bar .say{flex-basis:100%;margin:0;font-size:15px;color:var(--soft)}.bar .say:empty{display:none}
+.pick{flex-basis:100%;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:12px 14px;max-height:50vh;overflow:auto}
+.pick p{margin:0 0 8px;font-size:15px;color:var(--soft)}
+.pick div{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:2px 12px}
+.pick label{display:flex;align-items:center;gap:9px;min-height:40px;font-size:17px;cursor:pointer}
+.pick input{width:20px;height:20px;accent-color:var(--gold);margin:0;flex:none}
 .poweredby{text-align:center;margin:22px 0 0}.poweredby a{display:inline-block;line-height:0;border-radius:9px}.poweredby img{width:154px;height:auto}
 footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
 #text,.sides{display:none}
@@ -95,8 +111,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
 #tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 #text h2{font-size:26px;margin:0;padding:0 0 8px;border:0}
 #verses{overflow:auto;flex:1;min-height:0;border-top:1px solid var(--line);padding-bottom:40px}
-#verses .vs{padding:10px 0;padding-inline-end:12px}
-@container (max-width:520px){.v{flex-wrap:wrap}.vt{flex-basis:calc(100% - 4em)}.st{margin-inline-start:calc(1.5em + 10px);padding:11px 16px}}
+#verses .vs{padding:0;padding-inline-end:12px}
 @media(max-width:1279px){
  .wrap,.js.t-on:not(.n-off) .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
  .wrap{grid-template-columns:minmax(0,780px);justify-content:center}
@@ -106,11 +121,11 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
 }
 @media(max-width:767px){
  .wrap{display:block}
- .v{flex-wrap:wrap}.vt{flex-basis:calc(100% - 4em)}.st{margin-inline-start:calc(1.5em + 10px);padding:11px 16px}
+ .bar{position:static}.mb button{height:42px;padding:0 16px}
  h1{font-size:31px}h2{font-size:26px;margin-top:52px}h3{font-size:21px}main{padding-top:24px}
  header{padding:0 14px;gap:8px}header .name{font-size:18px}
 }
-@media print{header,nav,#text{display:none!important}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.st,.vnote,.poweredby{display:none}h2,h3{break-after:avoid}}
+@media print{header,nav,#text{display:none!important}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.bar,.mb,.mp,.poweredby{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
@@ -126,7 +141,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
 </nav>
 <main>
 <!--BOOKS-->
-<footer><p data-l="he">הפסוקים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a>, נוסח Tanach with Nikkud (נחלת הכלל). שם ה' נכתב כאן ה'. ביאור שטיינזלץ והמפרשים נפתחים באתר ספריא.</p><p data-l="en">Verses: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>, Tanach with Nikkud edition (public domain). Hashem's name is written here as ה'. Steinsaltz and the commentaries open on Sefaria's site.</p>
+<footer><p data-l="he">הפסוקים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a>, נוסח Tanach with Nikkud (נחלת הכלל). שם ה' נכתב כאן ה'. המפרשים נטענים ישירות מספריא.</p><p data-l="en">Verses: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>, Tanach with Nikkud edition (public domain). Hashem's name is written here as ה'. The commentaries are loaded live from Sefaria.</p>
 <p class="poweredby"><a href="https://www.sefaria.org" target="_blank" rel="noopener" title="Powered by Sefaria"><img src="sefaria-badge.png" alt="Powered by Sefaria" width="154" height="80"></a></p></footer>
 </main>
 <aside id="text" aria-label="הפרק"><div id="tabs" role="group"></div><h2 id="textTitle"></h2><div id="verses" tabindex="0" role="region" aria-labelledby="textTitle"></div></aside>
@@ -156,6 +171,74 @@ d.getElementById('lang').onclick=function(){
  if(i>=0)hold(function(){var n=heads()[i];if(n)scrollTo(0,n.getBoundingClientRect().top+scrollY-Math.max(off,76))})};
 d.getElementById('menu').onclick=function(){var o=b.classList.toggle('open');this.setAttribute('aria-expanded',o)};
 d.getElementById('nav').addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();show()}});
+// Commentaries. The reader picks which to see; each is loaded from Sefaria only when needed.
+// One entry: id, Hebrew name, English name, {book: title on Sefaria} ('*' stands for the book's name).
+var G='Genesis',I='Isaiah',J='Jonah',P='Psalms',R='Ruth';
+function on_(name,books){var o={};books.forEach(function(x){o[x]=name+' on '+x});return o}
+var MEF=[['rashi','רש״י','Rashi',on_('Rashi',[G,I,J,P,R])],['ramban','רמב״ן','Ramban',on_('Ramban',[G])],['radak','רד״ק','Radak',on_('Radak',[G,I,J,P])],['ibnezra','אבן עזרא','Ibn Ezra',on_('Ibn Ezra',[G,I,J,P,R])],
+['mdavid','מצודת דוד','Metzudat David',on_('Metzudat David',[I,J,P])],['mzion','מצודת ציון','Metzudat Zion',on_('Metzudat Zion',[I,J,P])],['malbim','מלבי״ם','Malbim',on_('Malbim',[G,I,J,P,R])],['malbimw','מלבי״ם, ביאור המילות','Malbim on the words',on_('Malbim Beur Hamilot',[I,P])],
+['rashbam','רשב״ם','Rashbam',on_('Rashbam',[G])],['sforno','ספורנו','Sforno',on_('Sforno',[G])],['chizkuni','חזקוני','Chizkuni',{Genesis:'Chizkuni, Genesis'}],['shor','בכור שור','Bechor Shor',{Genesis:'Bekhor Shor, Genesis'}],['bahya','רבנו בחיי','Rabbeinu Bachya',{Genesis:'Rabbeinu Bahya, Bereshit'}],
+['abarbanel','אברבנאל','Abarbanel',{Genesis:'Abarbanel on Torah, Genesis',Isaiah:'Abarbanel on Isaiah',Jonah:'Abarbanel on Jonah'}],['meiri','המאירי','Meiri',on_('Meiri',[P])],['alshich','האלשיך','Alshich',on_('Alshich',[R])],
+['orhachaim','אור החיים','Or Hachaim',on_('Or HaChaim',[G])],['kli','כלי יקר','Kli Yakar',on_('Kli Yakar',[G])],['haamek','העמק דבר','Haamek Davar',on_('Haamek Davar',[G])],['shadal','שד״ל','Shadal',on_('Shadal',[G,I])],['siftei','שפתי חכמים','Siftei Chachamim',{Genesis:'Siftei Chakhamim, Genesis'}],
+['onkelos','אונקלוס','Onkelos',{Genesis:'Onkelos Genesis'}],['yonatan','תרגום יונתן','Targum Yonatan',{Isaiah:'Targum Jonathan on Isaiah',Jonah:'Targum Jonathan on Jonah'}]];
+var picked=['rashi'],openAll=false,texts={};
+try{var sv=JSON.parse(localStorage.getItem('tanach-mefarshim'));if(sv){picked=sv.p.filter(function(x){return MEF.some(function(m){return m[0]===x})});openAll=!!sv.o}}catch(e){}
+function keep(){try{localStorage.setItem('tanach-mefarshim',JSON.stringify({p:picked,o:openAll}))}catch(e){}}
+function el(tag,cls,txt){var x=d.createElement(tag);if(cls)x.className=cls;if(txt!=null)x.textContent=txt;if(tag==='button')x.type='button';return x}
+function flat(v){return [].concat(v==null?[]:v).reduce(function(a,x){return a.concat(Array.isArray(x)?flat(x):typeof x==='string'&&x.trim()?[x]:[])},[])}
+function load(title,ch){var k=title+' '+ch;
+ if(!texts[k])texts[k]=fetch('https://www.sefaria.org/api/v3/texts/'+encodeURIComponent(k)+'?version=hebrew&version=english').then(function(q){
+  if(q.status===404||q.status===400)return{versions:[]};if(!q.ok)throw 0;return q.json()}).then(function(j){var o={};
+  (j.versions||[]).forEach(function(v){if(!o[v.language]&&Array.isArray(v.text))o[v.language]=v.text.map(flat)});return o})
+  .catch(function(e){delete texts[k];throw e});
+ return texts[k]}
+// Sefaria's text keeps only bold and italics; footnotes are dropped and Hashem's name is written as in the guide.
+var N='[\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c7]*',NAME=new RegExp('י'+N+'ה'+N+'ו'+N+'ה'+N+'(?![א-ת])','g');
+function clean(html){var out=d.createDocumentFragment();
+ (function walk(from,to){[].forEach.call(from.childNodes,function(n){
+  if(n.nodeType===3){to.appendChild(d.createTextNode(n.nodeValue.replace(NAME,'ה׳')));return}
+  if(n.nodeType!==1)return;var g=n.tagName;
+  if(g==='SUP'||g==='SCRIPT'||g==='STYLE'||n.classList.contains('footnote'))return;
+  if(g==='BR'){to.appendChild(d.createTextNode(' '));return}
+  var k={B:'b',STRONG:'b',I:'i',EM:'i'}[g],x=k?to.appendChild(d.createElement(k)):to;walk(n,x)})
+ })(new DOMParser().parseFromString(html,'text/html').body,out);return out}
+function dress(vs){var he=lang()==='he',rows=[].slice.call(vs.querySelectorAll('.v'));if(!rows.length)return;
+ var book=rows[0].dataset.ref.split('.')[0],all=MEF.filter(function(m){return m[3][book]});
+ var bar=vs.querySelector('.bar'),open=bar&&!bar.querySelector('.pick').hidden;if(bar)bar.remove();
+ bar=el('div','bar');var pb=el('button'),ab=el('button'),pk=el('div','pick'),say=el('p','say'),grid=el('div');
+ say.setAttribute('role','status');pk.hidden=!open;pb.setAttribute('aria-expanded',!!open);
+ pb.onclick=function(){pk.hidden=!pk.hidden;pb.setAttribute('aria-expanded',!pk.hidden)};
+ pk.appendChild(el('p','',he?'סמנו את המפרשים שתרצו לראות ליד כל פסוק.':'Tick the commentaries you want beside each verse. English is shown where Sefaria has a translation.'));
+ all.forEach(function(m){var l=el('label'),c=el('input');c.type='checkbox';c.checked=picked.indexOf(m[0])>=0;
+  c.onchange=function(){picked=picked.filter(function(x){return x!==m[0]});if(c.checked)picked.push(m[0]);keep();fill()};
+  l.append(c,he?m[1]:m[2]);grid.appendChild(l)});
+ pk.appendChild(grid);
+ ab.onclick=function(){openAll=!openAll;keep();[].forEach.call(vs.querySelectorAll('.mb button'),function(x){if((x.getAttribute('aria-expanded')==='true')!==openAll)x.click()});names()};
+ bar.append(pb,ab,pk,say);vs.prepend(bar);
+ function names(){var n=all.filter(function(m){return picked.indexOf(m[0])>=0}).length;
+  pb.textContent=(he?'בחירת מפרשים':'Choose commentaries')+(n?' ('+n+')':'');
+  ab.hidden=!n;ab.textContent=openAll?(he?'סגירת כל הפירושים':'Close all'):(he?'פתיחת כל הפירושים':'Open all')}
+ var run=0;
+ function fill(){var me=++run,use=all.filter(function(m){return picked.indexOf(m[0])>=0}),bad=[],left=0;names();say.textContent='';
+  var was={};rows.forEach(function(v){[].forEach.call(v.querySelectorAll('.mb button[aria-expanded=true]'),function(x){was[v.dataset.ref+x.dataset.m]=1});
+   [].forEach.call(v.querySelectorAll('.mb,.mp'),function(x){x.remove()});v.append(el('div','mb'),el('div','mp'))});
+  var chs={};rows.forEach(function(v){chs[v.dataset.ref.split('.')[1]]=1});
+  use.forEach(function(m,mi){Object.keys(chs).forEach(function(ch){left++;
+   load(m[3][book],ch).then(function(tx){if(me===run)rows.forEach(function(v){var q=v.dataset.ref.split('.');if(q[1]!==ch)return;
+     var i=q[2]-1,en=!he&&tx.en&&(tx.en[i]||[]).length,c=((en?tx.en:tx.he||[])||[])[i]||[];if(!c.length)return;
+     var nm=he?m[1]:m[2],bt=el('button','',nm),box=el('div'),w=el('p','who',nm),a=el('a','',he?'בספריא':'on Sefaria');
+     bt.dataset.m=m[0];bt.dataset.i=mi;box.dataset.i=mi;
+     a.href='https://www.sefaria.org/'+encodeURIComponent(m[3][book].replace(/ /g,'_'))+'.'+q[1]+'.'+q[2]+'?lang='+(he?'he':'bi');a.target='_blank';a.rel='noopener';w.appendChild(a);
+     box.appendChild(w);box.dir=he?'rtl':'ltr';
+     c.forEach(function(s){var p=el('p');p.lang=en?'en':'he';p.dir=en?'ltr':'rtl';p.appendChild(clean(s));box.appendChild(p)});
+     function set(o){box.hidden=!o;bt.setAttribute('aria-expanded',o)}
+     bt.onclick=function(){set(box.hidden)};set(openAll||!!was[v.dataset.ref+m[0]]);
+     [[v.querySelector('.mb'),bt],[v.querySelector('.mp'),box]].forEach(function(z){var after=[].filter.call(z[0].children,function(x){return +x.dataset.i>mi})[0];z[0].insertBefore(z[1],after||null)})})
+    },function(){bad.push(he?m[1]:m[2])}).then(function(){left--;if(me!==run)return;
+     say.textContent=bad.length?(he?'לא נטען מספריא: ':'Could not load from Sefaria: ')+bad.filter(function(x,i){return bad.indexOf(x)===i}).join(', '):left?(he?'טוען מספריא…':'Loading from Sefaria…'):''})})});
+  if(left)say.textContent=he?'טוען מספריא…':'Loading from Sefaria…'}
+ fill()}
+[].forEach.call(d.querySelectorAll('.perek'),function(p){p.addEventListener('toggle',function(){if(p.open)dress(p.querySelector('.vs'))})});
 // Split view: the chapter pane shows the verses of whichever chapter the notes have reached.
 var pane=d.getElementById('verses'),cur=-1;
 function on(c){return c==='n-on'?!b.classList.contains('n-off'):b.classList.contains(c)}
@@ -163,7 +246,7 @@ function list(){return [].slice.call(d.querySelectorAll('article.on[data-l='+lan
 function at(h){var k=-1;list().forEach(function(p,i){if(p.previousElementSibling===h)k=i});return k}
 function put(k){var p=list()[k];if(!p)return;cur=k;
  d.getElementById('textTitle').textContent=p.querySelector('summary').textContent.replace(/^[^:]*: /,'');
- pane.innerHTML='';pane.appendChild(p.querySelector('.vs').cloneNode(true));pane.scrollTop=0;
+ pane.innerHTML='';var c=p.querySelector('.vs').cloneNode(true);pane.appendChild(c);dress(c);pane.scrollTop=0;
  [].forEach.call(d.getElementById('tabs').children,function(x,i){x.setAttribute('aria-pressed',i===k)})}
 function tabs(keep){var box=d.getElementById('tabs');box.innerHTML='';
  box.setAttribute('aria-label',lang()==='he'?'בחירת פרק':'Choose a chapter');

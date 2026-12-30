@@ -72,7 +72,7 @@ def links(h, lang):
 
 
 def perek(book, spans, lang):
-    """The chapter itself, each verse with a button to Steinsaltz's commentary on it."""
+    """The chapter itself. template.html adds the commentaries the reader picks, using data-ref."""
     (ref, he, en), rows, names = book, [], []
     for c, *r in spans:
         text = VERSES[f"{ref}.{c}"]
@@ -82,16 +82,13 @@ def perek(book, spans, lang):
         if len(spans) > 1:
             rows.append(f'<p class="pc">{"פרק " + gem(c) if lang == "he" else f"Chapter {c}"}</p>')
         for v in range(a, z + 1):
-            st = f'https://www.sefaria.org/Steinsaltz_on_{ref}.{c}.{v}?lang={lang}'
-            label, tip = ("שטיינזלץ", f"ביאור שטיינזלץ לפסוק {gem(v)}, בספריא") if lang == "he" else ("Steinsaltz", f"Steinsaltz on verse {v}, on Sefaria")
-            rows.append(f'<div class="v"><span class="vn">{gem(v)}</span><span class="vt" lang="he" dir="rtl">{html.escape(text[v - 1], quote=False)}</span>'
-                        f'<a class="st" href="{st}" target="_blank" rel="noopener" aria-label="{tip}" title="{tip}">{label}</a></div>')
+            rows.append(f'<div class="v" data-ref="{ref}.{c}.{v}"><span class="vn">{gem(v)}</span><span class="vt" lang="he" dir="rtl">{html.escape(text[v - 1], quote=False)}</span></div>')
     if lang == "he":
-        title, note = f'הפרק עצמו: {he} {" ו־".join(names)}', "הכפתור שליד כל פסוק פותח את ביאור שטיינזלץ בספריא."
+        title = f'הפרק עצמו: {he} {" ו־".join(names)}'
     else:
-        title, note = f'The chapter itself: {en} {" and ".join(names)}', "The button beside each verse opens Steinsaltz's explanation in English on Sefaria."
+        title = f'The chapter itself: {en} {" and ".join(names)}'
     tab = html.escape((" ו־" if lang == "he" else ", ").join(names))
-    return f'<details class="perek" data-n="{tab}"><summary><span>{title}</span></summary><div class="vs"><p class="vnote">{note}</p>{"".join(rows)}</div></details>'
+    return f'<details class="perek" data-n="{tab}"><summary><span>{title}</span></summary><div class="vs">{"".join(rows)}</div></details>'
 
 
 def chapters(h, f, lang):

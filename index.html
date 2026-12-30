@@ -119,13 +119,23 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
  nav{display:none;position:fixed;inset:63px 0 0;align-self:auto;height:calc(100dvh - 63px);background:var(--bg);z-index:4;padding:16px max(20px,calc(50vw - 390px)) 60px}
  body.open nav{display:block}body.open{overflow:hidden}nav ul a{padding:10px 0}
 }
+#crumb{display:none}
+@media screen and (max-width:767px){
+ html{scroll-padding-top:134px}
+ .js #crumb{display:flex;align-items:center;gap:10px;position:sticky;top:60px;z-index:3;height:63px;padding-inline-start:14px;background:var(--panel);border-bottom:1px solid var(--line);box-shadow:0 2px 6px rgb(0 0 0/.08)}
+ #sefer{flex:none;max-width:44vw;height:44px;padding:0 10px;font:700 18px/1 var(--serif);color:var(--verse);background:var(--bg);border:2px solid var(--gold);border-radius:8px}
+ #perakim{display:flex;gap:8px;overflow-x:auto;flex:1;min-width:0;padding:4px;padding-inline-end:14px;scrollbar-width:none}
+ #perakim::-webkit-scrollbar{display:none}
+ #perakim button{flex:none;height:44px;min-width:44px;padding:0 13px;font:700 19px/1 var(--serif);white-space:nowrap;color:var(--verse);background:var(--bg);border:1px solid var(--line)}
+ #perakim button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+}
 @media(max-width:767px){
  .wrap{display:block}
  .bar{position:static}.mb button{height:42px;padding:0 16px}
  h1{font-size:31px}h2{font-size:26px;margin-top:52px}h3{font-size:21px}main{padding-top:24px}
  header{padding:0 14px;gap:8px}header .name{font-size:18px}
 }
-@media print{header,nav,#text{display:none!important}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.bar,.mb,.mp,.poweredby{display:none}h2,h3{break-after:avoid}}
+@media print{header,nav,#text,#crumb{display:none!important}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.bar,.mb,.mp,.poweredby{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
@@ -135,6 +145,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
 <button id="menu" aria-expanded="false" aria-controls="nav"><span data-l="he">תוכן</span><span data-l="en">Contents</span></button>
 <button id="lang"><span data-l="he" lang="en">English</span><span data-l="en" lang="he">עברית</span></button>
 </header>
+<div id="crumb"><select id="sefer"></select><div id="perakim" role="group"></div></div>
 <div class="wrap">
 <nav id="nav" aria-label="פרקים">
 <div data-l="he"><a class="book" data-book="avraham" href="#avraham">בראשית: אברהם</a><ul><li><a href="#avraham/1">פרק י״ב: לך לך והירידה למצרים</a></li><li><a href="#avraham/2">פרק ט״ו: ברית בין הבתרים</a></li><li><a href="#avraham/3">פרק י״ז: ברית מילה</a></li><li><a href="#avraham/4">פרק י״ח: האורחים וסדום</a></li><li><a href="#avraham/5">פרק כ״ב: עקידת יצחק</a></li><li><a href="#avraham/6">בחן את עצמך</a></li></ul></div>
@@ -7133,18 +7144,32 @@ function dress(vs){var he=lang()==='he',rows=[].slice.call(vs.querySelectorAll('
 [].forEach.call(d.querySelectorAll('.perek'),function(p){p.addEventListener('toggle',function(){if(p.open)dress(p.querySelector('.vs'))})});
 // Split view: the chapter pane shows the verses of whichever chapter the notes have reached.
 var pane=d.getElementById('verses'),cur=-1;
-function on(c){return c==='n-on'?!b.classList.contains('n-off'):b.classList.contains(c)}
+var wide=matchMedia('(min-width:768px)');
+function on(c){return c==='n-on'?!wide.matches||!b.classList.contains('n-off'):b.classList.contains(c)}
 function list(){return [].slice.call(d.querySelectorAll('article.on[data-l='+lang()+'] .perek'))}
 function at(h){var k=-1;list().forEach(function(p,i){if(p.previousElementSibling===h)k=i});return k}
 function put(k){var p=list()[k];if(!p)return;cur=k;
  d.getElementById('textTitle').textContent=p.querySelector('summary').textContent.replace(/^[^:]*: /,'');
  pane.innerHTML='';var c=p.querySelector('.vs').cloneNode(true);pane.appendChild(c);dress(c);pane.scrollTop=0;
- [].forEach.call(d.getElementById('tabs').children,function(x,i){x.setAttribute('aria-pressed',i===k)})}
+ [].forEach.call(d.getElementById('tabs').children,function(x,i){x.setAttribute('aria-pressed',i===k)});mark()}
 function tabs(keep){var box=d.getElementById('tabs');box.innerHTML='';
  box.setAttribute('aria-label',lang()==='he'?'בחירת פרק':'Choose a chapter');
  list().forEach(function(p,i){var x=d.createElement('button');x.textContent=p.dataset.n;
   x.onclick=function(){put(i);if(on('n-on'))list()[i].previousElementSibling.scrollIntoView()};box.appendChild(x)});
- put(keep>=0?keep:0)}
+ put(keep>=0?keep:0);crumb()}
+// Phones: a bar that stays in view, with the sefer and its chapters.
+var sefer=d.getElementById('sefer'),row=d.getElementById('perakim');
+function crumb(){var he=lang()==='he',now=location.hash.slice(1).split('/')[0],seen={};sefer.innerHTML='';row.innerHTML='';
+ sefer.setAttribute('aria-label',he?'בחירת ספר':'Choose a sefer');row.setAttribute('aria-label',he?'בחירת פרק':'Choose a chapter');
+ [].forEach.call(d.querySelectorAll('#nav a'),function(a){var k=a.hash.slice(1),box=a.closest('[data-l]');
+  if(!k||k.indexOf('/')>=0||seen[k]||box&&box.dataset.l!==lang())return;seen[k]=1;
+  var o=el('option','',a.textContent.trim().replace(/^(בראשית|Bereishit): /,''));o.value=k;sefer.appendChild(o)});
+ if(seen[now])sefer.value=now;
+ list().forEach(function(p,i){var x=el('button','',p.dataset.n);x.setAttribute('aria-label',(he?'פרק ':'Chapter ')+p.dataset.n);
+  x.onclick=function(){put(i);list()[i].previousElementSibling.scrollIntoView()};row.appendChild(x)});mark()}
+function mark(){[].forEach.call(row.children,function(x,i){x.setAttribute('aria-pressed',i===cur);
+ if(i===cur){var a=x.getBoundingClientRect(),z=row.getBoundingClientRect();if(z.width)row.scrollBy(a.left+a.width/2-z.left-z.width/2,0)}})}
+sefer.onchange=function(){location.hash=sefer.value};
 function reached(){var k=0;list().forEach(function(p,i){if(p.previousElementSibling.getBoundingClientRect().top<innerHeight*.35)k=i});return k}
 var tick;addEventListener('scroll',function(){if(tick||!on('n-on'))return;tick=requestAnimationFrame(function(){tick=0;var k=reached();if(k!==cur)put(k)})},{passive:true});
 function sides(n,t){if(!n&&!t)return;

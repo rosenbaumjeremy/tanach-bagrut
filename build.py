@@ -90,7 +90,8 @@ def perek(book, spans, lang):
         title, note = f'הפרק עצמו: {he} {" ו־".join(names)}', "הכפתור שליד כל פסוק פותח את ביאור שטיינזלץ בספריא."
     else:
         title, note = f'The chapter itself: {en} {" and ".join(names)}', "The button beside each verse opens Steinsaltz's explanation in English on Sefaria."
-    return f'<details class="perek"><summary><span>{title}</span></summary><div class="vs"><p class="vnote">{note}</p>{"".join(rows)}</div></details>'
+    tab = html.escape((" ו־" if lang == "he" else ", ").join(names))
+    return f'<details class="perek" data-n="{tab}"><summary><span>{title}</span></summary><div class="vs"><p class="vnote">{note}</p>{"".join(rows)}</div></details>'
 
 
 def chapters(h, f, lang):

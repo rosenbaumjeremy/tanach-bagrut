@@ -13,7 +13,7 @@
 --bg:light-dark(#faf9f6,#15171c);--panel:light-dark(#fff,#1e2128);--tint:light-dark(#f3f1ec,#1e2128);--ink:light-dark(#1e1c1a,#ebe7df);--soft:light-dark(#6c6862,#a29d94);--line:light-dark(#e2ded6,#343841);--verse:light-dark(#16305c,#8fb0e8);--five:light-dark(#b23a3a,#e88080);--fivebg:light-dark(#f8e7e7,#3d2424);--enr:light-dark(#75561a,#dcc08a);--enrbg:light-dark(#f6efe0,#33291a);
 --body:"Assistant","Segoe UI",Arial,sans-serif;--serif:"Frank Ruhl Libre","David","Times New Roman",serif}
 *{box-sizing:border-box}
-html{scroll-padding-top:76px}
+html{scroll-padding-top:76px;overflow-anchor:none}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 var(--body)}
 html[data-lang=he] [data-l=en],html[data-lang=en] [data-l=he]{display:none!important}
 a{color:inherit}
@@ -23,7 +23,7 @@ header .name{font:700 21px/1 var(--serif);text-decoration:none;margin-inline-end
 button{font:600 16px/1 var(--body);color:#faf6ec;background:var(--navy2);border:1px solid var(--gold);border-radius:8px;height:44px;padding:0 14px;cursor:pointer}
 button:hover{background:var(--gold);color:var(--navy2)}header :focus-visible{outline-color:var(--gold)}
 #menu{display:none}
-.wrap{display:grid;grid-template-columns:270px minmax(0,780px);gap:52px;max-width:1160px;margin:0 auto;padding:0 20px}
+.wrap{display:grid;grid-template-columns:250px minmax(0,780px);gap:44px;max-width:1160px;margin:0 auto;padding:0 20px}
 nav{position:sticky;top:60px;align-self:start;height:calc(100vh - 60px);overflow:auto;padding:24px 0 40px;font-size:16px;line-height:1.35}
 nav .book{display:block;text-decoration:none;font:700 19px/1.3 var(--serif);padding:8px 10px;border-radius:8px}
 nav .book:hover,nav ul a:hover{color:var(--verse)}
@@ -71,21 +71,53 @@ details .a{padding:0 16px 14px;margin-inline-start:calc(1.4em + 12px)}
 .st:hover{background:var(--navy);color:#fff}
 .poweredby{text-align:center;margin:22px 0 0}.poweredby a{display:inline-block;line-height:0;border-radius:9px}.poweredby img{width:154px;height:auto}
 footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
-@media(max-width:900px){
- .v{flex-wrap:wrap}.vt{flex-basis:calc(100% - 4em)}.st{margin-inline-start:calc(1.5em + 10px);padding:11px 16px}
- .wrap{display:block}#menu{display:block}
- nav{display:none;position:fixed;inset:60px 0 0;align-self:auto;height:calc(100dvh - 60px);background:var(--bg);z-index:4;padding:16px 20px 60px}
+#text,.sides{display:none}
+.sides{border:1px solid var(--gold);border-radius:8px;overflow:hidden}
+.sides button{border:0;border-radius:0;height:42px;display:flex;align-items:center;gap:8px}
+.sides button+button{border-inline-start:1px solid var(--gold)}
+.sides button[aria-pressed=true]{background:var(--gold);color:var(--navy2)}
+.sides button::before{content:"";width:12px;height:12px;border:2px solid currentColor;border-radius:3px}
+.sides button[aria-pressed=true]::before{background:currentColor}
+.sides :focus-visible{outline-offset:-5px;outline-color:#faf6ec}
+/* Tablet and computer: notes on one side, the chapter on the other, each can be turned off. */
+@media screen and (min-width:768px){
+ .js .sides{display:flex}
+ .js main .perek{display:none}
+ .js.t-on #text{display:flex;flex-direction:column;position:sticky;top:63px;align-self:start;height:calc(100dvh - 63px);min-width:0;container-type:inline-size;border-inline-start:1px solid var(--line);padding-inline-start:24px}
+ .js.n-off main{display:none}
+ .js.n-off #text{border:0;padding:0;max-width:860px;width:100%;margin:0 auto}
+ .js.t-on:not(.n-off) .wrap{grid-template-columns:230px minmax(0,1fr) minmax(0,1fr);gap:28px;max-width:1640px}
+ .js.t-on:not(.n-off) h1{font-size:32px}.js.t-on:not(.n-off) h2{font-size:26px}
+}
+#tabs{display:flex;flex-wrap:wrap;gap:6px;padding:18px 0 12px}
+#tabs button{height:40px;min-width:40px;padding:0 12px;color:var(--verse);background:var(--panel);border-color:var(--line);font:700 17px/1 var(--serif)}
+#tabs button:hover{border-color:var(--gold)}
+#tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+#text h2{font-size:26px;margin:0;padding:0 0 8px;border:0}
+#verses{overflow:auto;flex:1;min-height:0;border-top:1px solid var(--line);padding-bottom:40px}
+#verses .vs{padding:10px 0;padding-inline-end:12px}
+@container (max-width:520px){.v{flex-wrap:wrap}.vt{flex-basis:calc(100% - 4em)}.st{margin-inline-start:calc(1.5em + 10px);padding:11px 16px}}
+@media(max-width:1279px){
+ .wrap,.js.t-on:not(.n-off) .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .wrap{grid-template-columns:minmax(0,780px);justify-content:center}
+ #menu{display:block}
+ nav{display:none;position:fixed;inset:63px 0 0;align-self:auto;height:calc(100dvh - 63px);background:var(--bg);z-index:4;padding:16px max(20px,calc(50vw - 390px)) 60px}
  body.open nav{display:block}body.open{overflow:hidden}nav ul a{padding:10px 0}
+}
+@media(max-width:767px){
+ .wrap{display:block}
+ .v{flex-wrap:wrap}.vt{flex-basis:calc(100% - 4em)}.st{margin-inline-start:calc(1.5em + 10px);padding:11px 16px}
  h1{font-size:31px}h2{font-size:26px;margin-top:52px}h3{font-size:21px}main{padding-top:24px}
  header{padding:0 14px;gap:8px}header .name{font-size:18px}
 }
-@media print{header,nav{display:none}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.st,.vnote,.poweredby{display:none}h2,h3{break-after:avoid}}
+@media print{header,nav,#text{display:none!important}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.st,.vnote,.poweredby{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
 <header>
 <a class="name" href="#avraham"><span data-l="he">תנ"ך לבגרות</span><span data-l="en">Tanach Bagrut</span></a>
-<button id="menu" aria-expanded="false" aria-controls="nav"><span data-l="he">פרקים</span><span data-l="en">Chapters</span></button>
+<div class="sides" role="group" aria-label="תצוגה"><button id="tNotes" aria-pressed="true"><span data-l="he">סיכום</span><span data-l="en">Notes</span></button><button id="tText" aria-pressed="true"><span data-l="he">הפרק</span><span data-l="en">Chapter</span></button></div>
+<button id="menu" aria-expanded="false" aria-controls="nav"><span data-l="he">תוכן</span><span data-l="en">Contents</span></button>
 <button id="lang"><span data-l="he" lang="en">English</span><span data-l="en" lang="he">עברית</span></button>
 </header>
 <div class="wrap">
@@ -97,6 +129,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
 <footer><p data-l="he">הפסוקים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a>, נוסח Tanach with Nikkud (נחלת הכלל). שם ה' נכתב כאן ה'. ביאור שטיינזלץ והמפרשים נפתחים באתר ספריא.</p><p data-l="en">Verses: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>, Tanach with Nikkud edition (public domain). Hashem's name is written here as ה'. Steinsaltz and the commentaries open on Sefaria's site.</p>
 <p class="poweredby"><a href="https://www.sefaria.org" target="_blank" rel="noopener" title="Powered by Sefaria"><img src="sefaria-badge.png" alt="Powered by Sefaria" width="154" height="80"></a></p></footer>
 </main>
+<aside id="text" aria-label="הפרק"><div id="tabs" role="group"></div><h2 id="textTitle"></h2><div id="verses" tabindex="0" role="region" aria-labelledby="textTitle"></div></aside>
 </div>
 <script>
 (function(){
@@ -104,13 +137,13 @@ var d=document,root=d.documentElement,b=d.body,KEY='tanach-lang';
 var ids=[].map.call(d.querySelectorAll('article[data-l=he]'),function(a){return a.dataset.book});
 b.classList.add('js');
 function lang(){return root.dataset.lang}
-function setLang(l){root.dataset.lang=l;root.lang=l;root.dir=l==='he'?'rtl':'ltr';d.title=l==='he'?'סיכום לבגרות בתנ"ך':'Tanach Bagrut summary';d.getElementById('nav').setAttribute('aria-label',l==='he'?'פרקים':'Chapters');try{localStorage.setItem(KEY,l)}catch(e){}}
+function setLang(l){root.dataset.lang=l;root.lang=l;root.dir=l==='he'?'rtl':'ltr';d.title=l==='he'?'סיכום לבגרות בתנ"ך':'Tanach Bagrut summary';d.getElementById('nav').setAttribute('aria-label',l==='he'?'תוכן':'Contents');d.querySelector('.sides').setAttribute('aria-label',l==='he'?'תצוגה':'View');d.getElementById('text').setAttribute('aria-label',l==='he'?'הפרק':'Chapter');try{localStorage.setItem(KEY,l)}catch(e){}}
 function parse(){var p=decodeURIComponent(location.hash.slice(1)).split('/');return{book:ids.indexOf(p[0])<0?ids[0]:p[0],sec:p[1]}}
 function show(){var r=parse();
  d.querySelectorAll('article').forEach(function(a){a.classList.toggle('on',a.dataset.book===r.book)});
  d.querySelectorAll('nav .book').forEach(function(a){a.classList.toggle('on',a.dataset.book===r.book)});
  close();var t=r.sec&&d.getElementById(lang()+'-'+r.book+'-'+r.sec);
- if(t)hold(function(){t.scrollIntoView()});else scrollTo(0,0)}
+ if(t)hold(function(){t.scrollIntoView()});else scrollTo(0,0);tabs();if(t){var k=at(t);if(k>=0)put(k);else if(b.classList.contains('n-off'))sides(true,on('t-on'))}}
 function close(){b.classList.remove('open');d.getElementById('menu').setAttribute('aria-expanded','false')}
 // Switching language keeps the reader at the same heading, since both versions share one structure.
 // Fonts for the other language load late and shift the page, so go to the spot again once they arrive.
@@ -119,14 +152,44 @@ function hold(go){var moved=false,stop=function(){moved=true};go();['wheel','tou
 function heads(){return [].slice.call(d.querySelectorAll('article.on[data-l='+lang()+'] :is(h1,h2,h3)'))}
 d.getElementById('lang').onclick=function(){
  var h=heads(),i=-1,off=0;h.forEach(function(x,k){var t=x.getBoundingClientRect().top;if(t<140){i=k;off=t}});
- setLang(lang()==='he'?'en':'he');
+ setLang(lang()==='he'?'en':'he');tabs(cur);
  if(i>=0)hold(function(){var n=heads()[i];if(n)scrollTo(0,n.getBoundingClientRect().top+scrollY-Math.max(off,76))})};
 d.getElementById('menu').onclick=function(){var o=b.classList.toggle('open');this.setAttribute('aria-expanded',o)};
 d.getElementById('nav').addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();show()}});
+// Split view: the chapter pane shows the verses of whichever chapter the notes have reached.
+var pane=d.getElementById('verses'),cur=-1;
+function on(c){return c==='n-on'?!b.classList.contains('n-off'):b.classList.contains(c)}
+function list(){return [].slice.call(d.querySelectorAll('article.on[data-l='+lang()+'] .perek'))}
+function at(h){var k=-1;list().forEach(function(p,i){if(p.previousElementSibling===h)k=i});return k}
+function put(k){var p=list()[k];if(!p)return;cur=k;
+ d.getElementById('textTitle').textContent=p.querySelector('summary').textContent.replace(/^[^:]*: /,'');
+ pane.innerHTML='';pane.appendChild(p.querySelector('.vs').cloneNode(true));pane.scrollTop=0;
+ [].forEach.call(d.getElementById('tabs').children,function(x,i){x.setAttribute('aria-pressed',i===k)})}
+function tabs(keep){var box=d.getElementById('tabs');box.innerHTML='';
+ box.setAttribute('aria-label',lang()==='he'?'בחירת פרק':'Choose a chapter');
+ list().forEach(function(p,i){var x=d.createElement('button');x.textContent=p.dataset.n;
+  x.onclick=function(){put(i);if(on('n-on'))list()[i].previousElementSibling.scrollIntoView()};box.appendChild(x)});
+ put(keep>=0?keep:0)}
+function reached(){var k=0;list().forEach(function(p,i){if(p.previousElementSibling.getBoundingClientRect().top<innerHeight*.35)k=i});return k}
+var tick;addEventListener('scroll',function(){if(tick||!on('n-on'))return;tick=requestAnimationFrame(function(){tick=0;var k=reached();if(k!==cur)put(k)})},{passive:true});
+function sides(n,t){if(!n&&!t)return;
+ b.classList.toggle('n-off',!n);b.classList.toggle('t-on',t);
+ d.getElementById('tNotes').setAttribute('aria-pressed',n);d.getElementById('tText').setAttribute('aria-pressed',t);
+ try{localStorage.setItem('tanach-sides',(n?'n':'')+(t?'t':''))}catch(e){}}
+// Turning a side on or off keeps the reader's place. One side always stays on: turning off the last one opens the other.
+function flip(n,t){var was=on('n-on'),h=heads(),i=-1,off=0;
+ if(was)h.forEach(function(x,k){var y=x.getBoundingClientRect().top;if(y<140){i=k;off=y}});
+ sides(n,t);
+ if(!n)return;
+ if(!was){var p=list()[cur];if(p)p.previousElementSibling.scrollIntoView()}
+ else if(i>=0)scrollTo(0,heads()[i].getBoundingClientRect().top+scrollY-Math.max(off,76))}
+d.getElementById('tNotes').onclick=function(){var n=!on('n-on');flip(n,n?on('t-on'):true)};
+d.getElementById('tText').onclick=function(){var t=!on('t-on');flip(t?on('n-on'):true,t)};
 addEventListener('hashchange',show);
 addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 var s;try{s=localStorage.getItem(KEY)}catch(e){}
-setLang(s==='en'?'en':'he');show();
+var v;try{v=localStorage.getItem('tanach-sides')}catch(e){}
+sides(v!=='t',v!=='n');setLang(s==='en'?'en':'he');show();
 })();
 </script>
 </body>

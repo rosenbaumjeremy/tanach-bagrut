@@ -69,6 +69,7 @@ details .a{padding:0 16px 14px;margin-inline-start:calc(1.4em + 12px)}
 .vt{flex:1;font:400 21px/1.7 var(--serif)}
 .st{flex:none;margin-top:3px;font:600 14px/1 var(--body);color:var(--verse);text-decoration:none;border:1px solid var(--gold);border-radius:999px;padding:8px 12px}
 .st:hover{background:var(--navy);color:#fff}
+.poweredby{text-align:center;margin:22px 0 0}.poweredby a{display:inline-block;line-height:0;border-radius:9px}.poweredby img{width:154px;height:auto}
 footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
 @media(max-width:900px){
  .v{flex-wrap:wrap}.vt{flex-basis:calc(100% - 4em)}.st{margin-inline-start:calc(1.5em + 10px);padding:11px 16px}
@@ -78,7 +79,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
  h1{font-size:31px}h2{font-size:26px;margin-top:52px}h3{font-size:21px}main{padding-top:24px}
  header{padding:0 14px;gap:8px}header .name{font-size:18px}
 }
-@media print{header,nav{display:none}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.st,.vnote{display:none}h2,h3{break-after:avoid}}
+@media print{header,nav{display:none}.wrap{display:block;max-width:none}body{background:#fff;font-size:12pt}details:not(.perek){break-inside:avoid}.st,.vnote,.poweredby{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
@@ -93,7 +94,8 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);color:v
 </nav>
 <main>
 <!--BOOKS-->
-<footer><p data-l="he">הפסוקים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a>, נוסח Tanach with Nikkud (נחלת הכלל). שם ה' נכתב כאן ה'. ביאור שטיינזלץ והמפרשים נפתחים באתר ספריא.</p><p data-l="en">Verses: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>, Tanach with Nikkud edition (public domain). Hashem's name is written here as ה'. Steinsaltz and the commentaries open on Sefaria's site.</p></footer>
+<footer><p data-l="he">הפסוקים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a>, נוסח Tanach with Nikkud (נחלת הכלל). שם ה' נכתב כאן ה'. ביאור שטיינזלץ והמפרשים נפתחים באתר ספריא.</p><p data-l="en">Verses: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>, Tanach with Nikkud edition (public domain). Hashem's name is written here as ה'. Steinsaltz and the commentaries open on Sefaria's site.</p>
+<p class="poweredby"><a href="https://www.sefaria.org" target="_blank" rel="noopener" title="Powered by Sefaria"><img src="sefaria-badge.png" alt="Powered by Sefaria" width="154" height="80"></a></p></footer>
 </main>
 </div>
 <script>

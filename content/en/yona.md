@@ -33,6 +33,8 @@ The central idea: Hashem has mercy on all His creatures and wants them to repent
 
 ## Yona chapter 1: The escape and the sailors
 
+**Chapter summary:** Hashem sends Yona to Nineveh to proclaim against it, and Yona flees on a ship to Tarshish. Hashem hurls a great storm, and the sailors cry out each to his own god and throw the cargo into the sea, while Yona sleeps deep inside the ship. The captain wakes him. The lot falls on Yona, and he says that he is a Hebrew who fears Hashem and that the storm came because of him, and asks them to throw him into the sea. The sailors first try to return to land, and cannot. They pray to Hashem and throw Yona in, and the sea grows calm. The sailors are filled with fear, offer sacrifices to Hashem and make vows.
+
 ### Why did Yona run away? (1–3)
 
 | Commentator | The explanation |
@@ -84,6 +86,8 @@ Hashem says "**קוּם** לֵךְ" (Get up and go), and Yona: "וַיֵּרֶד
 
 ## Yona chapter 2: The prayer inside the fish
 
+**Chapter summary:** Hashem appoints a great fish that swallows Yona, and he is inside it for three days and three nights. From inside the fish Yona prays. He describes how he called out in his distress and Hashem answered him, how he was thrown into the heart of the seas and the waters closed around him to the point of death, and how he sank to the foundations of the mountains. Despite it all he hopes to look again towards Hashem's sanctuary, and tells how Hashem raised his life from the pit. He ends with a promise to give thanks, bring sacrifices and keep his vows, and declares that salvation is from Hashem. Hashem commands the fish, and it spits Yona out onto dry land.
+
 **For everyone:** Yona is inside the fish for three days and three nights, and only then prays. Hashem brings him to call out to Him and renew his commitment. Yona describes his situation, promises to fulfil his vows, and the fish spits him out onto dry land.
 
 - **Rav Bachrach:** perhaps Yona did not pray at once because the miracle came to him against his will, so he did not feel it.
@@ -111,6 +115,8 @@ Hashem says "**קוּם** לֵךְ" (Get up and go), and Yona: "וַיֵּרֶד
 - Chazal ([Sifrei](sefaria:Sifrei_Devarim.177)): a prophet who suppresses his prophecy deserves death at the hands of Heaven. Even so, Hashem had compassion on Yona and gave him a chance to return.
 
 ## Yona chapter 3: Nineveh's repentance
+
+**Chapter summary:** Hashem sends Yona a second time, and now he goes to Nineveh, a great city three days' walk across. He goes one day's walk into it and announces that in forty days the city will be overturned. The people of Nineveh believe in God, declare a fast and put on sackcloth, from the greatest to the smallest. The king too rises from his throne, covers himself in sackcloth and sits on ashes. He orders that people and animals fast, call strongly to God and turn back from their evil ways and from the violence in their hands, in the hope that God will relent. God sees their deeds, that they have turned from their evil way, and does not bring the disaster on them.
 
 ### The second mission against the first
 
@@ -164,6 +170,8 @@ They believed in God, fasted and wore sackcloth "מִגְּדוֹלָם וְעַ
 - **Sedom:** there everyone sinned, and Lot's sons-in-law mocked the warning. In Nineveh everyone believed. Avraham prayed for Sedom, and Yona does not pray for Nineveh.
 
 ## Yona chapter 4: The kikayon and the lesson
+
+**Chapter summary:** Yona is very angry that Nineveh was spared. He tells Hashem that this is why he fled in the first place, because he knew that Hashem is gracious and merciful, and asks to die. He sits east of the city, in a hut, to see what will happen there. Hashem makes a kikayon grow and give him shade, and Yona is glad. The next day Hashem sends a worm that withers the kikayon, and then an east wind and a sun that beats on his head, and Yona again asks to die. Hashem teaches him: you cared about a kikayon that you did not work for and that lived one day. Shall I not care about Nineveh, a great city with more than a hundred and twenty thousand people who do not know their right hand from their left, and many animals? The book ends with the question, without Yona's answer.
 
 ### Why was Yona angry? (1–5)
 

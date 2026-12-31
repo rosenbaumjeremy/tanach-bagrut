@@ -27,6 +27,8 @@ The teacher's material says that about 20% of the question tests **skills**, inc
 
 ## Chapter 1: From Beit Lechem to Moav and back
 
+**Chapter summary:** In the days of the Judges there is famine in the land, and Elimelech of Beit Lechem goes down to the fields of Moav with Naomi and their two sons, Machlon and Kilyon. Elimelech dies, the sons marry the Moabite women Orpa and Rut, and after about ten years they die too. Naomi hears that Hashem has remembered His people and sets out to return. She urges her daughters-in-law to go back to their mothers' homes. Orpa kisses her and goes back, and Rut clings to her and promises to go with her wherever she goes and to accept her people and her God. The two reach Beit Lechem, and the city is astir. Naomi asks to be called Mara, because she left full and Hashem brought her back empty. It is the start of the barley harvest.
+
 **The idea:** Naomi returns empty and in despair, and Rut chooses to cling to her, to her people and to her God.
 
 ### The background (1-6)
@@ -94,6 +96,8 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 **Itai the Gittite** (Enrichment, II Shmuel 15): he too is a foreigner, who clung to David in his time of trouble. Rut's kindness came back to her great-grandson.
 
 ## Chapter 2: In Boaz's field
+
+**Chapter summary:** Rut goes out to gather ears of grain and happens upon the field of Boaz, a relative of Elimelech. Boaz comes from Beit Lechem, blesses the reapers and asks about the young woman. He tells Rut to stay in his field with his young women, orders the men not to harm her and invites her to drink. Rut is amazed that he notices her, a foreigner. Boaz answers that he has heard of the kindness she did for her mother-in-law, and blesses her. At the meal he gives her roasted grain, and he orders his men to leave ears of grain for her on purpose. Rut brings home about an eifa of barley. Naomi blesses Boaz and reveals that he is one of their redeemers, and Rut gathers with his workers until the end of the harvest.
 
 **The idea:** Rut takes the initiative and works hard, and Boaz turns a mitzva into complete kindness, in deed and in speech.
 
@@ -169,6 +173,8 @@ At first Naomi thought that her daughters-in-law were only escorting her. Rut ex
 
 ## Chapter 3: At the threshing floor
 
+**Chapter summary:** Naomi wants to find a home for Rut. She tells her to wash, get dressed, go down at night to the threshing floor where Boaz is winnowing barley, and lie down at his feet. Rut does as she says. At midnight Boaz is startled and discovers her. She says who she is and asks him to spread his robe over her, because he is a redeemer. Boaz blesses her for her kindness, says that the whole city knows she is a woman of valour, and explains that there is a closer redeemer. If that redeemer does not want to redeem her, Boaz swears that he will do so himself. Before dawn, before anyone could recognise her, he gives her six measures of barley and she returns to Naomi. Naomi is sure that Boaz will not rest until he settles the matter that day.
+
 **The idea:** Naomi and Rut act in an unusual way to preserve the name of the dead, and Boaz responds with respect and responsibility.
 
 ### Background concepts
@@ -225,6 +231,8 @@ Rut returns. Naomi is sure that Boaz will finish the matter that very day.
 - **Lot's daughters and Tamar:** they too acted in an unusual way so that there would be a continuation. From them came Moav and Peretz. The difference: Rut and Boaz married in public and in daylight.
 
 ## Chapter 4: The redemption and the birth
+
+**Chapter summary:** Boaz goes up to the gate, stops the closer redeemer and seats ten of the city's elders. The redeemer agrees to buy Elimelech's field, but when he hears that he must also take Rut, to preserve the name of the dead, he refuses, lest he harm his own inheritance. He takes off his shoe and passes the right to Boaz. Boaz declares before the elders and the people that he is acquiring the inheritance and taking Rut as his wife, and they bless him. Hashem gives Rut a pregnancy and a son is born. The women tell Naomi that she has a redeemer, and that her loving daughter-in-law is better to her than seven sons. Naomi raises the child, and his name is Oved. He is the father of Yishai, the father of David, and the megilla ends with the line from Peretz to David.
 
 **The idea:** Boaz redeems in public, a son is born, and everything that was missing in chapter 1 is filled.
 

@@ -4,6 +4,8 @@
 
 ## Chapter 12: Lech Lecha and the descent to Egypt
 
+**Chapter summary:** Hashem commands Avram to leave his land and his father's house for a land that He will show him, and promises to make him a great nation and to bless him. Avram, aged seventy-five, sets out from Charan with Sarai and Lot and reaches Kenaan. At Shechem Hashem appears to him and promises the land to his offspring, and he builds altars and calls in Hashem's name. There is a famine, so Avram goes down to Egypt and asks Sarai to say that she is his sister, fearing he will be killed because of her. Sarai is taken to Pharaoh's house, Hashem strikes Pharaoh with plagues, and Pharaoh returns her and sends them away with all they own.
+
 **The idea:** Hashem chooses Avraham and the land of Canaan, and Avraham goes without questioning.
 
 **Background (11:27-32):** Terach's family. His sons: Avram, Nachor and Haran. Sarai is Avram's wife, and Lot is Haran's son.
@@ -60,6 +62,8 @@ The stories of the Avot are told in detail because they teach what will happen t
 
 ## Chapter 15: The Covenant Between the Parts
 
+**Chapter summary:** Hashem appears to Avram in a vision and promises him a great reward. Avram answers that he has no children and that a member of his household will inherit him. Hashem shows him the stars and promises that his offspring will be as many, and Avram believes in Hashem. Hashem then promises him the land, and Avram asks how he will know that he will inherit it. He takes animals and cuts them in two, falls into a deep sleep, and hears that his offspring will be strangers and slaves for four hundred years, and will then leave with great wealth and return to the land. After sunset a smoking furnace and a flaming torch pass between the pieces, and Hashem makes a covenant with Avram over the land.
+
 **The idea:** Hashem strengthens the promise of offspring (1-6) and the promise of the Land (7-21) with symbolic acts and a covenant.
 
 **Background:** in chapter 13 Lot parts from Avraham and chooses Sedom, and Hashem promises offspring and land. In chapter 14 Avraham rescues Lot from captivity.
@@ -105,6 +109,8 @@ So Hashem made a covenant "שיירשנה על כל פנים" (that he would inh
 
 ## Chapter 17: Brit Mila
 
+**Chapter summary:** Avram is ninety-nine, and Hashem commands him to walk before Him and be wholehearted. Hashem changes his name to Avraham, because he will be father to many nations, and promises him offspring, the land of Kenaan, and to be God to him and his offspring. The sign of the covenant is the mila of every male at eight days old. Sarai's name also changes, to Sarah, and Hashem announces that she will have a son. Avraham laughs, and asks on behalf of Yishmael. Hashem promises to bless Yishmael too, but the covenant will continue through Yitzchak, who will be born the next year. That same day Avraham circumcises himself, Yishmael and all the men of his household.
+
 **The idea:** a mutual covenant. Hashem promises offspring, the Land and to be their God, and Avraham commits himself through mila.
 
 **Structure:** the chapter's frame is "וירא ה' אל אברם" (Hashem appeared to Avram) (1) to "ויעל אלהים מעל אברהם" (God went up from Avraham) (22). After it comes the performance of the mila (23-27).
@@ -147,6 +153,8 @@ Guiding word: **covenant (ברית)**. Mila is "אות ברית" (a sign of the 
 | The sign | Fire between the parts | A sign in the body |
 
 ## Chapter 18: The guests and Sedom
+
+**Chapter summary:** Hashem appears to Avraham at the entrance of his tent in the heat of the day. Avraham sees three men, runs to meet them and prepares a large meal. They announce that in a year Sarah will have a son. Sarah laughs to herself, because she and Avraham are old, and Hashem asks whether anything is too wondrous for Him. The men turn towards Sedom, and Hashem decides to tell Avraham about the city's judgment. Avraham pleads that the righteous should not be swept away with the wicked, and asks what will happen if there are fifty righteous people in the city. He goes down step by step to ten, and each time Hashem agrees not to destroy it for their sake.
 
 **The idea:** Avraham embodies kindness (the guests) and justice (the prayer for Sedom). This is why he was chosen: "ושמרו דרך ה' לעשות צדקה ומשפט" (they will keep the way of Hashem, to do righteousness and justice) (19).
 
@@ -193,6 +201,8 @@ Guiding word: **covenant (ברית)**. Mila is "אות ברית" (a sign of the 
 | News of a birth | News of destruction |
 
 ## Chapter 22: The Binding of Yitzchak
+
+**Chapter summary:** Hashem tests Avraham and commands him to offer Yitzchak as a burnt offering on one of the mountains in the land of Moriah. Avraham rises early and sets out with Yitzchak and two servants, and on the third day sees the place from afar. The two go up alone. Yitzchak asks where the lamb is, and Avraham answers that God will see to the lamb. Avraham builds an altar, binds Yitzchak and takes the knife, and an angel of Hashem stops him and says that now it is known that he fears God. Avraham offers a ram in place of his son. The angel calls a second time, and Hashem swears to bless him and multiply his offspring. At the end of the chapter Avraham hears about the children of his brother Nachor, among them Betuel, the father of Rivka.
 
 **The idea:** the peak of Avraham's faith, and a source of strength for self-sacrifice through the generations.
 

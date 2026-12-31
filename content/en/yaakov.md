@@ -4,6 +4,8 @@
 
 ## Chapter 25: The birth and the sale of the birthright
 
+**Chapter summary:** The chapter opens with Avraham's children from Ketura, his death, and the descendants of Yishmael. It then turns to Yitzchak and Rivka. Rivka is barren, Yitzchak prays and she conceives. The children struggle inside her, and Hashem tells her that two nations will come from her and that the elder will serve the younger. Esav is born, ruddy and hairy, and then Yaakov, his hand holding his brother's heel. Esav becomes a hunter and Yitzchak loves him, while Yaakov is a simple man who dwells in tents and Rivka loves him. One day Esav comes back tired from the field and asks for some of the stew. Yaakov asks for the birthright in return, and Esav swears, sells it, eats, drinks, gets up and leaves.
+
 **The idea:** two brothers with opposite natures, already from the womb. This is the introduction to the story of the blessings. (Verses 1-18, the descendants of Avraham and Yishmael, are optional.)
 
 ### The birth (19-26)
@@ -49,7 +51,7 @@ For 3 units you need one commentary. **[5]** You need to compare the commentarie
 
 ## Chapters 27 to 28:9: The blessings
 
-**The story:** the elderly Yitzchak asks Esav for game and wants to bless him. Rivka hears and sends Yaakov in disguise. Yaakov is blessed. Esav returns, cries out and receives another blessing. He plans to kill Yaakov, and Yaakov is sent to Charan.
+**Chapter summary:** Yitzchak is old and his eyes have dimmed. He asks Esav to bring him game so that he can bless him before he dies. Rivka hears, prepares the food and sends Yaakov in disguise, in Esav's clothes and with goatskins on his hands and neck. Yitzchak is unsure, feels him, and blesses him with dew, grain and rule over his brother. Esav returns and discovers what happened. He cries out, and receives a different blessing. Esav plans to kill Yaakov after their father's death, and Rivka tells Yaakov to flee to her brother Lavan in Charan. Yitzchak gives Yaakov the blessing of Avraham and sends him to marry one of Lavan's daughters. Esav sees that his father dislikes the daughters of Kenaan, and also marries Machalat, the daughter of Yishmael.
 
 - **Family terms:** Esav is Yitzchak's "בנו" (son) and Yaakov is Rivka's "בנה" (son). This shows tension and different closeness.
 - **Yaakov hesitates:** "והבאתי עלי קללה" (I will bring a curse on myself). Rivka: "עלי קללתך בני" (Your curse be on me, my son). [Bereishit Rabba](sefaria:Bereshit_Rabbah.65.15): he went "אנוס וכפוף ובוכה" (forced, bent and weeping).
@@ -108,6 +110,8 @@ You need to know one of the commentaries.
 
 ## Chapter 28:10-22: The ladder dream
 
+**Chapter summary:** Yaakov leaves Beer Sheva for Charan and spends the night on the way, with a stone at his head. In a dream he sees a ladder whose top reaches the heavens, with angels of God going up and down on it. Hashem promises him the land, many descendants, protection on the way and a return home. Yaakov wakes in awe and realises that Hashem is in this place. In the morning he sets up the stone as a pillar, pours oil on it and names the place Beit El. He vows that if Hashem guards him and brings him back in peace to his father's house, the stone will be a house of God and he will give a tenth of all he receives.
+
 **The idea:** Yaakov flees alone, and Hashem promises that he is Avraham's successor and that He will guard him.
 
 ### The meaning of the dream
@@ -155,6 +159,8 @@ Yaakov keeps the vow in chapter 35.
 **More [Rashi](sefaria:Rashi_on_Genesis.28.10)** (Enrichment): "ויצא" (He left): a righteous person's departure makes an impression. The sun set early, and the stones quarreled over Yaakov's head and became one stone.
 
 ## Chapters 32-33: The meeting with Esav
+
+**Chapter summary:** **Chapter 32:** Yaakov sends messengers to Esav and hears that he is coming towards him with four hundred men. He is afraid, divides the camp in two, prays to Hashem and sends Esav a large gift of flocks. At night he takes his family across the Yabok stream and remains alone, and a man struggles with him until dawn and injures his hip. Yaakov receives a blessing from him and a new name, Yisrael. This is why the children of Yisrael do not eat the gid hanasheh. **Chapter 33:** Yaakov bows seven times, and Esav runs to him, embraces him and kisses him, and they weep. Esav takes the gift after being urged and offers to travel together. Yaakov politely declines, Esav returns to Seir, and Yaakov goes to Sukkot and from there to Shechem, where he buys a plot of land and sets up an altar.
 
 **The idea:** Yaakov returns to the Land, prepares for the meeting, struggles with the angel and parts from Esav in peace.
 

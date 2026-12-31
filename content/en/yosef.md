@@ -6,6 +6,8 @@
 
 ## Chapter 37: The sale
 
+**Chapter summary:** Yosef, aged seventeen, tends the flock with his brothers and brings bad reports of them to their father. Yaakov loves him more than all his sons and makes him a ketonet pasim, and the brothers hate him. Yosef tells them two dreams, about the sheaves and about the sun, moon and stars, in which they bow down to him, and the hatred and jealousy grow. Yaakov sends him to Shechem to see how his brothers are, and he finds them in Dotan. They plan to kill him. Reuven persuades them to throw him into a pit, meaning to save him. Yehuda suggests selling him, and Yosef is sold for twenty pieces of silver and brought to Egypt. The brothers dip the coat in blood, and Yaakov mourns and refuses to be comforted. In Egypt Yosef is sold to Potifar.
+
 ### Why did the brothers hate him? (1-11)
 
 - **Bad reports** ([Rashi](sefaria:Rashi_on_Genesis.37.2)): he told his father three things about Leah's sons, and was punished **measure for measure**:
@@ -56,7 +58,7 @@
 
 ## Chapter 42:1-25: The first meeting
 
-**What happens:** the brothers come to buy food without Binyamin. Yosef recognizes them, accuses them of spying, locks them up for three days, keeps Shimon and demands Binyamin.
+**Chapter summary:** There is famine in Kenaan, and Yaakov sends ten of his sons to buy food in Egypt. He keeps Binyamin at home, fearing a disaster. The brothers bow down to Yosef the ruler. He recognises them and they do not recognise him. Yosef remembers his dreams, accuses them of spying and holds them for three days. He then demands that one stay imprisoned while the others bring Binyamin. The brothers admit that they are being punished for not listening to their brother's pleas, and Reuven reminds them that he warned them. Yosef understands them, turns away and weeps, imprisons Shimon, and orders their bags filled with grain and their money put back in their sacks.
 
 - **"אחי יוסף" (Yosef's brothers)** ([Rashi](sefaria:Rashi_on_Genesis.42.3)): not "בני יעקב" (Yaakov's sons), because they regretted it and intended to ransom him at any price.
 - **"והם לא הכרהו" (They did not recognize him)** ([Rashi](sefaria:Rashi_on_Genesis.42.8)): when they parted he did not yet have a beard, and now he does. [Ramban](sefaria:Ramban_on_Genesis.42.8) (Enrichment): it did not occur to them that the slave was the ruler.
@@ -94,7 +96,7 @@
 
 ## Chapter 42:26 to 43: Reuven and Yehuda
 
-**What happens:** the brothers find the money in their sacks and tell Yaakov, and he refuses to send Binyamin. When the food runs out Yehuda persuades him. In Egypt Yosef hosts them, and weeps in secret when he sees Binyamin.
+**Chapter summary:** On the way and at home the brothers find their money in the sacks and are frightened. They tell Yaakov, who refuses to send Binyamin, even when Reuven offers that Yaakov may put his two sons to death if he does not bring him back. When the food runs out Yehuda explains that they cannot go down without Binyamin, and takes personal responsibility for him. Yaakov agrees, sends a gift and double the money, and prays that God will grant them mercy. In Egypt the brothers are brought to Yosef's house and are afraid, and Shimon is returned to them. Yosef asks after their father, sees Binyamin and goes out to weep in a room. At the meal he seats them by age and gives Binyamin five times as much.
 
 - **"מה זאת עשה אלהים לנו" (What is this that God has done to us):** the brothers understand that the troubles come from Hashem.
 - **"אתי שכלתם" (You have bereaved me)** ([Rashi](sefaria:Rashi_on_Genesis.42.36)): Yaakov suspected that they had killed or sold Shimon, like Yosef.
@@ -125,6 +127,8 @@
 - **Binyamin receives five times as much.** [Sforno](sefaria:Sforno_on_Genesis.43.34) (Enrichment): "לראות אם יקנאו בו" (to see if they would envy him).
 
 ## Chapter 44: The goblet and Yehuda's speech
+
+**Chapter summary:** Yosef orders the brothers' money put in their sacks and his silver goblet put in Binyamin's sack. After they leave the city the man in charge of his house pursues them and accuses them of theft. They are sure they are innocent, but the goblet is found with Binyamin. They tear their clothes and all return. Yehuda says that God has found their sin and offers that all of them be slaves. Yosef wants only Binyamin. Then Yehuda steps forward, tells of his old father, whose soul is bound up with the boy's and who will die if he does not return, and asks to be a slave in his place.
 
 ### Why the goblet plot?
 
@@ -161,6 +165,8 @@
 **The change in Yehuda:** in chapter 37 he proposed selling a brother. Here he is ready to be a slave instead of a brother.
 
 ## Chapter 45: "אני יוסף" (I am Yosef)
+
+**Chapter summary:** Yosef can no longer hold himself back. He sends out all the strangers, weeps aloud and reveals himself to his brothers. They are stunned and cannot answer. Yosef calms them and says that God sent him ahead of them to keep them alive, and that five more years of famine remain. He asks them to bring his father and settle the family in Goshen, and embraces and weeps with Binyamin and all his brothers. Pharaoh is pleased and offers wagons and the best of the land of Egypt. Yosef gives his brothers gifts and provisions, and asks them not to quarrel on the way. Yaakov does not believe at first, but when he sees the wagons his spirit revives, and he decides to go down and see Yosef before he dies.
 
 ### Why now?
 
@@ -200,6 +206,8 @@
 **What you need to know about chapter 46:** 70 people went down to Egypt. Yaakov and Yosef met after 22 years, with great emotion. Hashem promised Yaakov: "אל תירא מרדה מצרימה" (Do not be afraid to go down to Egypt). The rest of the chapter is optional.
 
 ## Chapter 50: The end of the book
+
+**Chapter summary:** Yosef weeps over his father and orders him embalmed, and Egypt weeps for him for seventy days. With Pharaoh's permission Yosef goes up to Kenaan with his brothers and a large Egyptian escort, and Yaakov is buried in the Cave of Machpela as he commanded. After the burial the brothers fear that Yosef will take revenge. They send word that their father commanded him to forgive them, and offer to be his slaves. Yosef weeps and says that they intended him harm but God intended it for good, to keep many people alive, and he promises to provide for them. Before his death, at a hundred and ten, he promises that God will remember them and bring them up to the land, and makes them swear to take his bones with them.
 
 ### Yaakov's death (1-14)
 

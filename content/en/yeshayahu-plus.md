@@ -4,6 +4,8 @@ Three more chapters. The labels are the same as in the earlier chapters.
 
 ## Chapter 6: "הנני שלחני" (Here I am, send me)
 
+**Chapter summary:** In the year King Uziyahu dies, Yeshayahu sees Hashem sitting on a high throne, and serafim with six wings calling holy to one another three times. The doorposts shake and the house fills with smoke. Yeshayahu trembles, because he is a man of impure lips among a people of impure lips. One of the serafim touches his mouth with a coal from the altar, and his sin is removed. Hashem asks whom He should send, and Yeshayahu volunteers. His mission is hard: the people will hear and not understand. He asks how long, and Hashem answers: until the cities are ruined and the land is left desolate. But like a tree that is cut down and its stump remains, a holy seed will be left.
+
 **The idea:** Yeshayahu sees the glory of Hashem and volunteers for a hard mission: the people will not listen, but a holy remnant will be left, and from it the people will grow again.
 
 **Structure:** the vision (1-4), the prophet's response and purification (5-7), the mission (8-13). The chapter is the haftara of Parashat Yitro.
@@ -74,6 +76,8 @@ Three more chapters. The labels are the same as in the earlier chapters.
 
 ## Chapter 7: "אם לא תאמינו כי לא תאמנו" (If you do not believe, you will not endure)
 
+**Chapter summary:** In the days of Achaz king of Yehuda, Retzin king of Aram and Pekach king of Israel march on Yerushalayim, and the king and the people tremble with fear. Hashem sends Yeshayahu with his son Shear Yashuv to tell Achaz to stay calm: the two kings are only smoking stumps of firebrands, and their plan to crown the son of Tav'al will not succeed. But without faith Yehuda will not stand either. Hashem offers Achaz a sign, and he refuses, claiming that he does not want to test Hashem. Yeshayahu gives a sign anyway: a child named Imanu El will be born, and before he knows how to choose between good and bad the land of the two kings will be abandoned. But then Hashem will bring the king of Ashur upon Yehuda, and the land will empty and fill with thorns.
+
 **The idea:** Achaz must trust Hashem and not Ashur. He chooses Ashur, and the rescue turns into a disaster.
 
 **The background (II Melachim 16):** Retzin king of Aram and Pekach ben Remalyahu king of Israel go up together against Yehuda. In the past each had defeated it alone, so "וינע לבבו ולבב עמו כנוע עצי יער מפני רוח" (his heart and his people's heart shook like forest trees in the wind). Achaz wants to call on Ashur.
@@ -138,6 +142,8 @@ Hashem offers Achaz any sign he wants, and Achaz answers: "לא אשאל ולא 
 **Achaz and Menashe** (Enrichment): Menashe repented in his trouble. Achaz went on sinning even then.
 
 ## Chapter 10: Ashur, "שבט אפי" (the rod of My anger)
+
+**Chapter summary:** The chapter opens with a "הוי" (Woe) prophecy about lawmakers who oppress the poor, widows and orphans (1-4). The prophet then turns to Ashur: Hashem sent her as a rod to punish a sinful people, but she intends to destroy many nations and boasts that she conquered everything by her own strength and wisdom. The prophet asks whether an axe boasts over the one who cuts with it. So Hashem will punish the king of Ashur, and his armies will burn like a forest in which few trees are left. The remnant of Israel will stop relying on the one who strikes them and will rely on Hashem. Hashem reassures those who live in Zion not to fear Ashur. Finally the enemy's march is described, town by town as far as Nov, facing Yerushalayim, where Hashem cuts him down as tall trees are felled.
 
 **The idea:** Ashur is only a tool in Hashem's hand. When it becomes arrogant and goes beyond its task, it is punished.
 

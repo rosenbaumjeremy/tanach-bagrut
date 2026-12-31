@@ -38,6 +38,7 @@ def render(text, lang):
     # A quote mark between Hebrew letters is an abbreviation (רש"י), not a quotation.
     text = re.sub(rf"(?<=[א-ת{NIK}])\"(?=[א-ת](?![א-ת{NIK}']))", "״", text)
     out = links(md.render(text), lang)
+    out = re.sub(r"<p>(<strong>(?:סיכום הפרק|Chapter summary):</strong>)", r'<p class="sum">\1', out)
 
     def quote(m):
         s = m.group(1)

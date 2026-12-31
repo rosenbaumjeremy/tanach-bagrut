@@ -7,6 +7,8 @@
 
 ## Tehilim 121: The Guardian of Israel
 
+**Chapter summary:** The psalmist lifts his eyes to the mountains and asks where his help will come from. He answers that it comes from Hashem, who made heaven and earth. From here on the psalm describes Hashem's protection: He will not let the foot slip, and the Guardian of Israel neither slumbers nor sleeps. He is close, like a shade at the right hand, and protects from the sun by day and the moon by night. The psalm ends with a broad promise: Hashem will guard from all evil, guard the soul, and guard a person's going out and coming in, from now and forever.
+
 **The idea:** a person in distress or on a journey looks for help, and finds security in Hashem's protection, which is close, constant and all-embracing.
 
 ### Background to the three psalms
@@ -63,6 +65,8 @@ All students must explain the images. Only 5-unit students need the wording of t
 - **The methods of midrash:** contrast, the image of a king, gezera shava (a verbal parallel), identifying an anonymous speaker with a known figure, and seeing the Tanach as one whole.
 
 ## Tehilim 126: The return to Zion
+
+**Chapter summary:** The psalm describes the return to Zion. When Hashem brings back the exiles they are like dreamers, and their mouths fill with laughter and song. The nations too recognise that Hashem has done great things for them, and those returning repeat the words and rejoice. Then comes a prayer: that Hashem will bring back the captives like streams that fill with water in the dry Negev. The psalm ends with the parable of the sower: whoever sows in tears will reap in joy. He goes out weeping as he carries the seed, and will come back rejoicing, carrying his sheaves.
 
 **The idea:** the joy of returning to Zion, together with a prayer for the redemption to be completed.
 
@@ -141,6 +145,8 @@ Here the psalm moves from description to request.
 - **Rav Shaviv** (Enrichment): redemption is quick like a dream, and like a dream it depends on its interpretation, meaning on our deeds.
 
 ## Tehilim 130: Out of the depths
+
+**Chapter summary:** The psalmist calls to Hashem from the depths and asks Him to listen to his pleas. He admits that if Hashem kept account of sins no one could stand before Him, but with Hashem there is forgiveness, so that He will be held in awe. So he hopes and waits for Hashem's word, and his soul longs for Hashem more than watchmen long for the morning. At the end he turns to the whole people and calls on Israel to put their hope in Hashem, because kindness and redemption are with Him, and He will redeem Israel from all its sins.
 
 **The idea:** a journey from a personal cry and a sense of sin, through forgiveness and hope, to confidence in the redemption of all Israel.
 

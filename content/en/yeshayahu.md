@@ -4,6 +4,8 @@
 
 ## Chapter 1: The city of justice that became Sedom
 
+**Chapter summary:** The prophet calls on heaven and earth to listen: Hashem raised Israel as children and they rebelled against Him, and they do not know Him even as an ox knows its owner. The land is desolate, and Zion is left alone like a hut in a vineyard. Hashem does not want the sacrifices, festivals and prayers of people whose hands are full of blood. He demands that they stop doing evil, act justly and defend the orphan and the widow, and offers forgiveness to those who listen and punishment to those who rebel. Yerushalayim, once a faithful city, has become a city of murderers and of ministers who love bribes. Hashem will refine her as metal is refined and restore her judges as at first, and she will again be called the city of justice. The sinners and idol worshippers will perish.
+
 **The idea:** serving Hashem in the Temple is not accepted when society is full of injustice. Yerushalayim will again be the city of justice, through repentance or through punishment.
 
 **Structure:** ingratitude and the wounded land (1-9), rebuke over the korbanot and a call to repent (10-20), a lament over Yerushalayim and a promise of repair (21-31).
@@ -80,6 +82,8 @@ The structure stresses how great the reversal is.
 
 ## Chapter 2: The End of Days, arrogance and the Day of Hashem
 
+**Chapter summary:** The chapter opens with a vision of the End of Days: the mountain of Hashem's house will stand above all mountains, all the nations will go up to it to learn Hashem's ways, Hashem will judge between them, they will turn their weapons into farming tools, and there will be no more war. The prophet calls on the house of Yaakov to walk in Hashem's light. But the present is the opposite: the land is full of sorcery, silver and gold, horses and idols. So the Day of Hashem will come upon all who are proud and lofty, human arrogance will be brought low, and Hashem alone will be exalted. The idols will vanish, and people will throw them away and hide in caves in fear of Hashem. The chapter ends with a call not to rely on man.
+
 **The idea:** the vision is the ideal state, arrogance is the actual state, and the Day of Hashem is the hard road between them.
 
 For 3 units only verses 1-4 are required. **[5]** The whole chapter.
@@ -138,6 +142,8 @@ For 3 units only verses 1-4 are required. **[5]** The whole chapter.
 
 ## Chapter 5: The parable of the vineyard (1-7)
 
+**Chapter summary:** The prophet sings of a friend who planted a vineyard in a fertile place. He dug it and cleared its stones, planted choice vines, built a tower and cut a winepress, and expected good grapes. The vineyard produced bad ones. The owner asks the people of Yerushalayim and Yehuda to judge: what more could have been done? He announces that he will remove its fence, let it be trampled and fill with thorns, and withhold rain from it. Then the meaning is revealed: the vineyard is the house of Israel. Hashem expected justice and received bloodshed, expected righteousness and received an outcry. The rest of the chapter (8-30, not studied) has the "הוי" (Woe) prophecies about the sinners and describes the enemy who will come from afar.
+
 **The idea:** Hashem invested in Israel and expected justice, and received injustice.
 
 The chapter also contains the "הוי" (Woe) prophecies and a prophecy about the coming enemy. Only the parable of the vineyard is studied.
@@ -179,6 +185,8 @@ Measure for measure: what the vineyard was given is taken away.
 - **Connection to Sedom** (Enrichment): Avraham was chosen "לעשות צדקה ומשפט" (to do righteousness and justice). Israel abandoned the calling and adopted the way of Sedom. There too there is a cry.
 
 ## Chapter 11: The King Mashiach
+
+**Chapter summary:** A shoot will come out of the stock of Yishai, a king on whom Hashem's spirit will rest: wisdom and understanding, counsel and strength, knowledge and fear of Hashem. He will not judge by what his eyes see, but will judge the poor with justice and slay the wicked with the breath of his lips. In his days there will be peace: the wolf will live with the lamb, a small child will lead the animals, and no one will harm or destroy, because the earth will be filled with knowledge of Hashem. The nations will turn to the root of Yishai. Hashem will gather the remnant of His people from Ashur, Egypt and many lands, the jealousy between Efraim and Yehuda will end, and together they will overcome their neighbours. Hashem will dry up the tongue of the sea of Egypt and strike the river, and there will be a road for those returning, as at the Exodus.
 
 **The idea:** arrogant Ashur will fall like a forest cut down, and from the stump of Yishai a king will grow who will judge with justice and bring peace.
 
@@ -238,6 +246,8 @@ Both options are correct, because the prophecy is for its time and for all gener
 
 ## [5] Chapter 54:1-10: "רני עקרה" (Sing, barren one)
 
+**Chapter summary:** The prophet calls on Zion, compared to a barren and desolate woman, to sing: her children will be many, and she will need to widen her tent. She will forget her shame, because Hashem is her husband and redeemer. He calls her back like a wife forsaken and sad in spirit. For a small moment He left her, and with great mercy and everlasting kindness He will gather her in. Hashem compares this to the waters of Noach: just as He swore not to bring another flood, so He swears not to be angry with her. The mountains may move, but His kindness and His covenant of peace will not. In the rest of the chapter (11-17) Hashem promises to build Yerushalayim with precious stones and that all her children will be taught by Hashem.
+
 **The idea:** exile is a moment, and the covenant between Hashem and Israel is eternal.
 
 The whole chapter is only for 5 units. This is one of the seven haftarot of consolation after Tisha B'Av.
@@ -294,6 +304,8 @@ The whole chapter is only for 5 units. This is one of the seven haftarot of cons
 - **"רני עקרה" (Sing, barren one)** is redemption out of love, with no conditions. **"עניה סערה" (Afflicted, storm-tossed)** (later in the chapter) is redemption out of pity for one who suffers, and depends on deeds.
 
 ## Chapter 58: The desired fast and Shabbat
+
+**Chapter summary:** Hashem commands the prophet to call out like a shofar and tell the people their sins. The people seek Hashem daily and complain: we fasted, so why did You not see? Hashem answers that on the fast day they pursue their own affairs, oppress their workers, quarrel and strike. A fast of bowed heads, sackcloth and ashes is not the one He desires. The fast He desires is to free the oppressed, give bread to the hungry, bring the poor home, clothe the naked and not ignore one's relatives. Then a person's light will break out like the dawn, Hashem will answer and guide him, and the ruins will be rebuilt. The chapter ends with Shabbat: whoever refrains on it from his own affairs and calls it a delight will delight in Hashem and receive the inheritance of Yaakov.
 
 **The idea:** a fast without kindness does not bring a person closer to Hashem. Closeness comes from deeds toward the weak, and also from the delight of Shabbat.
 
